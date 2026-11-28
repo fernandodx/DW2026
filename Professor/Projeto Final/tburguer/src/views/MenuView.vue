@@ -17,7 +17,10 @@
             <p class="card-text text-muted small flex-grow-1">
               {{ burguer.descricao }}
             </p>
-            <button class="btn btn-outline-warning fw-bold w-100 mt-2">
+            <button
+              @click="selecionar(burguer)"
+              class="btn btn-outline-warning fw-bold w-100 mt-2"
+            >
               Monte o seu
             </button>
           </div>
@@ -40,6 +43,14 @@ export default {
       const response = await fetch("http://localhost:3000/menu");
       const jsonObj = await response.json();
       this.listaMenu = jsonObj.burgues;
+    },
+    selecionar(burguerSelecionado) {
+      this.$router.push({
+        path: "/config-pedido",
+        query: {
+          burguer: encodeURIComponent(JSON.stringify(burguerSelecionado)),
+        },
+      });
     },
   },
   mounted() {

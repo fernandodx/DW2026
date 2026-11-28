@@ -14,7 +14,11 @@
     },
     {
       "id": 4,
-      "descricao": "Boi morreu em vão"
+      "descricao": "Boi morreu em vão de novo"
+    },
+    {
+      "id": 5,
+      "descricao": "Cru"
     }
   ],
   "status_pedido": [
