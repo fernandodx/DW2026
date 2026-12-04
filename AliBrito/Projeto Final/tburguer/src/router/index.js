@@ -1,7 +1,7 @@
 import { createRouter, createWebHistory } from "vue-router";
-import HomeView from "../views/HomeView.vue";
 import MenuView from "@/views/MenuView.vue";
 import PedidosView from "@/views/PedidosView.vue";
+import ConfiguracaoPedidoView from "@/views/ConfiguracaoPedidoView.vue";
 
 const routes = [
   {
@@ -10,10 +10,15 @@ const routes = [
     component: MenuView,
   },
   {
+    path: "/config-pedido",
+    name: "config-pedido",
+    component: ConfiguracaoPedidoView,
+  },
+  {
     path: "/pedidos",
     name: "pedidosview",
     component: PedidosView,
-  }
+  },
 ];
 
 const router = createRouter({
@@ -22,5 +27,3 @@ const router = createRouter({
 });
 
 export default router;
-
-/* eslint-disable */

@@ -1,15 +1,11 @@
 <template>
-    <div>
-        <h1>Pedidos</h1>
-    </div>
+  <div>
+    <h1>Pedidos</h1>
+  </div>
 </template>
 
 <script>
-
 export default {
-    name: 'PedidosView',
-}
+  name: "PedidosView",
+};
 </script>
-<style scoped>
-
-</style>
