@@ -40,7 +40,7 @@ export default {
   },
   methods: {
     async consultarMenu() {
-      const response = await fetch("http://localhost:3000/menu");
+      const response = await fetch(`${this.$apiUrl}/menu`);
       const jsonObj = await response.json();
       this.listaMenu = jsonObj.burgues;
     },
