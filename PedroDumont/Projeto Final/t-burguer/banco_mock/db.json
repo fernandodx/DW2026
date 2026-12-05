@@ -1,0 +1,288 @@
+{
+  "tipos_motor": [
+    {
+      "id": 1,
+      "descricao": "Original"
+    },
+    {
+      "id": 2,
+      "descricao": "Turbo Bolt-on"
+    },
+    {
+      "id": 3,
+      "descricao": "Motor Swap"
+    },
+    {
+      "id": 4,
+      "descricao": "Built Engine"
+    }
+  ],
+  "tipos_cambio": [
+    {
+      "id": 1,
+      "descricao": "Manual"
+    },
+    {
+      "id": 2,
+      "descricao": "Automático"
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido em espera"
+    },
+    {
+      "id": 2,
+      "descricao": "Em produção"
+    },
+    {
+      "id": 3,
+      "descricao": "A caminho"
+    },
+    {
+      "id": 4,
+      "descricao": "Entregue"
+    },
+    {
+      "id": 5,
+      "descricao": "Pedido pendente"
+    },
+    {
+      "id": 6,
+      "descricao": "Pedido realizado"
+    }
+  ],
+  "pedidos": [
+    {
+      "nome": "Fernando",
+      "ponto": {
+        "id": 1,
+        "descricao": "Ao ponto"
+      },
+      "bebidas": [
+        {
+          "id": 1,
+          "nome": "Coca Cola Lata 310 ml",
+          "descricao": "",
+          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431408651d7d30645b9_75_75.jpeg",
+          "valor": 6,
+          "eh_novidade": false
+        },
+        {
+          "id": 3,
+          "nome": "Coca Cola Zero Lata 310 ml",
+          "descricao": "",
+          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431455651d7d5fd3661_75_75.jpeg",
+          "valor": 6,
+          "eh_novidade": false
+        }
+      ],
+      "complemento": [
+        {
+          "id": 1,
+          "nome": "Combo Bebida + Batata",
+          "descricao": "Batata ondulada sequinha e crocante temperada com lemon pepper + bebida de sua escolha",
+          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431534651d7daeba24e_75_75.jpeg",
+          "valor": 11,
+          "eh_novidade": true
+        },
+        {
+          "id": 2,
+          "nome": "Batata ondulada sequinha e crocante temperada com lemon pepper",
+          "descricao": "",
+          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431513651d7d99094b6_75_75.jpeg",
+          "valor": 7,
+          "eh_novidade": false
+        }
+      ],
+      "burguer": {
+        "id": 1,
+        "nome": "Diretoria",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696429768651d76c8124dc_75_75.jpeg",
+        "descricao": "Delicioso pão de brioche selado na brasa com manteiga de leite, maionese especial de alho e ervas, tomate grelhado e defumado na brasa, suculento blend de 160 gramas, queijo derretido na brasa, molho suave de gorgonzola coberto de crispy de alho poró.",
+        "valor": 35,
+        "eh_novidade": true
+      },
+      "statusId": 5,
+      "id": 6
+    },
+    {
+      "nome": "Fenrnado",
+      "ponto": {
+        "id": 2,
+        "descricao": "Bem passada"
+      },
+      "bebidas": [
+        {
+          "id": 1,
+          "nome": "Coca Cola Lata 310 ml",
+          "descricao": "",
+          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431408651d7d30645b9_75_75.jpeg",
+          "valor": 6,
+          "eh_novidade": false
+        }
+      ],
+      "complemento": [
+        {
+          "id": 1,
+          "nome": "Combo Bebida + Batata",
+          "descricao": "Batata ondulada sequinha e crocante temperada com lemon pepper + bebida de sua escolha",
+          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431534651d7daeba24e_75_75.jpeg",
+          "valor": 11,
+          "eh_novidade": true
+        }
+      ],
+      "burguer": {
+        "id": 7,
+        "nome": "Churrasqueto",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/16978359266532eb960c34d_75_75.jpeg",
+        "descricao": "Delicioso hambúrguer no pão de brioche selado na brasa, com manteiga de leite, maionese especial com toque de alho e ervas, suculento blend de 120 gramas, triplo queijo cheddar derretido na brasa.",
+        "valor": 15,
+        "eh_novidade": true
+      },
+      "statusId": 5,
+      "id": 7
+    }
+  ],
+  "opcionais": {
+    "complemento": [
+      {
+        "id": 1,
+        "nome": "Combo Bebida + Batata",
+        "descricao": "Batata ondulada sequinha e crocante temperada com lemon pepper + bebida de sua escolha",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431534651d7daeba24e_75_75.jpeg",
+        "valor": 11,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "Batata ondulada sequinha e crocante temperada com lemon pepper",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431513651d7d99094b6_75_75.jpeg",
+        "valor": 7,
+        "eh_novidade": false
+      }
+    ],
+    "bebidas": [
+      {
+        "id": 1,
+        "nome": "Coca Cola Lata 310 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431408651d7d30645b9_75_75.jpeg",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Shweppes Citrus 310 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/16966989566521924cc9418_75_75.jpeg",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Coca Cola Zero Lata 310 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431455651d7d5fd3661_75_75.jpeg",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Del Valle Uva Lata 290 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431434651d7d4a1e285_75_75.jpeg",
+        "valor": 7,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "carros": {
+    "limitado": [
+      {
+        "id": 1,
+        "nome": "Skyline GT-R",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/0/06/Nissan_Skyline_GT-R_R34_V_Spec_II.jpg",
+        "descricao": "Nissan Skyline GT-R R34 com motor RB26DETT, tração integral ATTESA, turbo twin e escape esportivo titanium.",
+        "valor": 1200000,
+        "eh_novidade": false
+      }
+    ],
+    "cars": [
+      {
+        "id": 1,
+        "nome": "Supra Turbo",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Toyota_Supra_Turbo_-_45324969791.jpg",
+        "descricao": "Toyota Supra MK4 com motor 2JZ-GTE, turbo single, câmbio manual de 6 marchas, suspensão coilover e bodykit widebody completo.",
+        "valor": 450000,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "RX-7 FD",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/8/8c/1994_Mazda_RX-7_R2_in_Vintage_Red%2C_front_left_%28Lime_Rock%29.jpg",
+        "descricao": "Mazda RX-7 FD3S com motor rotativo 13B-REW bi-turbo, câmbio manual, suspensão rebaixada e kit aerodinâmico RE-Amemiya.",
+        "valor": 320000,
+        "eh_novidade": true
+      },
+      {
+        "id": 3,
+        "nome": "Civic Type R",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/7/71/2024_Honda_Civic_Type_R%2C_front_right%2C_06-15-2024.jpg",
+        "descricao": "Honda Civic Type R EK9 com motor B16B VTEC, câmbio manual curto, rodas esportivas leves e intercooler frontal.",
+        "valor": 180000,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Silvia S15",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/1/10/Nissan_Silvia_S15_001.JPG",
+        "descricao": "Nissan Silvia S15 com motor SR20DET turbo, câmbio manual, suspensão a ar e preparo para drift completo.",
+        "valor": 280000,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Lancer Evolution",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/9/91/2017-04-02_Mitsubishi_Lancer_Evolution_X_MR_SST_14_%282%29.jpg",
+        "descricao": "Mitsubishi Lancer Evolution IX com motor 4G63T, tração integral AWC, turbo híbrido e escape esportivo de alta performance.",
+        "valor": 250000,
+        "eh_novidade": true
+      },
+      {
+        "id": 6,
+        "nome": "Impreza WRX STI",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/d/d0/2022_Subaru_WRX_Sport-Tech_in_World_Rally_Blue_Pearl%2C_Front_Left%2C_06-03-2022.jpg",
+        "descricao": "Subaru Impreza WRX STI com motor boxer EJ207, turbo twin-scroll, câmbio manual de 6 marchas e suspensão rally-tuned.",
+        "valor": 230000,
+        "eh_novidade": false
+      },
+      {
+        "id": 7,
+        "nome": "NSX Type R",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Honda_NSX_Type_R_Front_Quarter.jpg",
+        "descricao": "Honda NSX Type R com motor V6 VTEC naturalmente aspirado, chassi em alumínio, câmbio manual e aerodinâmica de pista.",
+        "valor": 900000,
+        "eh_novidade": true
+      },
+      {
+        "id": 8,
+        "nome": "S2000",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/d/dc/HondaS2000-004.jpg",
+        "descricao": "Honda S2000 com motor F20C naturalmente aspirado de alta rotação, câmbio manual curto e suspensão esportiva de pista.",
+        "valor": 200000,
+        "eh_novidade": false
+      },
+      {
+        "id": 9,
+        "nome": "MX-5 Miata",
+        "foto": "https://upload.wikimedia.org/wikipedia/commons/9/95/Mazda_Roadster_%28MX-5%29_by_Negawa_Bridge_%28cropped%29.jpg",
+        "descricao": "Mazda MX-5 Miata NA com motor naturalmente aspirado leve, câmbio manual preciso e setup de suspensão esportiva balanceada.",
+        "valor": 90000,
+        "eh_novidade": false
+      }
+    ]
+  }
+}
