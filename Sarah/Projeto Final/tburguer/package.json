@@ -1,10 +1,11 @@
 {
-  "name": "tburguer",
+  "name": "monteiro-pizzaria",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "serve": "vue-cli-service serve",
     "build": "vue-cli-service build",
+    "backend": "npm --prefix backend start",
     "bancojson": "json-server --watch banco_mock/db.json"
   },
   "dependencies": {

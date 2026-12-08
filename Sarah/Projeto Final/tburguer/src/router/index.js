@@ -10,6 +10,10 @@ const routes = [
     component: MenuView,
   },
   {
+    path: "/menu",
+    redirect: "/",
+  },
+  {
     path: "/config-pedido",
     name: "config-pedido",
     component: ConfiguracaoPedidoView,

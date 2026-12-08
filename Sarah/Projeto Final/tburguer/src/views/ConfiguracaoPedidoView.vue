@@ -1,9 +1,18 @@
 <template>
   <div>
     <div class="d-flex justify-content-between align-items-center mb-4">
-      <h1 class="h3 mb-0">Personalize seu pedido</h1>
+      <div class="text-start">
+        <h2 class="font-serif-pizza h3 fw-bold mb-1">Personalize sua Pizza</h2>
+        <p class="text-muted small mb-0">
+          Escolha o tamanho, tipo de massa, bordas recheadas e bebidas.
+        </p>
+      </div>
+      <router-link to="/" class="btn btn-outline-secondary btn-sm">
+        <i class="bi bi-arrow-left me-1"></i>Voltar ao Cardápio
+      </router-link>
     </div>
-    <pedido-component :burguer="hamburguerSelecionado" />
+
+    <pedido-component :pizza="pizzaSelecionada" />
   </div>
 </template>
 
@@ -17,15 +26,35 @@ export default {
   },
   data() {
     return {
-      hamburguerSelecionado: null,
+      pizzaSelecionada: null,
     };
   },
-  mounted() {
-    const query = this.$route.query;
-    if (query.burguer) {
-      const decodeJson = decodeURIComponent(query.burguer);
-      this.hamburguerSelecionado = JSON.parse(decodeJson);
-    }
+  created() {
+    this.carregarPizzaDaRota();
+  },
+  watch: {
+    "$route.query": {
+      deep: true,
+      handler() {
+        this.carregarPizzaDaRota();
+      },
+    },
+  },
+  methods: {
+    carregarPizzaDaRota() {
+      const query = this.$route.query;
+      const rawPizza = query.pizza || query.burguer;
+      if (rawPizza) {
+        try {
+          const decodeJson = decodeURIComponent(rawPizza);
+          this.pizzaSelecionada = JSON.parse(decodeJson);
+        } catch {
+          this.pizzaSelecionada = null;
+        }
+      } else {
+        this.pizzaSelecionada = null;
+      }
+    },
   },
 };
 </script>
