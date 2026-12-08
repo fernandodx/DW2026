@@ -2,9 +2,9 @@
 
 Aplicação web completa para gestão de cardápio e pedidos de uma pizzaria artesanal (**Monteiro Pizzaria**), desenvolvida a partir do projeto base *T-Burguer* com foco em **identidade visual completa**, **melhorias de usabilidade**, **publicação em nuvem** e **backend próprio com banco de dados relacional**.
 
-> **Links da Entrega (atualizar após o deploy):**
+> **Links da Entrega:**
 > - **Site publicado (Vercel):** `[INSIRA_AQUI_O_LINK_DA_VERCEL]`
-> - **API publicada (Backend próprio):** `[INSIRA_AQUI_O_LINK_DA_API]`
+> - **API publicada (Backend próprio no Render):** https://monteiro-pizzaria.onrender.com
 
 ---
 
@@ -130,3 +130,5 @@ npm run build
    - Em *Environment Variables*, adicione `VUE_APP_API_BASE_URL` com a URL pública do backend criado no passo anterior (e atualize `.env.production` se preferir).
    - *Build Command:* `npm run build` | *Output Directory:* `dist`.
    - Após o deploy, atualize os links no topo deste `README.md` e use o mesmo conteúdo deste README na descrição do **Pull Request**.
+
+Usei IA (Antigravit) como apoio e desenvolvinmento deste projeto. Por isso também fiz o Item 5, conforme os critérios de avaliação.

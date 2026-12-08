@@ -4,6 +4,7 @@ import router from "./router";
 
 const app = createApp(App);
 
-app.config.globalProperties.$apiUrl = process.env.VUE_APP_API_BASE_URL;
+const rawApiUrl = process.env.VUE_APP_API_BASE_URL || "";
+app.config.globalProperties.$apiUrl = rawApiUrl.replace(/\/+$/, "");
 
 app.use(router).mount("#app");
