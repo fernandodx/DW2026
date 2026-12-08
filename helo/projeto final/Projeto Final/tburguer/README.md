@@ -4,11 +4,10 @@ Projeto final da disciplina, feito a partir do **T-Burguer**. A hamburgueria vir
 
 | | Link |
 |---|---|
-| 🌐 Site publicado (Vercel) | **https://SEU-SITE.vercel.app** |
+| 🌐 Site publicado (Vercel) | **https://dw2026-tburguer.vercel.app** |
 | 🧪 API mock (json-server publicado) | **https://roxo-acai-mock.onrender.com** |
 | ⚙️ Backend próprio (Item 5) | **https://roxo-acai-api.onrender.com** |
 
-> Troque os links acima pelos endereços reais depois do deploy.
 
 ---
 
