@@ -3,7 +3,7 @@
 Aplicação web completa para gestão de cardápio e pedidos de uma pizzaria artesanal (**Monteiro Pizzaria**), desenvolvida a partir do projeto base *T-Burguer* com foco em **identidade visual completa**, **melhorias de usabilidade**, **publicação em nuvem** e **backend próprio com banco de dados relacional**.
 
 > **Links da Entrega:**
-> - **Site publicado (Vercel):** `[INSIRA_AQUI_O_LINK_DA_VERCEL]`
+> - **Site publicado (Vercel):** https://dw2026-tburguer-two.vercel.app
 > - **API publicada (Backend próprio no Render):** https://monteiro-pizzaria.onrender.com
 
 ---
