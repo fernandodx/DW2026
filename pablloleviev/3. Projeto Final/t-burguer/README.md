@@ -1,3 +1,5 @@
+> ⚠️ **AVISO AO PROFESSOR:** a API está no plano gratuito do Render, que "dorme" após alguns minutos sem uso. **Na primeira abertura do site o cardápio pode levar cerca de 1 minuto para aparecer.** Não é erro: aguarde e atualize a página. Depois disso funciona normalmente.
+
 # Grão Raro — cafeteria de especialidade
 
 Projeto Final (N2) de Desenvolvimento Web. Partiu do **T-Burguer** feito em sala e foi convertido em um site para uma cafeteria de especialidade, a **Grão Raro**.
