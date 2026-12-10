@@ -62,7 +62,8 @@ contratos de API e tratamento de falhas de forma representativa.
 - Pagamentos reais, emissão fiscal, frete, logística e comunicação com ERP.
 - Recuperação de senha por e-mail, MFA, SSO e gestão avançada de papéis.
 - Garantia de disponibilidade de produção, monitoramento ou suporte comercial.
-- Hospedagem e publicação no GitHub/Render/Vercel pelo agente.
+- Hospedagem pública só está incluída quando o ambiente externo e suas
+  credenciais forem informados; o repositório GitHub é parte da entrega.
 
 ## 6. Regras de negócio
 

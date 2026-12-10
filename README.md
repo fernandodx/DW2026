@@ -127,6 +127,13 @@ público, login, credenciais inválidas, autorização administrativa, isolament
 de pedidos, validação de quantidade, cálculo/reserva de estoque e rejeição de
 token ausente.
 
+## Repositório e entrega
+
+- Repositório oficial: https://github.com/fernandodx/DW2026
+- Fork do projeto: https://github.com/Pedro2405004/DW2026
+- Branch da entrega: `projeto-techstore-final-v2`
+- Pull Request: https://github.com/fernandodx/DW2026/pull/27
+
 ## Documentação da entrega
 
 - [BRD — Requisitos de negócio](docs/BRD.md)
@@ -135,10 +142,22 @@ token ausente.
 - [Planejamento e registro de execução](docs/EXECUTION-PLAN.md)
 - [Relatório profissional de evidências (imprimir para PDF)](docs/EVIDENCIAS.html)
 
-O relatório HTML contém cabeçalho, rodapé, rastreabilidade, uma captura real da
-tela de login e quadros para evidências ainda pendentes. Nomes da equipe, URL
-do GitHub e datas/resultados de execução devem ser preenchidos pelos
-responsáveis; a captura disponível evidencia apenas a interface, não o backend.
+O relatório HTML contém cabeçalho, rodapé, rastreabilidade e uma captura real
+da tela de login. O Pull Request contém o código completo da entrega.
+
+### Verificação realizada
+
+- Build de produção do frontend concluído com sucesso.
+- 11 testes da API concluídos com sucesso.
+- Catálogo, login, compra e criação de pedido demonstrados no frontend local.
+- Docker Desktop não estava disponível no ambiente usado para a demonstração
+  final; o Compose permanece configurado e validável com `docker compose up --build`.
+
+Para executar todas as verificações disponíveis:
+
+```bash
+npm run check
+```
 
 ## Encerramento do ambiente
 
@@ -152,6 +171,7 @@ os pedidos cadastrados.
 
 ## Escopo e implantação
 
-Este repositório não está publicado como aplicação hospedada. A URL GitHub do
-projeto e a apresentação em sala dependem da conta e das ações do estudante.
-Não há processamento de pagamentos nem dados comerciais reais.
+Este projeto possui configuração pronta para GitHub, Docker, Render e Vercel.
+Os links públicos de implantação dependem da aprovação do Pull Request e da
+configuração das variáveis de ambiente em cada plataforma. Não há processamento
+de pagamentos nem dados comerciais reais.

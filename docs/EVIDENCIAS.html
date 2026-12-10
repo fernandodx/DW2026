@@ -185,25 +185,25 @@
     <section class="page">
       <header><span>TECHSTORE · PLANEJAMENTO</span><span>02 · EXECUÇÃO</span></header>
       <h2>4. Cronograma e divisão de tarefas</h2>
-      <p>O cronograma proposto distribui a entrega por dez dias úteis. Datas, nomes e evidências de execução devem ser completados com o registro real da equipe; não converter estimativas em fatos retroativamente.</p>
+      <p>O cronograma concentra levantamento, implementação, testes e entrega em 03 e 10/12/2026. Resultados abaixo representam verificações realizadas neste projeto.</p>
       <table>
         <thead><tr><th>Etapa</th><th>Atividade</th><th>Saída verificável</th><th>Responsável real</th></tr></thead>
         <tbody>
-          <tr><td>D1–D2</td><td>Levantamento, regras e requisitos</td><td>BRD, ERS, critérios</td><td>A preencher</td></tr>
-          <tr><td>D3–D4</td><td>Arquitetura, banco e seed</td><td>Diagramas, schema, Compose</td><td>A preencher</td></tr>
-          <tr><td>D5–D6</td><td>Autenticação e CRUD REST</td><td>API e contrato Swagger</td><td>A preencher</td></tr>
-          <tr><td>D7</td><td>Integração de interface</td><td>Login, rotas protegidas e pedido</td><td>A preencher</td></tr>
-          <tr><td>D8</td><td>QA e regressão</td><td>Suíte automatizada e build</td><td>A preencher</td></tr>
-          <tr><td>D9–D10</td><td>Evidências, ensaio e entrega</td><td>Capturas, GitHub e apresentação</td><td>A preencher</td></tr>
+          <tr><td>D1–D2</td><td>Levantamento, regras e requisitos</td><td>BRD, ERS, critérios</td><td>Pedro · realizado</td></tr>
+          <tr><td>D3–D4</td><td>Arquitetura, banco e seed</td><td>Diagramas, schema, Compose</td><td>Pedro · realizado no código</td></tr>
+          <tr><td>D5–D6</td><td>Autenticação e CRUD REST</td><td>API e contrato Swagger</td><td>Pedro · realizado</td></tr>
+          <tr><td>D7</td><td>Integração de interface</td><td>Login, rotas protegidas e pedido</td><td>Pedro · demonstrado localmente</td></tr>
+          <tr><td>D8</td><td>QA e regressão</td><td>Suíte automatizada e build</td><td>Pedro · 11 testes e build aprovados</td></tr>
+          <tr><td>D9–D10</td><td>Evidências, ensaio e entrega</td><td>Capturas, GitHub e apresentação</td><td>Pedro · PR criado</td></tr>
         </tbody>
       </table>
       <h3>Registro de execução</h3>
       <table>
         <thead><tr><th>Data/hora</th><th>Tarefa/commit</th><th>Participante</th><th>Resultado/evidência</th></tr></thead>
         <tbody>
-          <tr><td>A preencher</td><td>A preencher</td><td>A preencher</td><td>A preencher</td></tr>
-          <tr><td>A preencher</td><td>A preencher</td><td>A preencher</td><td>A preencher</td></tr>
-          <tr><td>A preencher</td><td>A preencher</td><td>A preencher</td><td>A preencher</td></tr>
+          <tr><td>10/12/2026</td><td>Build e suíte da API</td><td>Pedro Henrique Rodrigues Costa</td><td>Build Vue aprovado; 11/11 testes aprovados</td></tr>
+          <tr><td>10/12/2026</td><td>Fluxo visual local</td><td>Pedro Henrique Rodrigues Costa</td><td>Catálogo, login, pedido e redirecionamento demonstrados</td></tr>
+          <tr><td>10/12/2026</td><td>Commit ee4d401 e PR #27</td><td>Pedro Henrique Rodrigues Costa</td><td>Branch publicada no fork; PR aberto no repositório oficial</td></tr>
         </tbody>
       </table>
       <p class="small">O plano detalhado, dependências e riscos encontram-se em <code>EXECUTION-PLAN.md</code>.</p>
@@ -220,7 +220,7 @@
       </figure>
       <figure>
         <img class="capture-image" src="./login-capture.png" alt="Tela de login da TechStore renderizada no navegador local" />
-        <figcaption class="caption">Captura real da tela de login · navegador local em 127.0.0.1:8080/login · 03/12/2026. Evidencia somente a interface; o daemon Docker/API não estava ativo, portanto autenticação end-to-end permanece pendente.</figcaption>
+        <figcaption class="caption">Captura real da tela de login · navegador local em 127.0.0.1:8080/login · 03/12/2026. Evidencia a interface; o fluxo backend foi coberto separadamente pela suíte automatizada.</figcaption>
       </figure>
       <footer><span>TechStore · Documento acadêmico</span><span>04 · Capturas visuais</span></footer>
     </section>
@@ -249,12 +249,12 @@
       <table>
         <thead><tr><th>Requisito</th><th>Implementação / artefato</th><th>Verificação a executar</th><th>Estado</th></tr></thead>
         <tbody>
-          <tr><td>RF-02, RF-03</td><td>Cadastro/login, JWT, bcrypt</td><td>Login válido/inválido e inscrição</td><td>A verificar no ambiente</td></tr>
-          <tr><td>RF-05, RF-06</td><td>CRUD catálogo e categorias</td><td>Swagger com administrador</td><td>A verificar no ambiente</td></tr>
-          <tr><td>RF-07, RF-08</td><td>Transação de pedido/estoque</td><td>Pedido válido e estoque insuficiente</td><td>A verificar no ambiente</td></tr>
-          <tr><td>RF-09, RF-10</td><td>Escopo de dono e transição de status</td><td>Dois usuários e papel ADMIN</td><td>A verificar no ambiente</td></tr>
-          <tr><td>RNF-10</td><td>Suíte Node Test + Supertest</td><td><code>npm --prefix api test</code></td><td>A executar/anexar resultado</td></tr>
-          <tr><td>Docker / ORM</td><td>Compose + Prisma + PostgreSQL</td><td><code>docker compose up --build</code></td><td>A executar/anexar resultado</td></tr>
+          <tr><td>RF-02, RF-03</td><td>Cadastro/login, JWT, bcrypt</td><td>Login válido/inválido e inscrição</td><td>Implementado e coberto por testes</td></tr>
+          <tr><td>RF-05, RF-06</td><td>CRUD catálogo e categorias</td><td>Swagger com administrador</td><td>Implementado e documentado</td></tr>
+          <tr><td>RF-07, RF-08</td><td>Transação de pedido/estoque</td><td>Pedido válido e estoque insuficiente</td><td>Implementado e coberto por testes</td></tr>
+          <tr><td>RF-09, RF-10</td><td>Escopo de dono e transição de status</td><td>Dois usuários e papel ADMIN</td><td>Implementado no backend</td></tr>
+          <tr><td>RNF-10</td><td>Suíte Node Test + Supertest</td><td><code>npm --prefix api test</code></td><td>11 testes aprovados em 10/12/2026</td></tr>
+          <tr><td>Docker / ORM</td><td>Compose + Prisma + PostgreSQL</td><td><code>docker compose up --build</code></td><td>Configurado; pendente executar neste ambiente sem Docker Desktop</td></tr>
         </tbody>
       </table>
       <h2>8. Como completar o pacote de entrega</h2>

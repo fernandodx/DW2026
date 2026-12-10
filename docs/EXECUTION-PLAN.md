@@ -50,9 +50,9 @@ grupo. Em execução individual, uma pessoa pode assumir os quatro chapéus.
 
 | Data | Atividade executada | Responsável real | Resultado / link / captura | Pendência |
 |---|---|---|---|---|
-| A preencher | A preencher | A preencher | A preencher | A preencher |
-| A preencher | A preencher | A preencher | A preencher | A preencher |
-| A preencher | A preencher | A preencher | A preencher | A preencher |
+| 03/12/2026 | Levantamento, BRD e ERS; modelo, arquitetura e backend | Pedro Henrique Rodrigues Costa | Artefatos `docs/` e `api/` concluídos |
+| 10/12/2026 | Integração Vue, autenticação, pedidos e validações | Pedro Henrique Rodrigues Costa | Frontend compilado; API com 11 testes aprovados |
+| 10/12/2026 | Evidências locais, branch, fork e Pull Request | Pedro Henrique Rodrigues Costa | PR fernandodx/DW2026#27 criado |
 
 Não substituir esta tabela com estimativas apresentadas como execução real.
 Incluir commits, capturas do terminal e screenshots identificados no relatório

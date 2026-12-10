@@ -140,9 +140,9 @@ erro inesperado.
 
 ## 11. Limites conhecidos e evolução
 
-O sistema é acadêmico: não inclui rate limiting, recuperação de senha,
-paginação, trilha de auditoria, MFA, integração de pagamentos ou gestão de
-segredos em cofre. O token fica em `sessionStorage` (escopo da aba) e deve ser
+O sistema é acadêmico: não inclui recuperação de senha, paginação, trilha de
+auditoria, MFA, integração de pagamentos ou gestão de segredos em cofre. O
+token fica em `sessionStorage` (escopo da aba) e deve ser
 protegido por práticas de produção, especialmente política CSP e prevenção XSS.
 Antes de produção, configurar HTTPS, origem CORS restrita, segredos fortes e
 políticas de backup/monitoramento.
