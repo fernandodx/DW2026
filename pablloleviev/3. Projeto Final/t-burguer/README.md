@@ -2,7 +2,7 @@
 
 Projeto Final (N2) de Desenvolvimento Web. Partiu do **T-Burguer** feito em sala e foi convertido em um site para uma cafeteria de especialidade, a **Grão Raro**.
 
-- **Site publicado (Vercel):** _pendente_
+- **Site publicado (Vercel):** https://grao-raro-eta.vercel.app
 - **API publicada (Render):** https://api-tburguer-4pqi.onrender.com (repo: https://github.com/pablloleviev/api-tburguer)
 
 ## O que foi feito
@@ -36,8 +36,8 @@ npm run serve       # site em http://localhost:8080
 ## Publicação
 
 1. **Site (Vercel):** importar o repositório e definir `VUE_APP_API_URL` com a URL da API.
-2. **API (Render):** seguir o guia do professor com o `banco_mock/db.json`.
+2. **API (Render):** repositório `api-tburguer` (Express), Build `npm install` e Start `npm start`.
 
-## Pendente
+## Desafio 5 — backend próprio
 
-- Desafio 5 (backend próprio) não foi feito.
+O json-server foi substituído por uma API própria em Node + Express (repositório `api-tburguer`), com as mesmas rotas e validação dos campos obrigatórios no servidor.
