@@ -2,8 +2,8 @@
 
 Projeto Final (N2) de Desenvolvimento Web. Partiu do **T-Burguer** feito em sala e foi convertido em um site para uma cafeteria de especialidade, a **Grão Raro**.
 
-- **Site publicado (Vercel):** _colar aqui o link após o deploy_
-- **API publicada (Render):** _colar aqui o link após o deploy_
+- **Site publicado (Vercel):** _pendente_
+- **API publicada (Render):** https://api-tburguer-4pqi.onrender.com (repo: https://github.com/pablloleviev/api-tburguer)
 
 ## O que foi feito
 
