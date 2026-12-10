@@ -5,7 +5,7 @@
         T-Burguer
       </router-link>
       <div class="navbar-nav flex-row gap-3">
-        <router-link class="nav-link text-warning" to="/menu">Menu</router-link>
+        <router-link class="nav-link text-warning" to="/">Menu</router-link>
         <router-link class="nav-link text-warning" to="/pedidos"
           >Pedidos</router-link
         >

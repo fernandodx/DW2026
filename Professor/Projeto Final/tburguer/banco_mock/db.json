@@ -14,7 +14,11 @@
     },
     {
       "id": 4,
-      "descricao": "Boi morreu em vão"
+      "descricao": "Boi morreu em vão de novo"
+    },
+    {
+      "id": 5,
+      "descricao": "Cru"
     }
   ],
   "status_pedido": [
@@ -94,7 +98,7 @@
         "valor": 35,
         "eh_novidade": true
       },
-      "statusId": 5,
+      "statusId": 4,
       "id": 6
     },
     {
@@ -131,7 +135,7 @@
         "valor": 15,
         "eh_novidade": true
       },
-      "statusId": 5,
+      "statusId": 3,
       "id": 7
     }
   ],
@@ -185,6 +189,14 @@
         "descricao": "",
         "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431434651d7d4a1e285_75_75.jpeg",
         "valor": 7,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Cerveja 330ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431434651d7d4a1e285_75_75.jpeg",
+        "valor": 16,
         "eh_novidade": false
       }
     ]
