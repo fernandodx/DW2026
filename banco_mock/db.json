@@ -1,0 +1,167 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Notebook Gamer Legion 5",
+      "descricao": "Notebook com processador Ryzen 7, 16 GB RAM e placa RTX.",
+      "preco": 6499.9,
+      "categoria": "Computadores e notebooks",
+      "imagem": "https://images.unsplash.com/photo-1603302576837-37561b2e2302?auto=format&fit=crop&w=700&q=80",
+      "estoque": 8,
+      "promocao": true,
+      "tipo": "limitado"
+    },
+    {
+      "id": 2,
+      "nome": "Notebook Ultrafino 14",
+      "descricao": "Leve e potente para estudo e trabalho, com SSD NVMe.",
+      "preco": 3299.9,
+      "categoria": "Computadores e notebooks",
+      "imagem": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=700&q=80",
+      "estoque": 12,
+      "promocao": false
+    },
+    {
+      "id": 3,
+      "nome": "AMD Ryzen 7 7800X3D",
+      "descricao": "Processador de alto desempenho com tecnologia 3D V-Cache.",
+      "preco": 2199.9,
+      "categoria": "Processadores",
+      "imagem": "https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=700&q=80",
+      "estoque": 15,
+      "promocao": true,
+      "tipo": "limitado"
+    },
+    {
+      "id": 4,
+      "nome": "Intel Core i7-14700K",
+      "descricao": "Processador 20 nucleos para jogos, criacao e produtividade.",
+      "preco": 2449.9,
+      "categoria": "Processadores",
+      "imagem": "https://images.unsplash.com/photo-1555617778-02518510b9fa?auto=format&fit=crop&w=700&q=80",
+      "estoque": 10,
+      "promocao": false
+    },
+    {
+      "id": 5,
+      "nome": "GeForce RTX 4070 Super",
+      "descricao": "Placa de video 12 GB GDDR6X com ray tracing.",
+      "preco": 4799.9,
+      "categoria": "Placas de video",
+      "imagem": "https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=700&q=80",
+      "estoque": 6,
+      "promocao": true
+    },
+    {
+      "id": 6,
+      "nome": "AMD Radeon RX 7700 XT",
+      "descricao": "Placa de video para jogos em alta resolucao.",
+      "preco": 2999.9,
+      "categoria": "Placas de video",
+      "imagem": "https://images.unsplash.com/photo-1587202372775-e229f172b9d7?auto=format&fit=crop&w=700&q=80",
+      "estoque": 7,
+      "promocao": false
+    },
+    {
+      "id": 7,
+      "nome": "Memoria DDR5 32 GB",
+      "descricao": "Kit 2x16 GB de 6000 MHz para plataformas atuais.",
+      "preco": 799.9,
+      "categoria": "Memorias RAM",
+      "imagem": "https://images.unsplash.com/photo-1562976540-1502c2145186?auto=format&fit=crop&w=700&q=80",
+      "estoque": 20,
+      "promocao": true
+    },
+    {
+      "id": 8,
+      "nome": "Memoria DDR4 RGB 16 GB",
+      "descricao": "Kit 2x8 GB com iluminacao RGB e perfil XMP.",
+      "preco": 449.9,
+      "categoria": "Memorias RAM",
+      "imagem": "https://images.unsplash.com/photo-1546484475-7f7bd55792da?auto=format&fit=crop&w=700&q=80",
+      "estoque": 18,
+      "promocao": false
+    },
+    {
+      "id": 9,
+      "nome": "SSD NVMe 2 TB",
+      "descricao": "Armazenamento ultrarrapido com leitura ate 7300 MB/s.",
+      "preco": 899.9,
+      "categoria": "Armazenamento SSD e HD",
+      "imagem": "https://images.unsplash.com/photo-1597872200969-2b65d56bd16b?auto=format&fit=crop&w=700&q=80",
+      "estoque": 14,
+      "promocao": true
+    },
+    {
+      "id": 10,
+      "nome": "HD Externo 4 TB",
+      "descricao": "Disco externo USB 3.0 para backup e armazenamento.",
+      "preco": 679.9,
+      "categoria": "Armazenamento SSD e HD",
+      "imagem": "https://images.unsplash.com/photo-1531492746076-161ca9bcad58?auto=format&fit=crop&w=700&q=80",
+      "estoque": 11,
+      "promocao": false
+    },
+    {
+      "id": 11,
+      "nome": "Teclado Mecânico RGB",
+      "descricao": "Switches tacteis, layout ABNT2 e iluminacao RGB.",
+      "preco": 549.9,
+      "categoria": "Perifericos",
+      "imagem": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=700&q=80",
+      "estoque": 25,
+      "promocao": true
+    },
+    {
+      "id": 12,
+      "nome": "Mouse Gamer 26K DPI",
+      "descricao": "Sensor preciso, 8 botoes programaveis e peso leve.",
+      "preco": 299.9,
+      "categoria": "Perifericos",
+      "imagem": "https://images.unsplash.com/photo-1527814050087-3793815479db?auto=format&fit=crop&w=700&q=80",
+      "estoque": 30,
+      "promocao": false
+    },
+    {
+      "id": 13,
+      "nome": "Monitor Gamer 27 IPS",
+      "descricao": "QHD, 165 Hz, 1 ms e suporte HDR.",
+      "preco": 1899.9,
+      "categoria": "Monitores",
+      "imagem": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?auto=format&fit=crop&w=700&q=80",
+      "estoque": 9,
+      "promocao": true
+    },
+    {
+      "id": 14,
+      "nome": "Monitor Ultrawide 34",
+      "descricao": "Painel ultrawide para produtividade e jogos.",
+      "preco": 2499.9,
+      "categoria": "Monitores",
+      "imagem": "https://images.unsplash.com/photo-1527443195645-3c4563e6d4c1?auto=format&fit=crop&w=700&q=80",
+      "estoque": 5,
+      "promocao": false
+    },
+    {
+      "id": 15,
+      "nome": "Hub USB-C 7 em 1",
+      "descricao": "Adaptador com HDMI, USB, leitor SD e Ethernet.",
+      "preco": 249.9,
+      "categoria": "Acessorios",
+      "imagem": "https://images.unsplash.com/photo-1625842268584-8f3296236761?auto=format&fit=crop&w=700&q=80",
+      "estoque": 22,
+      "promocao": false
+    },
+    {
+      "id": 16,
+      "nome": "Headset Sem Fio",
+      "descricao": "Som surround, microfone removivel e 30h de bateria.",
+      "preco": 699.9,
+      "categoria": "Acessorios",
+      "imagem": "https://images.unsplash.com/photo-1599669454699-248893623440?auto=format&fit=crop&w=700&q=80",
+      "estoque": 13,
+      "promocao": true
+    }
+  ],
+  "pedidos": []
+}
