@@ -1,0 +1,116 @@
+{
+  "menu": {
+    "cookies": [
+      {
+        "id": 1,
+        "nome": "Tradicional",
+        "foto": "/img/tradicional.png",
+        "descricao": "Massa dourada com gotas de chocolate.",
+        "tipo": "fixo"
+      },
+      {
+        "id": 2,
+        "nome": "Red Velvet",
+        "foto": "/img/red-velvet.png",
+        "descricao": "Massa red velvet com gotas de chocolate branco.",
+        "tipo": "fixo"
+      },
+      {
+        "id": 3,
+        "nome": "Kinder Bueno",
+        "foto": "/img/kinder-bueno.png",
+        "descricao": "Cookie com pedaços de Kinder Bueno.",
+        "tipo": "fixo"
+      },
+      {
+        "id": 4,
+        "nome": "Meio Amargo",
+        "foto": "/img/meio-amargo.png",
+        "descricao": "Massa de cacau com gotas de chocolate meio amargo.",
+        "tipo": "fixo"
+      }
+    ],
+    "limitado": [
+      {
+        "id": 5,
+        "nome": "Pistache",
+        "foto": "/img/pistache.png",
+        "descricao": "Cookie com pistaches e recheio cremoso de pistache.",
+        "tipo": "limitado"
+      },
+      {
+        "id": 6,
+        "nome": "Ferrero Rocher",
+        "foto": "/img/ferrero-rocher.png",
+        "descricao": "Cookie de chocolate com avelã e Ferrero Rocher.",
+        "tipo": "limitado"
+      }
+    ]
+  },
+  "tamanhos": [
+    {
+      "id": 1,
+      "descricao": "Pequeno",
+      "valorCentavos": 790
+    },
+    {
+      "id": 2,
+      "descricao": "Grande",
+      "valorCentavos": 1450
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Recebido"
+    },
+    {
+      "id": 2,
+      "descricao": "Em preparo"
+    },
+    {
+      "id": 3,
+      "descricao": "Concluído"
+    }
+  ],
+  "pedidos": [
+    {
+      "nome": "Mellyssa Silva Soares",
+      "cookie": {
+        "id": 1,
+        "nome": "Tradicional",
+        "foto": "/img/tradicional.png",
+        "descricao": "Massa dourada com gotas de chocolate.",
+        "tipo": "fixo"
+      },
+      "tamanho": {
+        "id": 1,
+        "descricao": "Pequeno",
+        "valorCentavos": 790
+      },
+      "quantidade": 1,
+      "totalCentavos": 790,
+      "statusId": 1,
+      "id": 1
+    },
+    {
+      "nome": "Karolina Pereira",
+      "cookie": {
+        "id": 4,
+        "nome": "Meio Amargo",
+        "foto": "/img/meio-amargo.png",
+        "descricao": "Massa de cacau com gotas de chocolate meio amargo.",
+        "tipo": "fixo"
+      },
+      "tamanho": {
+        "id": 2,
+        "descricao": "Grande",
+        "valorCentavos": 1450
+      },
+      "quantidade": 3,
+      "totalCentavos": 4350,
+      "statusId": 1,
+      "id": 2
+    }
+  ]
+}
