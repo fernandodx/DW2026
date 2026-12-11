@@ -1,5 +1,9 @@
 {
-  "rewrites": [
-    { "source": "/(.*)", "destination": "/index.html" }
+  "routes": [
+    { "src": "/api/produtos", "dest": "/api/produtos.js" },
+    { "src": "/api/pedidos", "dest": "/api/pedidos.js" },
+    { "src": "/api/pedidos/([^/]+)", "dest": "/api/pedidos/[id].js?id=$1" },
+    { "handle": "filesystem" },
+    { "src": "/(.*)", "dest": "/index.html" }
   ]
 }
