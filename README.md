@@ -62,7 +62,8 @@ npm install
 npm run serve
 ```
 
-O frontend usa por padrão `http://localhost:3001/api`. Para mudar a URL, crie
+O frontend usa por padrão `/api` em produção e na raiz do projeto. Para apontar
+para outra API, crie
 `.env.local` na raiz:
 
 ```env

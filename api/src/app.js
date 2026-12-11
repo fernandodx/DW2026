@@ -56,6 +56,12 @@ function createApp({ prisma, jwtSecret, frontendUrl = "http://localhost:8080" })
 
   const app = express();
   const allowedOrigins = frontendUrl.split(",").map((origin) => origin.trim());
+  const corsOrigin =
+    allowedOrigins.includes("*")
+      ? true
+      : (origin, callback) => {
+          callback(null, allowedOrigins.includes(origin));
+        };
   const auth = authenticate(jwtSecret);
   const authRateLimit = rateLimit({
     windowMs: 15 * 60 * 1000,
@@ -72,7 +78,7 @@ function createApp({ prisma, jwtSecret, frontendUrl = "http://localhost:8080" })
   });
 
   app.use(helmet());
-  app.use(cors({ origin: allowedOrigins }));
+  app.use(cors({ origin: corsOrigin }));
   app.use(express.json({ limit: "32kb" }));
 
   app.get("/api/health", (req, res) => res.json({ status: "ok" }));
