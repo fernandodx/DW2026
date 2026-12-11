@@ -105,4 +105,3 @@ na própria máquina e não é um endereço acessível aos visitantes do site.
 ### Links publicados
 
 - **Site:** [Forno & Fatia na Vercel](https://pizzaria-bay-seven.vercel.app/)
-- **API:** adicione aqui a URL pública do serviço Node quando for publicada.
