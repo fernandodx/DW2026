@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: techstore-api
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm run api
+    envVars:
+      - key: NODE_ENV
+        value: production
