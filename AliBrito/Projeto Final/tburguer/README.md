@@ -78,6 +78,25 @@ Render.
 4. Se mudar o endereço da API depois, atualize `VUE_APP_API_URL` na Vercel e
    faça um novo deploy do front-end.
 
+### Corrigir `Failed to fetch` na Vercel
+
+O front-end estático não executa o `json-server`; ele precisa de uma API
+publicada separadamente. `localhost:3000` só funciona durante o desenvolvimento
+na própria máquina e não é um endereço acessível aos visitantes do site.
+
+1. Publique/inicie o serviço `server.js` em um host Node e copie a URL pública
+   HTTPS, por exemplo `https://minha-api.onrender.com`.
+2. Abra essa URL seguida de `/pizzas` no navegador. A resposta precisa ser uma
+   lista JSON; se não abrir, confira se o serviço está ativo e os logs do host.
+3. Na Vercel, abra o projeto em **Settings → Environment Variables** e adicione
+   `VUE_APP_API_URL` com somente a origem da API, como
+   `https://minha-api.onrender.com` (sem `/pizzas`), para o ambiente **Production**.
+4. Salve a variável e faça **Redeploy** do último deploy. Variáveis `VUE_APP_*`
+   são incluídas no build do Vue: salvar a variável sem reconstruir o site não
+   altera o bundle já publicado.
+5. Se o endpoint `/pizzas` responder, mas o site ainda falhar, confira se a API
+   permite CORS e se a URL configurada usa HTTPS.
+
 > **Limitações do mock:** os dados e pedidos são de demonstração. O serviço de
 > hospedagem pode apagar alterações no arquivo JSON ao reiniciar ou redeployar;
 > não use dados pessoais reais. A API mock não substitui autenticação nem um
@@ -85,7 +104,5 @@ Render.
 
 ### Links publicados
 
-- **Site:** ainda não publicado — requer acesso autenticado à conta Vercel.
-- **API:** ainda não publicada — requer criação do serviço de hospedagem Node.
-
-Após a publicação, substitua os dois itens acima pelas URLs públicas finais.
+- **Site:** [Forno & Fatia na Vercel](https://pizzaria-bay-seven.vercel.app/)
+- **API:** adicione aqui a URL pública do serviço Node quando for publicada.
