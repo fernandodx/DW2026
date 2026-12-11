@@ -1,11 +1,12 @@
 {
-  "name": "tburguer",
+  "name": "forno-e-fatia",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "serve": "vue-cli-service serve",
     "build": "vue-cli-service build",
-    "bancojson": "json-server --watch banco_mock/db.json"
+    "bancojson": "node server.js",
+    "start": "node server.js"
   },
   "dependencies": {
     "core-js": "^3.8.3",
