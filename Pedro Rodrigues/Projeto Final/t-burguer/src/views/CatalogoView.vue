@@ -53,7 +53,6 @@
         </div>
       </section>
 
-      <!-- Catálogo tradicional com filtro por categoria -->
       <section>
         <div
           class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4"

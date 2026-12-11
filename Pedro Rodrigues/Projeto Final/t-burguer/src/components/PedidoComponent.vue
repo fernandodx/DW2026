@@ -102,7 +102,6 @@
                     {{ formatarPreco(valorEstampa) }})
                   </label>
                 </div>
-                <!-- Os campos só aparecem quando a personalização é marcada -->
                 <div v-if="personalizar" class="row g-2 mt-1">
                   <div class="col-8">
                     <label for="nomeEstampa" class="form-label small"
@@ -260,7 +259,6 @@ export default {
       this.tipoAlerta = tipo;
       this.mensagemAlerta = mensagem;
       this.itensAlerta = itens;
-      // Rola a tela até o alerta, que fica acima do formulário
       this.$nextTick(() => {
         this.$refs.areaAlerta.scrollIntoView({
           behavior: "smooth",
@@ -317,7 +315,6 @@ export default {
       }
       if (this.personalizar) {
         const nomeEstampa = this.nomeEstampa.trim();
-        // Apenas letras (com acento) e espaços, até 12 caracteres
         if (nomeEstampa.length === 0) {
           erros.push("Nome para estampa.");
         } else if (!/^[A-Za-zÀ-ÿ ]{1,12}$/.test(nomeEstampa)) {
@@ -371,6 +368,15 @@ export default {
             statusId: 1,
           }),
         });
+        if (response.status === 400) {
+          const resposta = await response.json();
+          this.mostrarAlerta(
+            "warning",
+            "O servidor recusou o pedido:",
+            resposta.detalhes || []
+          );
+          return;
+        }
         if (!response.ok) {
           this.mostrarAlerta(
             "danger",
