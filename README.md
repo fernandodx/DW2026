@@ -109,8 +109,8 @@ Teste os endpoints públicos antes de informar a URL no frontend.
 
 ## Links de publicação
 
-- Site Vercel: **Adicionar após o deploy**
-- API publicada: **Adicionar após o deploy**
+- Site Vercel: https://techstorepg.vercel.app
+- API publicada: https://techstorepg.vercel.app/api
 
 Capturas de tela: podem ser adicionadas após a publicação.
 

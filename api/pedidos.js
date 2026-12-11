@@ -1,4 +1,4 @@
-const store = require("./pedidos-store");
+const { readPedidos, writePedidos } = require("./pedidos-store");
 
 function sendJson(response, status, data) {
   response.status(status).setHeader("Content-Type", "application/json");
@@ -8,11 +8,16 @@ function sendJson(response, status, data) {
   response.end(JSON.stringify(data));
 }
 
-module.exports = function handler(request, response) {
+module.exports = async function handler(request, response) {
   if (request.method === "OPTIONS") return sendJson(response, 204, {});
 
   if (request.method === "GET") {
-    return sendJson(response, 200, [...store.pedidos].sort((a, b) => b.id - a.id));
+    try {
+      const pedidos = await readPedidos();
+      return sendJson(response, 200, [...pedidos].sort((a, b) => b.id - a.id));
+    } catch (error) {
+      return sendJson(response, 500, { error: "Nao foi possivel consultar pedidos." });
+    }
   }
 
   if (request.method === "POST") {
@@ -21,8 +26,9 @@ module.exports = function handler(request, response) {
       return sendJson(response, 400, { error: "Campos obrigatorios invalidos." });
     }
 
+    const pedidos = await readPedidos();
     const pedido = {
-      id: store.nextId++,
+      id: pedidos.reduce((max, item) => Math.max(max, Number(item.id) || 0), 0) + 1,
       cliente,
       produtos,
       quantidade,
@@ -30,8 +36,13 @@ module.exports = function handler(request, response) {
       data,
       status,
     };
-    store.pedidos.push(pedido);
-    return sendJson(response, 201, pedido);
+    try {
+      pedidos.push(pedido);
+      await writePedidos(pedidos);
+      return sendJson(response, 201, pedido);
+    } catch (error) {
+      return sendJson(response, 500, { error: "Nao foi possivel salvar o pedido." });
+    }
   }
 
   return sendJson(response, 405, { error: "Metodo nao permitido." });

@@ -1,4 +1,4 @@
-const store = require("../pedidos-store");
+const { readPedidos, writePedidos } = require("../pedidos-store");
 
 function sendJson(response, status, data) {
   response.status(status).setHeader("Content-Type", "application/json");
@@ -8,19 +8,21 @@ function sendJson(response, status, data) {
   response.end(JSON.stringify(data));
 }
 
-module.exports = function handler(request, response) {
+module.exports = async function handler(request, response) {
   if (request.method === "OPTIONS") return sendJson(response, 204, {});
 
   const id = Number(request.query.id);
-  const index = store.pedidos.findIndex((pedido) => pedido.id === id);
+  const pedidos = await readPedidos();
+  const index = pedidos.findIndex((pedido) => pedido.id === id);
   if (index < 0) return sendJson(response, 404, { error: "Pedido nao encontrado." });
 
   if (request.method === "PATCH") {
     if (!request.body || !request.body.status) {
       return sendJson(response, 400, { error: "Status obrigatorio." });
     }
-    store.pedidos[index].status = request.body.status;
-    return sendJson(response, 200, store.pedidos[index]);
+    pedidos[index].status = request.body.status;
+    await writePedidos(pedidos);
+    return sendJson(response, 200, pedidos[index]);
   }
 
   if (request.method === "PUT") {
@@ -28,12 +30,14 @@ module.exports = function handler(request, response) {
     if (!pedido.cliente || !Array.isArray(pedido.produtos) || !pedido.quantidade || !pedido.valorTotal || !pedido.data || !pedido.status) {
       return sendJson(response, 400, { error: "Campos obrigatorios invalidos." });
     }
-    store.pedidos[index] = { ...pedido, id };
-    return sendJson(response, 200, store.pedidos[index]);
+    pedidos[index] = { ...pedido, id };
+    await writePedidos(pedidos);
+    return sendJson(response, 200, pedidos[index]);
   }
 
   if (request.method === "DELETE") {
-    const removed = store.pedidos.splice(index, 1)[0];
+    const removed = pedidos.splice(index, 1)[0];
+    await writePedidos(pedidos);
     return sendJson(response, 200, removed);
   }
 

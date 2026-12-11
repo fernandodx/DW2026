@@ -10,6 +10,7 @@
     "db:init": "node database/init.js"
   },
   "dependencies": {
+    "@vercel/blob": "^2.9.0",
     "core-js": "^3.8.3",
     "express": "^4.21.2",
     "json-server": "^0.17.4",
