@@ -1,0 +1,176 @@
+{
+  "tamanhos": [
+    {
+      "id": 1,
+      "descricao": "P"
+    },
+    {
+      "id": 2,
+      "descricao": "M"
+    },
+    {
+      "id": 3,
+      "descricao": "G"
+    },
+    {
+      "id": 4,
+      "descricao": "GG"
+    },
+    {
+      "id": 5,
+      "descricao": "XGG"
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido recebido"
+    },
+    {
+      "id": 2,
+      "descricao": "Em personalização"
+    },
+    {
+      "id": 3,
+      "descricao": "Em separação"
+    },
+    {
+      "id": 4,
+      "descricao": "Enviado"
+    },
+    {
+      "id": 5,
+      "descricao": "Entregue"
+    },
+    {
+      "id": 6,
+      "descricao": "Cancelado"
+    }
+  ],
+  "pedidos": [],
+  "opcionais": {
+    "estampa": {
+      "nome": "Nome e número",
+      "descricao": "Nome e número estampados nas costas da camisa",
+      "valor": 29.9
+    },
+    "personalizacoes": [
+      {
+        "id": 1,
+        "nome": "Patch de campeão",
+        "descricao": "Patch aplicado na manga da camisa",
+        "valor": 24.9
+      },
+      {
+        "id": 2,
+        "nome": "Patch da competição",
+        "descricao": "Patch da liga ou do torneio aplicado na manga",
+        "valor": 19.9
+      }
+    ],
+    "acessorios": [
+      {
+        "id": 1,
+        "nome": "Short oficial",
+        "descricao": "Short do mesmo uniforme da camisa",
+        "valor": 89.9
+      },
+      {
+        "id": 2,
+        "nome": "Meião",
+        "descricao": "Par de meiões nas cores do uniforme",
+        "valor": 39.9
+      },
+      {
+        "id": 3,
+        "nome": "Cachecol",
+        "descricao": "Cachecol de torcedor",
+        "valor": 59.9
+      },
+      {
+        "id": 4,
+        "nome": "Boné",
+        "descricao": "Boné com escudo bordado",
+        "valor": 69.9
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 1,
+        "nome": "Argentina 2022 — Messi",
+        "categoria": "selecao",
+        "foto": "/img/camisas/argentina-2022-messi.jpg",
+        "descricao": "Camisa titular da Argentina campeã do mundo em 2022, em homenagem a Messi.",
+        "valor": 249.9,
+        "eh_limitada": true
+      },
+      {
+        "id": 2,
+        "nome": "Brasil 2002 — Retrô",
+        "categoria": "selecao",
+        "foto": "/img/camisas/brasil-2002-retro.jpg",
+        "descricao": "Versão retrô da camisa amarela do pentacampeonato mundial de 2002.",
+        "valor": 229.9,
+        "eh_limitada": true
+      }
+    ],
+    "tradicionais": [
+      {
+        "id": 3,
+        "nome": "Barcelona",
+        "categoria": "clube",
+        "foto": "/img/camisas/barcelona.jpg",
+        "descricao": "Camisa titular do Barcelona com as tradicionais listras azul e grená.",
+        "valor": 159.9,
+        "eh_limitada": false
+      },
+      {
+        "id": 4,
+        "nome": "Real Madrid",
+        "categoria": "clube",
+        "foto": "/img/camisas/real-madrid.jpg",
+        "descricao": "Camisa titular branca do Real Madrid, o maior campeão da Europa.",
+        "valor": 159.9,
+        "eh_limitada": false
+      },
+      {
+        "id": 5,
+        "nome": "Flamengo",
+        "categoria": "clube",
+        "foto": "/img/camisas/flamengo.jpg",
+        "descricao": "Camisa titular rubro-negra do Flamengo, o Manto Sagrado.",
+        "valor": 149.9,
+        "eh_limitada": false
+      },
+      {
+        "id": 6,
+        "nome": "Corinthians",
+        "categoria": "clube",
+        "foto": "/img/camisas/corinthians.jpg",
+        "descricao": "Camisa titular branca do Corinthians, o Timão.",
+        "valor": 149.9,
+        "eh_limitada": false
+      },
+      {
+        "id": 7,
+        "nome": "Manchester United",
+        "categoria": "clube",
+        "foto": "/img/camisas/manchester-united.jpg",
+        "descricao": "Camisa titular vermelha do Manchester United, os Red Devils.",
+        "valor": 159.9,
+        "eh_limitada": false
+      },
+      {
+        "id": 8,
+        "nome": "Portugal",
+        "categoria": "selecao",
+        "foto": "/img/camisas/portugal.jpg",
+        "descricao": "Camisa titular vermelha e verde da Seleção Portuguesa.",
+        "valor": 169.9,
+        "eh_limitada": false
+      }
+    ]
+  }
+}
