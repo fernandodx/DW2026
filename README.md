@@ -121,6 +121,6 @@ Resumo sugerido:
 - Tema completo convertido para TechStore.
 - Catálogo, categorias, filtros e pesquisa adaptados.
 - Produtos limitados identificados dinamicamente por `tipo`.
-- Carrinho persistente e pedidos integrados ao JSON Server.
+- Carrinho persistente e pedidos integrados ao SQLite.
 - CRUD de pedidos com loading, validação e alertas centralizados.
 - Configuração preparada para Vercel e Render.
