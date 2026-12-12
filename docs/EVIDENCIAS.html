@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>TechStore — Relatório de Evidências</title>
+    <style>
+      :root {
+        --navy: #101828;
+        --blue: #175cd3;
+        --cyan: #22d3ee;
+        --ink: #1d2939;
+        --muted: #667085;
+        --line: #d0d5dd;
+        --paper: #fff;
+        --wash: #f2f4f7;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #e4e7ec;
+        color: var(--ink);
+        font: 14px/1.6 "Segoe UI", Arial, sans-serif;
+      }
+      .page {
+        position: relative;
+        width: 210mm;
+        min-height: 297mm;
+        margin: 20px auto;
+        padding: 22mm 20mm 24mm;
+        background: var(--paper);
+        box-shadow: 0 8px 30px #10182822;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-bottom: 12px;
+        border-bottom: 2px solid var(--blue);
+        color: var(--navy);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: .08em;
+      }
+      footer {
+        position: absolute;
+        right: 20mm;
+        bottom: 12mm;
+        left: 20mm;
+        display: flex;
+        justify-content: space-between;
+        padding-top: 8px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 10px;
+      }
+      h1, h2, h3 { color: var(--navy); line-height: 1.2; }
+      h1 { margin: 0 0 14px; font-size: 34px; letter-spacing: -.04em; }
+      h2 { margin-top: 30px; padding-bottom: 8px; border-bottom: 1px solid var(--line); font-size: 21px; }
+      h3 { margin-bottom: 6px; font-size: 15px; }
+      p { margin: 8px 0; }
+      .eyebrow { color: var(--blue); font-size: 11px; font-weight: 800; letter-spacing: .14em; }
+      .hero {
+        display: flex;
+        min-height: 215mm;
+        flex-direction: column;
+        justify-content: center;
+      }
+      .hero .mark {
+        display: grid;
+        width: 58px;
+        height: 58px;
+        margin-bottom: 30px;
+        place-items: center;
+        border-radius: 16px;
+        background: var(--blue);
+        color: white;
+        font-size: 25px;
+        font-weight: 900;
+      }
+      .hero .subtitle { max-width: 520px; color: var(--muted); font-size: 18px; }
+      .meta {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-top: 36px;
+      }
+      .meta div, .callout {
+        padding: 13px 15px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: #fcfcfd;
+      }
+      .meta b { display: block; color: var(--navy); font-size: 10px; text-transform: uppercase; }
+      .meta span { color: var(--muted); }
+      .callout { margin: 14px 0; border-left: 4px solid var(--blue); background: #eff8ff; }
+      .status { display: inline-block; padding: 3px 8px; border-radius: 99px; background: #ecfdf3; color: #027a48; font-size: 10px; font-weight: 800; }
+      table { width: 100%; margin: 13px 0; border-collapse: collapse; }
+      th, td { padding: 9px; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+      th { background: var(--wash); color: var(--navy); font-size: 11px; }
+      td { font-size: 12px; }
+      .capture {
+        display: grid;
+        min-height: 128mm;
+        margin: 16px 0;
+        place-items: center;
+        border: 2px dashed #98a2b3;
+        border-radius: 10px;
+        background: linear-gradient(135deg, #f8fafc, #eef4ff);
+        color: var(--muted);
+        text-align: center;
+      }
+      .capture-image {
+        display: block;
+        width: 100%;
+        max-height: 130mm;
+        margin: 16px 0 8px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        object-fit: contain;
+      }
+      .capture b { display: block; margin-bottom: 6px; color: var(--navy); font-size: 16px; }
+      .capture small { display: block; max-width: 400px; margin: auto; }
+      .caption { color: var(--muted); font-size: 11px; }
+      .checklist { padding-left: 20px; }
+      .checklist li { margin: 6px 0; }
+      code { padding: 2px 5px; border-radius: 4px; background: var(--wash); color: #344054; font-size: 11px; }
+      .small { color: var(--muted); font-size: 11px; }
+      @media print {
+        @page { size: A4; margin: 0; }
+        body { background: white; }
+        .page { width: 210mm; min-height: 297mm; margin: 0; box-shadow: none; page-break-after: always; }
+        .page:last-child { page-break-after: auto; }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="page">
+      <header><span>TECHSTORE · PROJETO ACADÊMICO</span><span>RELATÓRIO DE EVIDÊNCIAS</span></header>
+      <div class="hero">
+        <div class="mark">T</div>
+        <p class="eyebrow">DESENVOLVIMENTO WEB · 2026</p>
+        <h1>Relatório de evidências,<br />planejamento e execução</h1>
+        <p class="subtitle">Solução de comércio eletrônico acadêmica com frontend Vue, API REST autenticada, PostgreSQL, documentação OpenAPI e testes automatizados.</p>
+        <div class="meta">
+          <div><b>Projeto</b><span>TechStore — loja virtual de eletrônicos</span></div>
+          <div><b>Versão documental</b><span>1.0 · 03 de dezembro de 2026</span></div>
+          <div><b>Autor / equipe</b><span>Preencher com nome(s) real(is)</span></div>
+          <div><b>Turma / docente</b><span>Preencher para entrega acadêmica</span></div>
+          <div><b>Repositório</b><span>URL GitHub a confirmar/publicar pelo estudante</span></div>
+          <div><b>Situação</b><span class="status">BASELINE LOCAL</span></div>
+        </div>
+      </div>
+      <footer><span>TechStore · Documento acadêmico</span><span>Versão 1.0 · 03/12/2026</span></footer>
+    </section>
+
+    <section class="page">
+      <header><span>TECHSTORE · SOLUÇÃO</span><span>01 · RESUMO EXECUTIVO</span></header>
+      <h2>1. Resumo da solução</h2>
+      <p>A TechStore reaproveita o protótipo Vue fornecido e o conecta a uma API REST própria. O catálogo é público; pedidos exigem sessão, são associados ao cliente autenticado e reservam estoque com transação. Administração do catálogo e atualização de status requerem papel ADMIN.</p>
+      <table>
+        <thead><tr><th>Camada</th><th>Tecnologia</th><th>Responsabilidade</th></tr></thead>
+        <tbody>
+          <tr><td>Frontend</td><td>Vue 3, Vue Router</td><td>Catálogo, login/cadastro, checkout e pedidos</td></tr>
+          <tr><td>API</td><td>Node.js 22, Express, Zod</td><td>REST, autenticação JWT, regras, validação e erros</td></tr>
+          <tr><td>Persistência</td><td>PostgreSQL 16, Prisma ORM</td><td>Usuários, categorias, produtos, pedidos e relações</td></tr>
+          <tr><td>Execução</td><td>Docker Compose</td><td>Banco e API locais reproduzíveis</td></tr>
+          <tr><td>Documentação / QA</td><td>OpenAPI/Swagger, Node Test, Supertest</td><td>Contrato navegável e testes HTTP automatizados</td></tr>
+        </tbody>
+      </table>
+      <h2>2. Escopo e critérios de sucesso</h2>
+      <ul class="checklist">
+        <li>Visitante navega no catálogo; cliente cria conta e acompanha somente seus pedidos.</li>
+        <li>Operações administrativas de CRUD estão protegidas por autenticação e autorização.</li>
+        <li>Preço é sempre calculado pelo backend; estoque não pode ser reservado abaixo de zero.</li>
+        <li>Erros usam códigos HTTP e payload JSON estável; Swagger descreve endpoints e permissões.</li>
+        <li>Instalação local é documentada e os testes da API podem rodar sem banco Docker ativo.</li>
+      </ul>
+      <div class="callout"><b>Limite do relatório:</b> nomes de autores, URL pública do GitHub e execução da apresentação são campos a confirmar pelo estudante. Esta versão não declara publicação remota nem captura de apresentação que não tenha ocorrido.</div>
+      <h2>3. Artefatos de análise</h2>
+      <p>Consulte <code>BRD.md</code> para objetivos e regras de negócio, <code>SRS.md</code> para requisitos funcionais e não funcionais e <code>ARCHITECTURE.md</code> para diagramas de casos de uso, classes, ER e sequência.</p>
+      <footer><span>TechStore · Documento acadêmico</span><span>Uso interno de avaliação</span></footer>
+    </section>
+
+    <section class="page">
+      <header><span>TECHSTORE · PLANEJAMENTO</span><span>02 · EXECUÇÃO</span></header>
+      <h2>4. Cronograma e divisão de tarefas</h2>
+      <p>O cronograma concentra levantamento, implementação, testes e entrega em 03 e 10/12/2026. Resultados abaixo representam verificações realizadas neste projeto.</p>
+      <table>
+        <thead><tr><th>Etapa</th><th>Atividade</th><th>Saída verificável</th><th>Responsável real</th></tr></thead>
+        <tbody>
+          <tr><td>D1–D2</td><td>Levantamento, regras e requisitos</td><td>BRD, ERS, critérios</td><td>Pedro · realizado</td></tr>
+          <tr><td>D3–D4</td><td>Arquitetura, banco e seed</td><td>Diagramas, schema, Compose</td><td>Pedro · realizado no código</td></tr>
+          <tr><td>D5–D6</td><td>Autenticação e CRUD REST</td><td>API e contrato Swagger</td><td>Pedro · realizado</td></tr>
+          <tr><td>D7</td><td>Integração de interface</td><td>Login, rotas protegidas e pedido</td><td>Pedro · demonstrado localmente</td></tr>
+          <tr><td>D8</td><td>QA e regressão</td><td>Suíte automatizada e build</td><td>Pedro · 11 testes e build aprovados</td></tr>
+          <tr><td>D9–D10</td><td>Evidências, ensaio e entrega</td><td>Capturas, GitHub e apresentação</td><td>Pedro · PR criado</td></tr>
+        </tbody>
+      </table>
+      <h3>Registro de execução</h3>
+      <table>
+        <thead><tr><th>Data/hora</th><th>Tarefa/commit</th><th>Participante</th><th>Resultado/evidência</th></tr></thead>
+        <tbody>
+          <tr><td>10/12/2026</td><td>Build e suíte da API</td><td>Pedro Henrique Rodrigues Costa</td><td>Build Vue aprovado; 11/11 testes aprovados</td></tr>
+          <tr><td>10/12/2026</td><td>Fluxo visual local</td><td>Pedro Henrique Rodrigues Costa</td><td>Catálogo, login, pedido e redirecionamento demonstrados</td></tr>
+          <tr><td>10/12/2026</td><td>Commit ee4d401 e PR #27</td><td>Pedro Henrique Rodrigues Costa</td><td>Branch publicada no fork; PR aberto no repositório oficial</td></tr>
+        </tbody>
+      </table>
+      <p class="small">O plano detalhado, dependências e riscos encontram-se em <code>EXECUTION-PLAN.md</code>.</p>
+      <footer><span>TechStore · Documento acadêmico</span><span>03 · Planejamento</span></footer>
+    </section>
+
+    <section class="page">
+      <header><span>TECHSTORE · EVIDÊNCIAS VISUAIS</span><span>03 · CAPTURAS DO SISTEMA</span></header>
+      <h2>5. Evidências visuais a registrar</h2>
+      <p>A captura do login abaixo foi obtida do frontend local em execução. As capturas de catálogo integrado e fluxo autenticado dependem da API/PostgreSQL ativos; não foram simuladas. Inserir evidências reais sem dados pessoais e incluir data/commit.</p>
+      <figure>
+        <div class="capture"><div><b>Captura A — Catálogo</b><small>Substituir este quadro por screenshot real da página inicial exibindo produtos carregados da API.</small></div></div>
+        <figcaption class="caption">Fonte: navegador local · URL/build: preencher · Data/hora: preencher · Commit: preencher</figcaption>
+      </figure>
+      <figure>
+        <img class="capture-image" src="./login-capture.png" alt="Tela de login da TechStore renderizada no navegador local" />
+        <figcaption class="caption">Captura real da tela de login · navegador local em 127.0.0.1:8080/login · 03/12/2026. Evidencia a interface; o fluxo backend foi coberto separadamente pela suíte automatizada.</figcaption>
+      </figure>
+      <footer><span>TechStore · Documento acadêmico</span><span>04 · Capturas visuais</span></footer>
+    </section>
+
+    <section class="page">
+      <header><span>TECHSTORE · EVIDÊNCIAS TÉCNICAS</span><span>04 · API, TESTES E BANCO</span></header>
+      <h2>6. Evidências técnicas a registrar</h2>
+      <figure>
+        <div class="capture"><div><b>Captura C — Swagger UI</b><small>Inserir screenshot de <code>http://localhost:3001/api/docs</code> com grupos de endpoints visíveis e sem credenciais no console.</small></div></div>
+        <figcaption class="caption">Fonte: Swagger local · Data/hora: preencher · Versão API: 1.0.0</figcaption>
+      </figure>
+      <figure>
+        <div class="capture"><div><b>Captura D — Testes automatizados</b><small>Inserir saída real do comando <code>npm --prefix api test</code> após execução. Preservar quantidade e resultado mostrados pelo terminal.</small></div></div>
+        <figcaption class="caption">Ambiente Node: preencher · Resultado: preencher · Data/hora: preencher</figcaption>
+      </figure>
+      <figure>
+        <div class="capture"><div><b>Captura E — Docker Compose / health</b><small>Inserir evidência de banco saudável e <code>GET /api/health</code> respondendo; esconder variáveis secretas.</small></div></div>
+        <figcaption class="caption">Docker/Compose: preencher · API: preencher · Data/hora: preencher</figcaption>
+      </figure>
+      <footer><span>TechStore · Documento acadêmico</span><span>05 · Evidências técnicas</span></footer>
+    </section>
+
+    <section class="page">
+      <header><span>TECHSTORE · VERIFICAÇÃO</span><span>05 · RASTREABILIDADE E ENTREGA</span></header>
+      <h2>7. Matriz de rastreabilidade</h2>
+      <table>
+        <thead><tr><th>Requisito</th><th>Implementação / artefato</th><th>Verificação a executar</th><th>Estado</th></tr></thead>
+        <tbody>
+          <tr><td>RF-02, RF-03</td><td>Cadastro/login, JWT, bcrypt</td><td>Login válido/inválido e inscrição</td><td>Implementado e coberto por testes</td></tr>
+          <tr><td>RF-05, RF-06</td><td>CRUD catálogo e categorias</td><td>Swagger com administrador</td><td>Implementado e documentado</td></tr>
+          <tr><td>RF-07, RF-08</td><td>Transação de pedido/estoque</td><td>Pedido válido e estoque insuficiente</td><td>Implementado e coberto por testes</td></tr>
+          <tr><td>RF-09, RF-10</td><td>Escopo de dono e transição de status</td><td>Dois usuários e papel ADMIN</td><td>Implementado no backend</td></tr>
+          <tr><td>RNF-10</td><td>Suíte Node Test + Supertest</td><td><code>npm --prefix api test</code></td><td>11 testes aprovados em 10/12/2026</td></tr>
+          <tr><td>Docker / ORM</td><td>Compose + Prisma + PostgreSQL</td><td><code>docker compose up --build</code></td><td>Configurado; pendente executar neste ambiente sem Docker Desktop</td></tr>
+        </tbody>
+      </table>
+      <h2>8. Como completar o pacote de entrega</h2>
+      <ol class="checklist">
+        <li>Executar a lista de verificação em <code>EXECUTION-PLAN.md</code> e anotar resultados reais.</li>
+        <li>Substituir os espaços de captura por imagens do aplicativo realmente executado; conservar legendas, data e commit.</li>
+        <li>Adicionar nomes de equipe, turma, docente e URL do repositório correto.</li>
+        <li>Exportar este HTML via imprimir → salvar como PDF e revisar margens/legibilidade.</li>
+        <li>Conferir se segredos, tokens, e-mails pessoais e credenciais não aparecem nas imagens.</li>
+        <li>Ensaiar apresentação com catálogo, login, pedido, administração, Swagger e testes.</li>
+      </ol>
+      <div class="callout"><b>Segurança:</b> a senha de administrador fornecida pelo Compose é apenas de demonstração local. Nunca publicar credenciais de demonstração, segredos JWT ou arquivos `.env` em repositório público.</div>
+      <h2>9. Referências do pacote</h2>
+      <p><code>README.md</code> · <code>BRD.md</code> · <code>SRS.md</code> · <code>ARCHITECTURE.md</code> · <code>EXECUTION-PLAN.md</code> · <code>api/src/openapi.js</code></p>
+      <footer><span>TechStore · Documento acadêmico</span><span>06 · Encerramento</span></footer>
+    </section>
+  </body>
+</html>

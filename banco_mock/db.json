@@ -1,0 +1,119 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Smartphones"
+    },
+    {
+      "id": 2,
+      "name": "Computadores"
+    },
+    {
+      "id": 3,
+      "name": "Periféricos"
+    },
+    {
+      "id": 4,
+      "name": "Acessórios"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Smartphone Galaxy S24",
+      "categoryId": 1,
+      "categoryName": "Smartphones",
+      "description": "Tela AMOLED, câmera avançada e desempenho para o dia a dia.",
+      "image": "https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=900&q=85",
+      "price": 3299.9,
+      "oldPrice": 3799.9,
+      "stock": 8,
+      "limited": true,
+      "isNew": false
+    },
+    {
+      "id": 2,
+      "name": "Notebook Ultra 15",
+      "categoryId": 2,
+      "categoryName": "Computadores",
+      "description": "Notebook versátil para produtividade, estudos e entretenimento.",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=900&q=85",
+      "price": 4599,
+      "oldPrice": 4999,
+      "stock": 12,
+      "limited": true,
+      "isNew": true
+    },
+    {
+      "id": 3,
+      "name": "Headset Wireless Pro",
+      "categoryId": 3,
+      "categoryName": "Periféricos",
+      "description": "Áudio imersivo, microfone integrado e conexão sem fio.",
+      "image": "https://images.unsplash.com/photo-1509600110300-21b9d5fedeb7?w=900&q=85",
+      "price": 399.9,
+      "oldPrice": null,
+      "stock": 20,
+      "limited": false,
+      "isNew": true
+    },
+    {
+      "id": 4,
+      "name": "Smartwatch Active",
+      "categoryId": 4,
+      "categoryName": "Acessórios",
+      "description": "Acompanhe notificações, atividades e métricas do seu dia.",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=900&q=85",
+      "price": 549.9,
+      "oldPrice": null,
+      "stock": 15,
+      "limited": false,
+      "isNew": false
+    },
+    {
+      "id": 5,
+      "name": "Teclado Mecânico RGB",
+      "categoryId": 3,
+      "categoryName": "Periféricos",
+      "description": "Teclas responsivas e iluminação RGB personalizável.",
+      "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=900&q=85",
+      "price": 289.9,
+      "oldPrice": null,
+      "stock": 18,
+      "limited": false,
+      "isNew": false
+    },
+    {
+      "id": 6,
+      "name": "Fone Bluetooth Compact",
+      "categoryId": 4,
+      "categoryName": "Acessórios",
+      "description": "Som equilibrado e estojo compacto para levar a qualquer lugar.",
+      "image": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=900&q=85",
+      "price": 219.9,
+      "oldPrice": null,
+      "stock": 25,
+      "limited": false,
+      "isNew": false
+    }
+  ],
+  "orders": [],
+  "statuses": [
+    {
+      "id": 1,
+      "name": "Recebido"
+    },
+    {
+      "id": 2,
+      "name": "Em separação"
+    },
+    {
+      "id": 3,
+      "name": "Enviado"
+    },
+    {
+      "id": 4,
+      "name": "Entregue"
+    }
+  ]
+}

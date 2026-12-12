@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: techstore-api
+    runtime: node
+    buildCommand: npm --prefix api install
+    startCommand: npm --prefix api run start:prod
+    envVars:
+      - key: DATABASE_URL
+        sync: false
+      - key: JWT_SECRET
+        generateValue: true
+      - key: FRONTEND_URL
+        sync: false
+      - key: ADMIN_EMAIL
+        value: admin@techstore.local
+      - key: ADMIN_PASSWORD
+        sync: false
