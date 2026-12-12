@@ -1,24 +1,27 @@
-# tburguer
+# Sorveteria
 
-## Project setup
-```
+Aplicação web em Vue 3 para gerenciamento de cardápio e pedidos de sorveteria artesanal, utilizando `json-server` como API mock.
+
+## Configuração do projeto
+
+```bash
 npm install
 ```
 
-### Compiles and hot-reloads for development
+### Iniciar a API mock (json-server)
+
+```bash
+npm run bancojson
 ```
+
+### Compilar e iniciar o servidor de desenvolvimento
+
+```bash
 npm run serve
 ```
 
-### Compiles and minifies for production
-```
+### Compilar para produção
+
+```bash
 npm run build
 ```
-
-### Lints and fixes files
-```
-npm run lint
-```
-
-### Customize configuration
-See [Configuration Reference](https://cli.vuejs.org/config/).
