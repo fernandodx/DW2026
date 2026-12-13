@@ -10,7 +10,7 @@
         <h2 class="card-title h4">
           {{ burguer ? burguer.nome : "---" }}
         </h2>
-        <form>
+        <form @submit.prevent="criarPedido">
           <div class="mb-3">
             <label class="form-label fw-bold">Nome Cliente</label>
             <input
@@ -35,8 +35,47 @@
           </div>
           <div class="mb-3">
             <label class="form-label fw-bold">Opcionais</label>
-            <input type="text" class="form-control" placeholder="Seu Nome" />
+            <div class="border rounded p-2">
+              <div
+                v-for="opcional in listaComplementos"
+                :key="opcional.id"
+                class="form-check"
+              >
+                <input
+                  :id="opcional.id"
+                  :value="opcional"
+                  v-model="listaComplementosSelecionados"
+                  type="checkbox"
+                  class="form-check-input"
+                  placeholder="Seu Nome"
+                />
+                <label class="form-check-label">{{ opcional.nome }}</label>
+              </div>
+            </div>
           </div>
+          <div class="mb-3">
+            <label class="form-label fw-bold">Bebidas</label>
+            <div class="border rounded p-2">
+              <div
+                v-for="bebida in listaBebidas"
+                :key="bebida.id"
+                class="form-check"
+              >
+                <input
+                  :id="bebida.id"
+                  :value="bebida"
+                  v-model="listaBebidasSelecionadas"
+                  type="checkbox"
+                  class="form-check-input"
+                  placeholder="Seu Nome"
+                />
+                <label class="form-check-label">{{ bebida.nome }}</label>
+              </div>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-warning fw-bold w-100">
+            Confirmar
+          </button>
         </form>
       </div>
     </div>
@@ -70,6 +109,23 @@ export default {
       const opcionais = await response.json();
       this.listaBebidas = opcionais.bebidas;
       this.listaComplementos = opcionais.complemento;
+    },
+    async criarPedido() {
+      const response = await fetch("http://localhost:3000/pedidos", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          nome: this.nomeCliente,
+          ponto: this.pontoCarneSelecionado,
+          bebidas: Array.from(this.listaBebidasSelecionadas),
+          complemento: Array.from(this.listaComplementosSelecionados),
+          burguer: this.burguer,
+          statusId: 5,
+        }),
+      });
+      if (response.ok) {
+        console.log("Pedido feito!");
+      }
     },
   },
   mounted() {
