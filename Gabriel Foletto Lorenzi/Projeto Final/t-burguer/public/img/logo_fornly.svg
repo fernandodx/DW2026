@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Fornly">
+  <circle cx="32" cy="32" r="30" fill="#C62828"/>
+  <circle cx="32" cy="32" r="30" fill="none" stroke="#D4A017" stroke-width="2.5"/>
+  <path d="M15 24 L49 24 L32 53 Z" fill="#FFD98A" stroke="#F2B84B" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M13 23.5 Q32 11 51 23.5" fill="none" stroke="#E8A33D" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="26" cy="31" r="3.4" fill="#B71C1C"/>
+  <circle cx="37.5" cy="32" r="3.4" fill="#B71C1C"/>
+  <circle cx="32" cy="42" r="3.2" fill="#B71C1C"/>
+  <path d="M31 25 q1 3 2 0" fill="none" stroke="#fff" stroke-opacity=".0"/>
+</svg>

@@ -1,0 +1,231 @@
+{
+  "tipos_bordas": [
+    {
+      "id": 1,
+      "descricao": "Tradicional (sem recheio)"
+    },
+    {
+      "id": 2,
+      "descricao": "Catupiry"
+    },
+    {
+      "id": 3,
+      "descricao": "Cheddar"
+    },
+    {
+      "id": 4,
+      "descricao": "Chocolate"
+    },
+    {
+      "id": 5,
+      "descricao": "Sem borda"
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido recebido"
+    },
+    {
+      "id": 2,
+      "descricao": "Em preparo"
+    },
+    {
+      "id": 3,
+      "descricao": "Saiu para entrega"
+    },
+    {
+      "id": 4,
+      "descricao": "Entregue"
+    }
+  ],
+  "pedidos": [
+    {
+      "nome": "Gabriel",
+      "itens": [
+        {
+          "pizza": {
+            "id": 1,
+            "nome": "Calabresa",
+            "foto": "/img/pizzas/calabresa.jpg",
+            "descricao": "Mussarela, calabresa fatiada, cebola e azeitonas.",
+            "valor": 46,
+            "categoria": "tradicionais"
+          },
+          "borda": {
+            "id": 2,
+            "descricao": "Catupiry"
+          },
+          "adicionais": [
+            {
+              "id": 4,
+              "nome": "Cebola caramelizada",
+              "descricao": "",
+              "foto": "",
+              "valor": 6
+            }
+          ],
+          "bebidas": [
+            {
+              "id": 3,
+              "nome": "Suco de Laranja 300 ml",
+              "descricao": "",
+              "foto": "",
+              "valor": 8
+            }
+          ],
+          "subtotal": 60
+        }
+      ],
+      "total": 60,
+      "statusId": 1,
+      "id": 1
+    }
+  ],
+  "opcionais": {
+    "adicionais": [
+      {
+        "id": 1,
+        "nome": "Queijo extra",
+        "descricao": "",
+        "foto": "",
+        "valor": 8
+      },
+      {
+        "id": 2,
+        "nome": "Bacon crocante",
+        "descricao": "",
+        "foto": "",
+        "valor": 9
+      },
+      {
+        "id": 3,
+        "nome": "Azeitonas pretas",
+        "descricao": "",
+        "foto": "",
+        "valor": 5
+      },
+      {
+        "id": 4,
+        "nome": "Cebola caramelizada",
+        "descricao": "",
+        "foto": "",
+        "valor": 6
+      },
+      {
+        "id": 5,
+        "nome": "Molho de alho da casa",
+        "descricao": "",
+        "foto": "",
+        "valor": 4
+      }
+    ],
+    "bebidas": [
+      {
+        "id": 1,
+        "nome": "Refrigerante Cola Lata 350 ml",
+        "descricao": "",
+        "foto": "/img/pizzas/refrigerante.jpg",
+        "valor": 6
+      },
+      {
+        "id": 2,
+        "nome": "Guaraná Lata 350 ml",
+        "descricao": "",
+        "foto": "",
+        "valor": 6
+      },
+      {
+        "id": 3,
+        "nome": "Suco de Laranja 300 ml",
+        "descricao": "",
+        "foto": "",
+        "valor": 8
+      },
+      {
+        "id": 4,
+        "nome": "Água Mineral 500 ml",
+        "descricao": "",
+        "foto": "",
+        "valor": 4
+      },
+      {
+        "id": 5,
+        "nome": "Refrigerante 2 L",
+        "descricao": "",
+        "foto": "",
+        "valor": 14
+      }
+    ]
+  },
+  "menu": {
+    "tradicionais": [
+      {
+        "id": 1,
+        "nome": "Calabresa",
+        "foto": "/img/pizzas/calabresa.jpg",
+        "descricao": "Mussarela, calabresa fatiada, cebola e azeitonas.",
+        "valor": 46,
+        "categoria": "tradicionais"
+      },
+      {
+        "id": 2,
+        "nome": "Frango com Catupiry",
+        "foto": "/img/pizzas/frango-cebola.jpg",
+        "descricao": "Frango desfiado, cebola e Catupiry.",
+        "valor": 50,
+        "categoria": "tradicionais"
+      },
+      {
+        "id": 3,
+        "nome": "Portuguesa",
+        "foto": "/img/pizzas/portuguesa.jpg",
+        "descricao": "Presunto, ovo, cebola, azeitonas e mussarela.",
+        "valor": 50,
+        "categoria": "tradicionais"
+      },
+      {
+        "id": 4,
+        "nome": "Margherita",
+        "foto": "/img/pizzas/margherita.jpg",
+        "descricao": "Molho de tomate, mussarela, manjericão e azeite.",
+        "valor": 44,
+        "categoria": "tradicionais"
+      },
+      {
+        "id": 5,
+        "nome": "Quatro Queijos",
+        "foto": "/img/pizzas/quatro-queijos.jpg",
+        "descricao": "Mussarela, provolone, gorgonzola e parmesão.",
+        "valor": 52,
+        "categoria": "tradicionais"
+      }
+    ],
+    "doces": [
+      {
+        "id": 201,
+        "nome": "Chocolate",
+        "foto": "/img/pizzas/pizza-chocolate.jpg",
+        "descricao": "Chocolate ao leite derretido e raspas de chocolate branco.",
+        "valor": 48,
+        "categoria": "doces"
+      },
+      {
+        "id": 202,
+        "nome": "Banana",
+        "foto": "/img/pizzas/pizza-banana.jpg",
+        "descricao": "Banana, açúcar e canela sobre mussarela.",
+        "valor": 46,
+        "categoria": "doces"
+      },
+      {
+        "id": 203,
+        "nome": "Chocolate com Morango",
+        "foto": "/img/pizzas/pizza-chocolate-morango.jpg",
+        "descricao": "Chocolate ao leite e morangos frescos.",
+        "valor": 54,
+        "categoria": "doces"
+      }
+    ]
+  }
+}
