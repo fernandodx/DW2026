@@ -2,7 +2,8 @@
   <div class="mx-auto" style="max-width: 700px">
     <div class="card">
       <img
-        :src="pizza ? pizza.foto : '/img/banner.jpeg'"
+        v-if="pizza"
+        :src="pizza.foto"
         class="card-img-top"
         style="aspect-ratio: 16 / 9; object-fit: cover"
       />
@@ -12,6 +13,19 @@
         </h2>
         <form @submit.prevent="adicionarAoPedido">
           <div class="mb-3">
+            <label class="form-label fw-bold">Tamanho</label>
+            <select v-model="tamanhoSelecionado" class="form-select">
+              <option
+                v-for="tamanho in listaTamanhos"
+                :key="tamanho.id"
+                :value="tamanho"
+              >
+                {{ tamanho.descricao }} ({{ tamanho.detalhe }}) · R$
+                {{ formatar(precoDoTamanho(tamanho)) }}
+              </option>
+            </select>
+          </div>
+          <div class="mb-3">
             <label class="form-label fw-bold">Borda</label>
             <select v-model="bordaSelecionada" class="form-select">
               <option value="" selected>Selecione</option>
@@ -20,7 +34,8 @@
                 :key="borda.id"
                 :value="borda"
               >
-                {{ borda.descricao }}
+                {{ borda.descricao
+                }}<template v-if="borda.valor"> (+ R$ {{ formatar(borda.valor) }})</template>
               </option>
             </select>
           </div>
@@ -125,6 +140,7 @@ import {
   calcularSubtotal,
   carrinho,
   formatarPreco,
+  precoPizza,
 } from "@/carrinho";
 
 export default {
@@ -134,6 +150,8 @@ export default {
   },
   data() {
     return {
+      listaTamanhos: [],
+      tamanhoSelecionado: "",
       listaBordas: [],
       listaAdicionais: [],
       listaBebidas: [],
@@ -149,6 +167,8 @@ export default {
       if (!this.pizza) return 0;
       return calcularSubtotal(
         this.pizza,
+        this.tamanhoSelecionado,
+        this.bordaSelecionada,
         this.listaAdicionaisSelecionados,
         this.listaBebidasSelecionadas
       );
@@ -160,6 +180,16 @@ export default {
   methods: {
     formatar(valor) {
       return formatarPreco(valor);
+    },
+    precoDoTamanho(tamanho) {
+      return precoPizza(this.pizza, tamanho);
+    },
+    async getTamanhos() {
+      const response = await fetch(`${this.$apiUrl}/tamanhos`);
+      this.listaTamanhos = await response.json();
+      // começa no tamanho médio
+      this.tamanhoSelecionado =
+        this.listaTamanhos.find((t) => t.id === 2) || this.listaTamanhos[0] || "";
     },
     async getTiposBordas() {
       const response = await fetch(`${this.$apiUrl}/tipos_bordas`);
@@ -177,12 +207,17 @@ export default {
         this.erro = "Escolha uma pizza no cardápio primeiro.";
         return;
       }
+      if (!this.tamanhoSelecionado) {
+        this.erro = "Escolha o tamanho.";
+        return;
+      }
       if (!this.bordaSelecionada) {
         this.erro = "Escolha a borda.";
         return;
       }
       adicionarItem({
         pizza: this.pizza,
+        tamanho: this.tamanhoSelecionado,
         borda: this.bordaSelecionada,
         adicionais: Array.from(this.listaAdicionaisSelecionados),
         bebidas: Array.from(this.listaBebidasSelecionadas),
@@ -191,6 +226,7 @@ export default {
     },
   },
   mounted() {
+    this.getTamanhos();
     this.getTiposBordas();
     this.getOpcionais();
   },

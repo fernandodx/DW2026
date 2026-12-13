@@ -1,21 +1,15 @@
 <template>
-  <nav class="navbar navbar-dark border-bottom border-3 navbar-borda">
+  <nav class="navbar barra">
     <div class="container">
-      <router-link
-        to="/"
-        class="navbar-brand fw-bold d-flex align-items-center gap-2"
-      >
-        <img src="/img/logo_fornly.svg" alt="" width="42" height="42" />
-        <span class="marca">
-          <span class="marca-nome">Forn<span class="marca-ly">ly</span></span>
-          <small class="marca-sub">pizzaria</small>
-        </span>
+      <router-link to="/" class="navbar-brand d-flex align-items-center gap-2">
+        <img src="/img/logo_fornly.svg" alt="" width="38" height="38" />
+        <span class="marca">Fornly</span>
       </router-link>
-      <div class="navbar-nav flex-row gap-3">
-        <router-link class="nav-link text-white" to="/">Cardápio</router-link>
-        <router-link class="nav-link text-white" to="/pedidos">
+      <div class="navbar-nav flex-row gap-4">
+        <router-link class="nav-link" to="/">Cardápio</router-link>
+        <router-link class="nav-link" to="/pedidos">
           Pedidos
-          <span v-if="carrinho.itens.length" class="badge bg-light text-dark">{{
+          <span v-if="carrinho.itens.length" class="contador">{{
             carrinho.itens.length
           }}</span>
         </router-link>
@@ -36,27 +30,40 @@ export default {
 </script>
 
 <style scoped>
-.navbar-borda {
-  background-color: var(--fornly-marrom);
-  border-color: var(--fornly-dourado) !important;
+.barra {
+  background-color: var(--fornly-fundo);
+  border-bottom: 1px solid var(--fornly-borda);
+  padding-top: 14px;
+  padding-bottom: 14px;
 }
 .marca {
-  display: inline-flex;
-  flex-direction: column;
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 1.7rem;
+  color: var(--fornly-principal);
   line-height: 1;
-  font-size: 1.6rem;
-  font-weight: 800;
-  letter-spacing: -0.5px;
 }
-.marca-ly {
-  color: var(--fornly-dourado);
+.nav-link {
+  color: var(--fornly-texto);
+  font-weight: 500;
+  padding: 4px 0;
+  border-bottom: 2px solid transparent;
 }
-.marca-sub {
-  font-size: 0.6rem;
-  font-weight: 600;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  opacity: 0.85;
-  margin-top: 2px;
+.nav-link:hover {
+  color: var(--fornly-principal);
+}
+.nav-link.router-link-exact-active {
+  color: var(--fornly-principal);
+  border-bottom-color: var(--fornly-principal);
+}
+.contador {
+  display: inline-block;
+  min-width: 20px;
+  padding: 0 6px;
+  margin-left: 4px;
+  border-radius: 999px;
+  background: var(--fornly-principal);
+  color: #fff;
+  font-size: 0.75rem;
+  text-align: center;
 }
 </style>

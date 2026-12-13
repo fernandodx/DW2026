@@ -1,7 +1,15 @@
 <template>
   <div>
+    <header class="intro">
+      <span class="intro-rotulo">Cardápio digital</span>
+      <h1 class="intro-frase">Do forno para a sua mesa.</h1>
+      <p class="intro-texto">
+        Escolha o sabor, monte o pedido e acompanhe até a entrega.
+      </p>
+    </header>
+
     <section class="mb-5">
-      <h1 class="h3 mb-4 titulo-secao">Tradicionais</h1>
+      <h2 class="h3 mb-4 titulo-secao">Tradicionais</h2>
       <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
         <div v-for="pizza in listaTradicionais" :key="pizza.id" class="col">
           <div class="card h-100">
@@ -14,7 +22,9 @@
             <div class="card-body d-flex flex-column">
               <div class="d-flex justify-content-between mb-2">
                 <h2 class="h5 mb-0">{{ pizza.nome }}</h2>
-                <span class="badge badge-preco">R$ {{ pizza.valor }}</span>
+                <span class="preco"
+                >R$ {{ pizza.valor }} <small class="text-muted fw-normal">média</small></span
+              >
               </div>
               <p class="card-text text-muted small flex-grow-1">
                 {{ pizza.descricao }}
@@ -32,7 +42,7 @@
     </section>
 
     <section>
-      <h1 class="h3 mb-4 titulo-secao">Pizzas doces</h1>
+      <h2 class="h3 mb-4 titulo-secao">Pizzas doces</h2>
       <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
         <div v-for="pizza in listaDoces" :key="pizza.id" class="col">
           <div class="card h-100">
@@ -45,7 +55,9 @@
             <div class="card-body d-flex flex-column">
               <div class="d-flex justify-content-between mb-2">
                 <h2 class="h5 mb-0">{{ pizza.nome }}</h2>
-                <span class="badge badge-preco">R$ {{ pizza.valor }}</span>
+                <span class="preco"
+                >R$ {{ pizza.valor }} <small class="text-muted fw-normal">média</small></span
+              >
               </div>
               <p class="card-text text-muted small flex-grow-1">
                 {{ pizza.descricao }}
@@ -96,8 +108,33 @@ export default {
 </script>
 
 <style scoped>
+.intro {
+  text-align: center;
+  padding: 1rem 0 3.5rem;
+}
+.intro-rotulo {
+  display: inline-block;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--fornly-apoio);
+  margin-bottom: 0.75rem;
+}
+.intro-frase {
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  line-height: 1.1;
+  margin-bottom: 1rem;
+  color: var(--fornly-principal);
+}
+.intro-texto {
+  max-width: 460px;
+  margin: 0 auto;
+  color: var(--fornly-suave);
+  font-size: 1.05rem;
+}
 .titulo-secao {
-  border-bottom: 2px solid var(--fornly-dourado);
-  padding-bottom: 6px;
+  font-size: 1.9rem;
+  margin-bottom: 1.5rem !important;
 }
 </style>

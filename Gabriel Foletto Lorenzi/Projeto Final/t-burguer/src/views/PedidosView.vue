@@ -17,16 +17,13 @@
             class="list-group-item d-flex justify-content-between align-items-start gap-3"
           >
             <div>
-              <div class="fw-bold">{{ item.pizza.nome }}</div>
-              <div class="small text-muted">
-                Borda: {{ item.borda.descricao }}
-                <template v-if="item.adicionais.length">
-                  · Adicionais: {{ nomes(item.adicionais) }}
-                </template>
-                <template v-if="item.bebidas.length">
-                  · Bebidas: {{ nomes(item.bebidas) }}
-                </template>
+              <div class="fw-bold">
+                {{ item.pizza.nome }}
+                <span v-if="item.tamanho" class="fw-normal text-muted"
+                  >· {{ item.tamanho.descricao }}</span
+                >
               </div>
+              <div class="small text-muted">{{ detalhes(item) }}</div>
             </div>
             <div class="text-end text-nowrap">
               <div>R$ {{ formatar(item.subtotal) }}</div>
@@ -91,8 +88,8 @@
               <div class="small text-muted">Total: R$ {{ formatar(pedido.total) }}</div>
             </div>
             <span
-              class="badge"
-              :class="indiceStatus(pedido) === ultimaEtapa ? 'bg-success' : 'bg-warning text-dark'"
+              class="status-pill"
+              :class="indiceStatus(pedido) === ultimaEtapa ? 'status-ok' : 'status-andamento'"
               >{{ etapaAtual(pedido).descricao }}</span
             >
           </div>
@@ -117,12 +114,8 @@
             <div v-for="(item, indice) in pedido.itens" :key="indice">
               <strong>{{ item.pizza.nome }}</strong>
               <span class="text-muted">
-                ({{ item.borda.descricao
-                }}<template v-if="item.adicionais.length"
-                  >, {{ nomes(item.adicionais) }}</template
-                ><template v-if="item.bebidas.length"
-                  >, {{ nomes(item.bebidas) }}</template
-                >)
+                ({{ item.tamanho ? item.tamanho.descricao + ", " : ""
+                }}{{ detalhes(item) }})
               </span>
             </div>
           </div>
@@ -176,7 +169,12 @@
                   :key="indice"
                   class="list-group-item d-flex justify-content-between"
                 >
-                  <span>{{ item.pizza.nome }}</span>
+                  <span
+                    >{{ item.pizza.nome
+                    }}<template v-if="item.tamanho">
+                      ({{ item.tamanho.descricao }})</template
+                    ></span
+                  >
                   <span>R$ {{ formatar(item.subtotal) }}</span>
                 </li>
               </ul>
@@ -250,6 +248,15 @@ export default {
     },
     nomes(lista) {
       return lista.map((i) => i.nome).join(", ");
+    },
+    detalhes(item) {
+      const partes = [];
+      if (item.borda) partes.push("Borda: " + item.borda.descricao);
+      if (item.adicionais && item.adicionais.length)
+        partes.push("Adicionais: " + this.nomes(item.adicionais));
+      if (item.bebidas && item.bebidas.length)
+        partes.push("Bebidas: " + this.nomes(item.bebidas));
+      return partes.join(" · ");
     },
     remover(indice) {
       removerItem(indice);
@@ -361,7 +368,7 @@ export default {
 }
 .etapas li.feita + li::before,
 .etapas li.atual::before {
-  background: var(--fornly-verde);
+  background: var(--fornly-apoio);
 }
 .bolinha {
   position: relative;
@@ -377,18 +384,18 @@ export default {
   font-size: 1.1rem;
 }
 .etapas li.feita .bolinha {
-  background: var(--fornly-verde);
+  background: var(--fornly-apoio);
 }
 .etapas li.feita,
 .etapas li.atual {
-  color: var(--fornly-marrom);
+  color: var(--fornly-texto);
 }
 .etapas li.atual .bolinha {
-  background: var(--fornly-vermelho);
+  background: var(--fornly-principal);
   animation: pulsar 1.4s infinite;
 }
 .etapas li.atual:last-child .bolinha {
-  background: var(--fornly-verde);
+  background: var(--fornly-apoio);
   animation: none;
 }
 .rotulo {
@@ -397,13 +404,13 @@ export default {
 }
 @keyframes pulsar {
   0% {
-    box-shadow: 0 0 0 0 rgba(198, 40, 40, 0.5);
+    box-shadow: 0 0 0 0 rgba(79, 93, 47, 0.45);
   }
   70% {
-    box-shadow: 0 0 0 10px rgba(198, 40, 40, 0);
+    box-shadow: 0 0 0 10px rgba(79, 93, 47, 0);
   }
   100% {
-    box-shadow: 0 0 0 0 rgba(198, 40, 40, 0);
+    box-shadow: 0 0 0 0 rgba(79, 93, 47, 0);
   }
 }
 </style>

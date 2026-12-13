@@ -1,24 +1,55 @@
 {
-  "tipos_bordas": [
+  "tamanhos": [
     {
       "id": 1,
-      "descricao": "Tradicional (sem recheio)"
+      "descricao": "Broto",
+      "detalhe": "4 fatias",
+      "multiplicador": 0.6
     },
     {
       "id": 2,
-      "descricao": "Catupiry"
+      "descricao": "Média",
+      "detalhe": "8 fatias",
+      "multiplicador": 1
     },
     {
       "id": 3,
-      "descricao": "Cheddar"
+      "descricao": "Grande",
+      "detalhe": "10 fatias",
+      "multiplicador": 1.25
     },
     {
       "id": 4,
-      "descricao": "Chocolate"
+      "descricao": "Família",
+      "detalhe": "12 fatias",
+      "multiplicador": 1.5
+    }
+  ],
+  "tipos_bordas": [
+    {
+      "id": 1,
+      "descricao": "Tradicional (sem recheio)",
+      "valor": 0
+    },
+    {
+      "id": 2,
+      "descricao": "Catupiry",
+      "valor": 8
+    },
+    {
+      "id": 3,
+      "descricao": "Cheddar",
+      "valor": 8
+    },
+    {
+      "id": 4,
+      "descricao": "Chocolate",
+      "valor": 10
     },
     {
       "id": 5,
-      "descricao": "Sem borda"
+      "descricao": "Sem borda",
+      "valor": 0
     }
   ],
   "status_pedido": [
@@ -39,7 +70,96 @@
       "descricao": "Entregue"
     }
   ],
-  "pedidos": [],
+  "pedidos": [
+    {
+      "nome": "Gabriel",
+      "itens": [
+        {
+          "pizza": {
+            "id": 202,
+            "nome": "Banana com Doce de Leite",
+            "foto": "/img/pizzas/banana-doce-de-leite.jpg",
+            "descricao": "Banana, doce de leite e cobertura cremosa.",
+            "valor": 46,
+            "categoria": "doces"
+          },
+          "tamanho": {
+            "id": 3,
+            "descricao": "Grande",
+            "detalhe": "10 fatias",
+            "multiplicador": 1.25
+          },
+          "borda": {
+            "id": 1,
+            "descricao": "Tradicional (sem recheio)",
+            "valor": 0
+          },
+          "adicionais": [
+            {
+              "id": 3,
+              "nome": "Azeitonas pretas",
+              "descricao": "",
+              "foto": "",
+              "valor": 5
+            }
+          ],
+          "bebidas": [
+            {
+              "id": 5,
+              "nome": "Refrigerante 2 L",
+              "descricao": "",
+              "foto": "",
+              "valor": 14
+            }
+          ],
+          "subtotal": 77
+        },
+        {
+          "pizza": {
+            "id": 3,
+            "nome": "Portuguesa",
+            "foto": "/img/pizzas/portuguesa.jpg",
+            "descricao": "Mussarela, ovo, cebola, pimentão e tomate.",
+            "valor": 50,
+            "categoria": "tradicionais"
+          },
+          "tamanho": {
+            "id": 2,
+            "descricao": "Média",
+            "detalhe": "8 fatias",
+            "multiplicador": 1
+          },
+          "borda": {
+            "id": 2,
+            "descricao": "Catupiry",
+            "valor": 8
+          },
+          "adicionais": [
+            {
+              "id": 3,
+              "nome": "Azeitonas pretas",
+              "descricao": "",
+              "foto": "",
+              "valor": 5
+            }
+          ],
+          "bebidas": [
+            {
+              "id": 4,
+              "nome": "Água Mineral 500 ml",
+              "descricao": "",
+              "foto": "",
+              "valor": 4
+            }
+          ],
+          "subtotal": 67
+        }
+      ],
+      "total": 144,
+      "statusId": 1,
+      "id": 1
+    }
+  ],
   "opcionais": {
     "adicionais": [
       {

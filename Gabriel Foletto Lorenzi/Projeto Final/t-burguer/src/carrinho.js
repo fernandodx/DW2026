@@ -4,7 +4,9 @@ const CHAVE = "fornly_carrinho";
 
 function ler() {
   try {
-    return JSON.parse(localStorage.getItem(CHAVE)) || [];
+    const itens = JSON.parse(localStorage.getItem(CHAVE)) || [];
+    // descarta itens salvos antes de existir tamanho
+    return itens.filter((item) => item && item.tamanho);
   } catch (e) {
     return [];
   }
@@ -20,20 +22,27 @@ function salvar() {
 
 export const carrinho = reactive({ itens: ler() });
 
-export function calcularSubtotal(pizza, adicionais, bebidas) {
-  return [pizza, ...adicionais, ...bebidas].reduce(
+export function precoPizza(pizza, tamanho) {
+  const multiplicador = tamanho ? tamanho.multiplicador : 1;
+  return Math.round(pizza.valor * multiplicador);
+}
+
+export function calcularSubtotal(pizza, tamanho, borda, adicionais, bebidas) {
+  const extras = [...adicionais, ...bebidas].reduce(
     (soma, item) => soma + item.valor,
     0
   );
+  return precoPizza(pizza, tamanho) + (borda ? borda.valor || 0 : 0) + extras;
 }
 
-export function adicionarItem({ pizza, borda, adicionais, bebidas }) {
+export function adicionarItem({ pizza, tamanho, borda, adicionais, bebidas }) {
   carrinho.itens.push({
     pizza,
+    tamanho,
     borda,
     adicionais,
     bebidas,
-    subtotal: calcularSubtotal(pizza, adicionais, bebidas),
+    subtotal: calcularSubtotal(pizza, tamanho, borda, adicionais, bebidas),
   });
   salvar();
 }
