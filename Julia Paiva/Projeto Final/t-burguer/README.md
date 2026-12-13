@@ -5,7 +5,7 @@ Neste projeto, parti do T-Burguer iniciado em sala e transformei a aplicação e
 ## Acesso
 
 - **Site publicado no Vercel:** `INSERIR_URL_DO_SITE`
-- **API pública:** `INSERIR_URL_DA_API`
+- **API pública:** [https://forno-da-vila-api.onrender.com](https://forno-da-vila-api.onrender.com)
 
 ## O que desenvolvi
 
@@ -94,14 +94,14 @@ Os pedidos criados localmente são gravados em `banco_mock/db.json`.
 
 1. Crie um serviço **Web Service** conectado ao repositório e defina `Julia Paiva/Projeto Final/t-burguer` como **Root Directory**.
 2. Configure `npm install` como comando de build e `npm run api` como comando de inicialização.
-3. Configure um disco persistente e a variável `DATABASE_PATH` para que os pedidos permaneçam salvos após reinicializações e novas publicações. Se o arquivo ainda não existir nesse caminho, a API cria uma cópia inicial dos dados de demonstração.
+3. No plano Free, não configure `DATABASE_PATH`: a API usa `banco_mock/db.json` incluído no projeto. Os pedidos podem ser apagados quando o serviço reiniciar ou for publicado novamente. Para mantê-los, use um plano com disco persistente, monte-o em `/var/data` e configure `DATABASE_PATH=/var/data/db.json`. Se o arquivo não existir, a API cria uma cópia inicial dos dados de demonstração.
 4. Configure `VUE_APP_API_URL` no Vercel com a URL HTTPS gerada para a API e publique novamente o frontend.
 5. Teste os endpoints da API e confirme que o site consegue consultar o cardápio e criar, atualizar e excluir pedidos.
 
 ## Decisões técnicas e limitações
 
 - Usei os módulos nativos do Node.js para implementar a API sem adicionar dependências ao backend e para explicitar as operações HTTP e as validações dos pedidos.
-- O arquivo JSON mantém a configuração simples para execução e demonstração. Para manter os dados em uma hospedagem, configurei o uso de armazenamento persistente por meio de `DATABASE_PATH`.
+- O arquivo JSON mantém a configuração simples para execução e demonstração. Em um serviço sem disco persistente, os pedidos podem ser perdidos após reinicializações; com um disco persistente, `DATABASE_PATH` permite armazená-los no volume montado.
 - A API é destinada à demonstração do projeto: não possui autenticação e não deve ser usada para armazenar dados sensíveis ou atender pedidos reais sem controles adicionais.
 - As imagens do cardápio são carregadas do Unsplash e dependem da disponibilidade desse serviço.
 - Mantive a estrutura do projeto iniciado em sala como base; não criei uma aplicação do zero.
