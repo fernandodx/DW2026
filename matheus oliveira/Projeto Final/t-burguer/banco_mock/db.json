@@ -1,0 +1,289 @@
+{
+  "embalagens": [
+    {
+      "id": 1,
+      "descricao": "Unidade",
+      "quantidade": 1,
+      "desconto": 0
+    },
+    {
+      "id": 2,
+      "descricao": "Caixa com 4",
+      "quantidade": 4,
+      "desconto": 5
+    },
+    {
+      "id": 3,
+      "descricao": "Meia dúzia",
+      "quantidade": 6,
+      "desconto": 10
+    },
+    {
+      "id": 4,
+      "descricao": "Dúzia",
+      "quantidade": 12,
+      "desconto": 15
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido recebido"
+    },
+    {
+      "id": 2,
+      "descricao": "Em preparo"
+    },
+    {
+      "id": 3,
+      "descricao": "A caminho"
+    },
+    {
+      "id": 4,
+      "descricao": "Entregue"
+    }
+  ],
+  "opcionais": {
+    "adicionais": [
+      {
+        "id": 1,
+        "nome": "Calda de chocolate",
+        "descricao": "Fio de chocolate meio amargo",
+        "foto": "/img/cobertura-calda-chocolate.svg",
+        "valor": 2.5,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Granulado colorido",
+        "descricao": "Chuva de granulado crocante",
+        "foto": "/img/cobertura-granulado.svg",
+        "valor": 2,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Coco ralado",
+        "descricao": "Coco fresco ralado",
+        "foto": "/img/cobertura-coco.svg",
+        "valor": 2,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Doce de leite",
+        "descricao": "Doce de leite cremoso",
+        "foto": "/img/cobertura-doce-leite.svg",
+        "valor": 3,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Creme de avelã",
+        "descricao": "Creme de avelã com cacau",
+        "foto": "/img/cobertura-creme-avela.svg",
+        "valor": 4,
+        "eh_novidade": false
+      },
+      {
+        "id": 6,
+        "nome": "Morango fresco",
+        "descricao": "Morangos fatiados",
+        "foto": "/img/cobertura-morango.svg",
+        "valor": 4,
+        "eh_novidade": false
+      },
+      {
+        "id": 7,
+        "nome": "Amendoim crocante",
+        "descricao": "Amendoim torrado e triturado",
+        "foto": "/img/cobertura-amendoim.svg",
+        "valor": 2.5,
+        "eh_novidade": false
+      },
+      {
+        "id": 8,
+        "nome": "Leite Ninho",
+        "descricao": "Leite em pó por cima",
+        "foto": "/img/cobertura-ninho.svg",
+        "valor": 3,
+        "eh_novidade": true
+      }
+    ],
+    "bebidas": [
+      {
+        "id": 1,
+        "nome": "Café expresso",
+        "descricao": "Encorpado, na xícara",
+        "foto": "/img/bebida-cafe.svg",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Chocolate quente",
+        "descricao": "Com marshmallow",
+        "foto": "/img/bebida-chocolate.svg",
+        "valor": 9,
+        "eh_novidade": true
+      },
+      {
+        "id": 3,
+        "nome": "Leite gelado 300 ml",
+        "descricao": "Integral, bem gelado",
+        "foto": "/img/bebida-leite.svg",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Suco de laranja 300 ml",
+        "descricao": "Natural, sem açúcar",
+        "foto": "/img/bebida-laranja.svg",
+        "valor": 8,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 101,
+        "nome": "Natalino",
+        "descricao": "Cobertura de glacê vermelho com granulado verde e branco e estrelinhas douradas. Só até o fim do ano!",
+        "foto": "/img/donut-natalino.svg",
+        "valor": 12,
+        "eh_novidade": true,
+        "disponivel_ate": "31/12"
+      },
+      {
+        "id": 102,
+        "nome": "Pistache Trufado",
+        "descricao": "Glacê de pistache com crocante da castanha e fios de chocolate branco. Edição por tempo limitado.",
+        "foto": "/img/donut-pistache.svg",
+        "valor": 13.5,
+        "eh_novidade": true,
+        "disponivel_ate": "15/01"
+      }
+    ],
+    "donuts": [
+      {
+        "id": 1,
+        "nome": "Glacê Clássico",
+        "descricao": "Massa fofinha com glacê de baunilha e granulado colorido.",
+        "foto": "/img/donut-classico.svg",
+        "valor": 7.5,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Chocolate Intenso",
+        "descricao": "Cobertura de chocolate meio amargo com fios de glacê branco.",
+        "foto": "/img/donut-chocolate.svg",
+        "valor": 8.5,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Morango Pink",
+        "descricao": "Glacê de morango com confeitos brancos. O mais fotogênico!",
+        "foto": "/img/donut-morango.svg",
+        "valor": 8.5,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Doce de Leite com Coco",
+        "descricao": "Cobertura de doce de leite caramelizado e coco ralado.",
+        "foto": "/img/donut-doce-leite-coco.svg",
+        "valor": 9,
+        "eh_novidade": true
+      },
+      {
+        "id": 5,
+        "nome": "Ninho com Avelã",
+        "descricao": "Glacê de leite Ninho, fios de creme de avelã e crocante de avelã.",
+        "foto": "/img/donut-ninho-avela.svg",
+        "valor": 10,
+        "eh_novidade": false
+      },
+      {
+        "id": 6,
+        "nome": "Açúcar e Canela",
+        "descricao": "O tradicional: recém-frito e passado no açúcar com canela.",
+        "foto": "/img/donut-acucar-canela.svg",
+        "valor": 6.5,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "pedidos": [
+    {
+      "id": 1,
+      "nome": "Fernanda",
+      "embalagem": {
+        "id": 3,
+        "descricao": "Meia dúzia",
+        "quantidade": 6,
+        "desconto": 10
+      },
+      "adicionais": [
+        {
+          "id": 1,
+          "nome": "Calda de chocolate",
+          "descricao": "Fio de chocolate meio amargo",
+          "foto": "/img/cobertura-calda-chocolate.svg",
+          "valor": 2.5,
+          "eh_novidade": false
+        }
+      ],
+      "bebidas": [
+        {
+          "id": 1,
+          "nome": "Café expresso",
+          "descricao": "Encorpado, na xícara",
+          "foto": "/img/bebida-cafe.svg",
+          "valor": 6,
+          "eh_novidade": false
+        }
+      ],
+      "observacao": "Caixa de presente, por favor.",
+      "donut": {
+        "id": 5,
+        "nome": "Ninho com Avelã",
+        "descricao": "Glacê de leite Ninho, fios de creme de avelã e crocante de avelã.",
+        "foto": "/img/donut-ninho-avela.svg",
+        "valor": 10,
+        "eh_novidade": false
+      },
+      "total": 62.5,
+      "statusId": 4,
+      "criadoEm": "2026-12-10T14:32:00.000Z"
+    },
+    {
+      "id": 2,
+      "nome": "Rafael",
+      "embalagem": {
+        "id": 2,
+        "descricao": "Caixa com 4",
+        "quantidade": 4,
+        "desconto": 5
+      },
+      "adicionais": [],
+      "bebidas": [],
+      "observacao": "",
+      "donut": {
+        "id": 101,
+        "nome": "Natalino",
+        "descricao": "Cobertura de glacê vermelho com granulado verde e branco e estrelinhas douradas. Só até o fim do ano!",
+        "foto": "/img/donut-natalino.svg",
+        "valor": 12,
+        "eh_novidade": true,
+        "disponivel_ate": "31/12"
+      },
+      "total": 45.6,
+      "statusId": 2,
+      "criadoEm": "2026-12-12T13:05:00.000Z"
+    }
+  ]
+}
