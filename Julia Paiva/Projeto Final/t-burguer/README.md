@@ -4,7 +4,7 @@ Neste projeto, parti do T-Burguer iniciado em sala e transformei a aplicação e
 
 ## Acesso
 
-- **Site publicado no Vercel:** `INSERIR_URL_DO_SITE`
+- **Site publicado no Vercel:** [https://forno-da-vila-julia.vercel.app](https://forno-da-vila-julia.vercel.app)
 - **API pública:** [https://forno-da-vila-api.onrender.com](https://forno-da-vila-api.onrender.com)
 
 ## O que desenvolvi
