@@ -9,7 +9,7 @@
               :src="pizza.foto"
               :alt="pizza.nome"
               class="card-img-top"
-              style="height: 180px; object-fit: cover"
+              style="aspect-ratio: 4 / 3; object-fit: cover"
             />
             <div class="card-body d-flex flex-column">
               <div class="d-flex justify-content-between mb-2">
@@ -40,7 +40,7 @@
               :src="pizza.foto"
               :alt="pizza.nome"
               class="card-img-top"
-              style="height: 180px; object-fit: cover"
+              style="aspect-ratio: 4 / 3; object-fit: cover"
             />
             <div class="card-body d-flex flex-column">
               <div class="d-flex justify-content-between mb-2">

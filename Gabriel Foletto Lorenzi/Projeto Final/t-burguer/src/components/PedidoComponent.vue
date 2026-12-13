@@ -4,7 +4,7 @@
       <img
         :src="pizza ? pizza.foto : '/img/banner.jpeg'"
         class="card-img-top"
-        style="height: 200px; object-fit: cover"
+        style="aspect-ratio: 16 / 9; object-fit: cover"
       />
       <div class="card-body">
         <h2 class="card-title h4">
