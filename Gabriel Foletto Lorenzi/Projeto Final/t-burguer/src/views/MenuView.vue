@@ -8,7 +8,18 @@
       </p>
     </header>
 
-    <section class="mb-5">
+    <loading-component
+      v-if="carregando"
+      texto="Carregando o cardápio... na primeira vez pode levar até 1 minuto."
+    />
+    <div v-if="erro" class="mb-4">
+      <alerta-component tipo="erro" :mensagem="erro" :fechavel="false" />
+      <button class="btn btn-outline-fornly" @click="consultarMenu">
+        Tentar de novo
+      </button>
+    </div>
+
+    <section v-if="listaTradicionais.length" class="mb-5">
       <h2 class="h3 mb-4 titulo-secao">Tradicionais</h2>
       <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
         <div v-for="pizza in listaTradicionais" :key="pizza.id" class="col">
@@ -41,7 +52,7 @@
       </div>
     </section>
 
-    <section>
+    <section v-if="listaDoces.length">
       <h2 class="h3 mb-4 titulo-secao">Pizzas doces</h2>
       <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
         <div v-for="pizza in listaDoces" :key="pizza.id" class="col">
@@ -77,20 +88,35 @@
 </template>
 
 <script>
+import AlertaComponent from "@/components/AlertaComponent.vue";
+import LoadingComponent from "@/components/LoadingComponent.vue";
+
 export default {
   name: "MenuView",
+  components: { AlertaComponent, LoadingComponent },
   data() {
     return {
       listaTradicionais: [],
       listaDoces: [],
+      carregando: false,
+      erro: "",
     };
   },
   methods: {
     async consultarMenu() {
-      const response = await fetch(`${this.$apiUrl}/menu`);
-      const jsonObj = await response.json();
-      this.listaTradicionais = jsonObj.tradicionais;
-      this.listaDoces = jsonObj.doces;
+      this.carregando = true;
+      this.erro = "";
+      try {
+        const response = await fetch(`${this.$apiUrl}/menu`);
+        if (!response.ok) throw new Error("status " + response.status);
+        const jsonObj = await response.json();
+        this.listaTradicionais = jsonObj.tradicionais;
+        this.listaDoces = jsonObj.doces;
+      } catch (e) {
+        this.erro = "Não foi possível carregar o cardápio. Verifique sua conexão.";
+      } finally {
+        this.carregando = false;
+      }
     },
     selecionar(pizzaSelecionada) {
       this.$router.push({

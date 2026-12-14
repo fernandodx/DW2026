@@ -1,5 +1,14 @@
 <template>
   <div>
+    <!-- Avisos (sucesso, erro, validação) -->
+    <alerta-component
+      v-if="aviso"
+      :tipo="aviso.tipo"
+      :mensagem="aviso.mensagem"
+      :duracao="aviso.tipo === 'sucesso' || aviso.tipo === 'info' ? 6000 : 0"
+      @fechar="aviso = null"
+    />
+
     <!-- Pedido em andamento (carrinho) -->
     <section class="mb-5">
       <h1 class="h3 mb-3">Seu pedido</h1>
@@ -64,16 +73,20 @@
             </button>
           </div>
         </div>
-        <div v-if="erro" class="alert alert-danger py-2 mt-3 mb-0">
-          {{ erro }}
-        </div>
       </div>
     </section>
 
     <!-- Acompanhamento dos pedidos -->
     <section>
       <h2 class="h3 mb-3">Acompanhe seus pedidos</h2>
-      <div v-if="!listaPedidosRealizados.length" class="text-muted">
+      <loading-component
+        v-if="carregandoPedidos"
+        texto="Carregando pedidos... na primeira vez pode levar até 1 minuto."
+      />
+      <div
+        v-else-if="!listaPedidosRealizados.length"
+        class="text-muted"
+      >
         Nenhum pedido realizado.
       </div>
       <div
@@ -123,6 +136,7 @@
           <div class="d-flex gap-2 align-items-center">
           <select
             class="form-select form-select-sm w-auto"
+            :disabled="processando"
             @change="atualizarStatus($event, pedido.id)"
           >
             <option
@@ -135,7 +149,8 @@
             </option>
           </select>
           <button
-            @click="deletar(pedido.id)"
+            @click="deletar(pedido)"
+            :disabled="processando"
             class="btn btn-outline-danger btn-sm"
           >
             {{ indiceStatus(pedido) === ultimaEtapa ? "Remover" : "Cancelar pedido" }}
@@ -220,9 +235,12 @@ import {
   removerItem,
   totalCarrinho,
 } from "@/carrinho";
+import AlertaComponent from "@/components/AlertaComponent.vue";
+import LoadingComponent from "@/components/LoadingComponent.vue";
 
 export default {
   name: "PedidosView",
+  components: { AlertaComponent, LoadingComponent },
   data() {
     return {
       carrinho,
@@ -231,7 +249,9 @@ export default {
       nomeCliente: "",
       mostrarResumo: false,
       enviando: false,
-      erro: "",
+      carregandoPedidos: true,
+      processando: false,
+      aviso: null,
     };
   },
   computed: {
@@ -261,10 +281,15 @@ export default {
     remover(indice) {
       removerItem(indice);
     },
+    mostrarAviso(tipo, mensagem) {
+      this.aviso = { tipo, mensagem };
+      // sobe a tela para o aviso ficar visível
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    },
     abrirResumo() {
-      this.erro = "";
+      this.aviso = null;
       if (!this.nomeCliente.trim()) {
-        this.erro = "Informe o nome do cliente.";
+        this.mostrarAviso("aviso", "Informe o nome do cliente para finalizar o pedido.");
         return;
       }
       this.mostrarResumo = true;
@@ -277,56 +302,105 @@ export default {
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             nome: this.nomeCliente.trim(),
-            itens: JSON.parse(JSON.stringify(carrinho.itens)),
-            total: this.total,
-            statusId: 1,
+            // só os ids: o servidor busca os preços e calcula o total
+            itens: carrinho.itens.map((item) => ({
+              pizzaId: item.pizza.id,
+              tamanhoId: item.tamanho.id,
+              bordaId: item.borda.id,
+              adicionaisIds: item.adicionais.map((a) => a.id),
+              bebidasIds: item.bebidas.map((b) => b.id),
+            })),
           }),
         });
+        this.mostrarResumo = false;
         if (response.ok) {
+          const criado = await response.json().catch(() => ({}));
           limparCarrinho();
           this.nomeCliente = "";
-          this.mostrarResumo = false;
           await this.consultarPedidos();
+          this.mostrarAviso(
+            "sucesso",
+            `Pedido${criado.id ? " #" + criado.id : ""} criado com sucesso! Acompanhe o andamento abaixo.`
+          );
         } else {
-          this.mostrarResumo = false;
-          this.erro = "Não foi possível enviar o pedido. Tente novamente.";
+          const corpo = await response.json().catch(() => ({}));
+          this.mostrarAviso(
+            "erro",
+            corpo.erro || "Não foi possível enviar o pedido. Tente novamente."
+          );
         }
       } catch (e) {
         this.mostrarResumo = false;
-        this.erro = "Sem conexão com o servidor. Tente novamente.";
+        this.mostrarAviso("erro", "Sem conexão com o servidor. Tente novamente.");
       } finally {
         this.enviando = false;
       }
     },
     async consultarPedidos() {
-      const response = await fetch(`${this.$apiUrl}/pedidos`);
-      this.listaPedidosRealizados = await response.json();
+      try {
+        const response = await fetch(`${this.$apiUrl}/pedidos`);
+        if (!response.ok) throw new Error("status " + response.status);
+        this.listaPedidosRealizados = await response.json();
+      } catch (e) {
+        this.mostrarAviso("erro", "Não foi possível carregar os pedidos.");
+      } finally {
+        this.carregandoPedidos = false;
+      }
     },
     async consultarStatus() {
-      const response = await fetch(`${this.$apiUrl}/status_pedido`);
-      this.listaStatusPedido = await response.json();
+      try {
+        const response = await fetch(`${this.$apiUrl}/status_pedido`);
+        if (!response.ok) throw new Error("status " + response.status);
+        this.listaStatusPedido = await response.json();
+      } catch (e) {
+        this.mostrarAviso("erro", "Não foi possível carregar os status dos pedidos.");
+      }
     },
-    async deletar(id) {
-      const response = await fetch(`${this.$apiUrl}/pedidos/${id}`, {
-        method: "DELETE",
-      });
-      if (response.ok) {
+    async deletar(pedido) {
+      const concluido = this.indiceStatus(pedido) === this.ultimaEtapa;
+      this.processando = true;
+      try {
+        const response = await fetch(`${this.$apiUrl}/pedidos/${pedido.id}`, {
+          method: "DELETE",
+        });
+        if (!response.ok) throw new Error("status " + response.status);
         await this.consultarPedidos();
+        this.mostrarAviso(
+          "info",
+          `Pedido #${pedido.id} ${concluido ? "removido" : "cancelado"}.`
+        );
+      } catch (e) {
+        this.mostrarAviso("erro", `Não foi possível cancelar o pedido #${pedido.id}.`);
+      } finally {
+        this.processando = false;
+      }
+    },
+    async atualizarStatus(event, id) {
+      this.processando = true;
+      try {
+        const response = await fetch(`${this.$apiUrl}/pedidos/${id}`, {
+          method: "PATCH",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ statusId: Number(event.target.value) }),
+        });
+        if (!response.ok) throw new Error("status " + response.status);
+        const atualizado = await response.json();
+        await this.consultarPedidos();
+        const novo = this.listaStatusPedido.find((s) => s.id === atualizado.statusId);
+        this.mostrarAviso(
+          "sucesso",
+          `Pedido #${id} atualizado${novo ? ": " + novo.descricao : ""}.`
+        );
+      } catch (e) {
+        await this.consultarPedidos();
+        this.mostrarAviso("erro", `Não foi possível atualizar o pedido #${id}.`);
+      } finally {
+        this.processando = false;
       }
     },
     indiceStatus(pedido) {
       const i = this.listaStatusPedido.findIndex((s) => s.id === pedido.statusId);
       return i < 0 ? 0 : i;
-    },
-    async atualizarStatus(event, id) {
-      const response = await fetch(`${this.$apiUrl}/pedidos/${id}`, {
-        method: "PATCH",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ statusId: Number(event.target.value) }),
-      });
-      if (response.ok) {
-        await this.consultarPedidos();
-      }
     },
     etapaAtual(pedido) {
       return this.listaStatusPedido[this.indiceStatus(pedido)] || {};

@@ -11,7 +11,11 @@
         <h2 class="card-title h4">
           {{ pizza ? pizza.nome : "---" }}
         </h2>
-        <form @submit.prevent="adicionarAoPedido">
+        <loading-component
+          v-if="carregando"
+          texto="Carregando opções... na primeira vez pode levar até 1 minuto."
+        />
+        <form v-else @submit.prevent="adicionarAoPedido">
           <div class="mb-3">
             <label class="form-label fw-bold">Tamanho</label>
             <select v-model="tamanhoSelecionado" class="form-select">
@@ -87,7 +91,12 @@
             <span>Subtotal desta pizza</span>
             <span class="text-fornly">R$ {{ formatar(subtotal) }}</span>
           </div>
-          <div v-if="erro" class="alert alert-danger py-2">{{ erro }}</div>
+          <alerta-component
+            v-if="aviso"
+            :tipo="aviso.tipo"
+            :mensagem="aviso.mensagem"
+            @fechar="aviso = null"
+          />
           <button type="submit" class="btn btn-fornly fw-bold w-100">
             Adicionar ao pedido
           </button>
@@ -142,9 +151,12 @@ import {
   formatarPreco,
   precoPizza,
 } from "@/carrinho";
+import AlertaComponent from "@/components/AlertaComponent.vue";
+import LoadingComponent from "@/components/LoadingComponent.vue";
 
 export default {
   name: "PedidoComponent",
+  components: { AlertaComponent, LoadingComponent },
   props: {
     pizza: { type: Object, default: null },
   },
@@ -159,7 +171,8 @@ export default {
       listaAdicionaisSelecionados: [],
       listaBebidasSelecionadas: [],
       adicionado: false,
-      erro: "",
+      carregando: true,
+      aviso: null,
     };
   },
   computed: {
@@ -184,35 +197,56 @@ export default {
     precoDoTamanho(tamanho) {
       return precoPizza(this.pizza, tamanho);
     },
-    async getTamanhos() {
-      const response = await fetch(`${this.$apiUrl}/tamanhos`);
-      this.listaTamanhos = await response.json();
-      // começa no tamanho médio
-      this.tamanhoSelecionado =
-        this.listaTamanhos.find((t) => t.id === 2) || this.listaTamanhos[0] || "";
+    async buscar(rota) {
+      const response = await fetch(`${this.$apiUrl}${rota}`);
+      if (!response.ok) throw new Error("status " + response.status);
+      return response.json();
     },
-    async getTiposBordas() {
-      const response = await fetch(`${this.$apiUrl}/tipos_bordas`);
-      this.listaBordas = await response.json();
+    async carregarOpcoes() {
+      this.carregando = true;
+      try {
+        const [tamanhos, bordas, opcionais] = await Promise.all([
+          this.buscar("/tamanhos"),
+          this.buscar("/tipos_bordas"),
+          this.buscar("/opcionais"),
+        ]);
+        this.listaTamanhos = tamanhos;
+        // começa no tamanho médio
+        this.tamanhoSelecionado =
+          tamanhos.find((t) => t.id === 2) || tamanhos[0] || "";
+        this.listaBordas = bordas;
+        this.listaBebidas = opcionais.bebidas;
+        this.listaAdicionais = opcionais.adicionais;
+      } catch (e) {
+        this.aviso = {
+          tipo: "erro",
+          mensagem:
+            "Não foi possível carregar as opções da pizza. Volte ao cardápio e tente de novo.",
+        };
+      } finally {
+        this.carregando = false;
+      }
     },
-    async getOpcionais() {
-      const response = await fetch(`${this.$apiUrl}/opcionais`);
-      const opcionais = await response.json();
-      this.listaBebidas = opcionais.bebidas;
-      this.listaAdicionais = opcionais.adicionais;
+    mostrarAviso(tipo, mensagem) {
+      this.aviso = { tipo, mensagem };
+      // garante que o aviso apareça mesmo com o formulário longo
+      this.$nextTick(() => {
+        const el = this.$el.querySelector(".alert");
+        if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+      });
     },
     adicionarAoPedido() {
-      this.erro = "";
+      this.aviso = null;
       if (!this.pizza) {
-        this.erro = "Escolha uma pizza no cardápio primeiro.";
+        this.mostrarAviso("erro", "Escolha uma pizza no cardápio primeiro.");
         return;
       }
       if (!this.tamanhoSelecionado) {
-        this.erro = "Escolha o tamanho.";
+        this.mostrarAviso("aviso", "Escolha o tamanho da pizza.");
         return;
       }
       if (!this.bordaSelecionada) {
-        this.erro = "Escolha a borda.";
+        this.mostrarAviso("aviso", "Escolha o tipo de borda.");
         return;
       }
       adicionarItem({
@@ -226,9 +260,7 @@ export default {
     },
   },
   mounted() {
-    this.getTamanhos();
-    this.getTiposBordas();
-    this.getOpcionais();
+    this.carregarOpcoes();
   },
 };
 </script>
