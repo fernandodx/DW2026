@@ -2,8 +2,9 @@
 
 Projeto final da disciplina de Desenvolvimento Web (UniCEUB), feito a partir do **T-Burguer** construído em sala. A hamburgueria virou o **Shaker Bar**, um bar de drinks: o cliente escolhe um drink no cardápio, monta o pedido (intensidade, adicionais, petiscos e observação) e o bar acompanha os pedidos, mudando o status ou excluindo.
 
-- **Site publicado (Vercel):** `COLE AQUI O LINK DA VERCEL`
-- **API publicada (Render):** `COLE AQUI O LINK DO RENDER`
+- **Site publicado (Vercel):** https://shaker-bar.vercel.app
+
+- **API publicada (Render):** https://shaker-bar-api.onrender.com
 
 **Aluno:** Miguel Lira Miranda
 
