@@ -19,6 +19,11 @@ const routes = [
     name: "pedidosview",
     component: PedidosView,
   },
+  {
+    // qualquer rota que não existe volta para o cardápio
+    path: "/:pathMatch(.*)*",
+    redirect: "/",
+  },
 ];
 
 const router = createRouter({
