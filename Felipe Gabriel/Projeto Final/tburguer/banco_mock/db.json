@@ -1,0 +1,150 @@
+{
+  "tamanhos": [
+    { "id": 1, "descricao": "Pequeno", "volume": "300 ml", "acrescimo": 0 },
+    { "id": 2, "descricao": "Médio", "volume": "500 ml", "acrescimo": 6 },
+    { "id": 3, "descricao": "Grande", "volume": "700 ml", "acrescimo": 11 },
+    { "id": 4, "descricao": "Família", "volume": "1 litro", "acrescimo": 19 }
+  ],
+  "status_pedido": [
+    { "id": 1, "descricao": "Pedido recebido" },
+    { "id": 2, "descricao": "Em preparo" },
+    { "id": 3, "descricao": "A caminho" },
+    { "id": 4, "descricao": "Entregue" }
+  ],
+  "opcionais": {
+    "adicionais": [
+      { "id": 1, "nome": "Leite Ninho", "descricao": "Leite em pó cremoso por cima", "foto": "/img/adicional-ninho.svg", "valor": 3, "eh_novidade": false },
+      { "id": 2, "nome": "Paçoca", "descricao": "Paçoca triturada na hora", "foto": "/img/adicional-pacoca.svg", "valor": 2.5, "eh_novidade": false },
+      { "id": 3, "nome": "Creme de avelã", "descricao": "Fio generoso de creme de avelã", "foto": "/img/adicional-nutella.svg", "valor": 5, "eh_novidade": false },
+      { "id": 4, "nome": "Morango", "descricao": "Morangos frescos fatiados", "foto": "/img/adicional-morango.svg", "valor": 4, "eh_novidade": false },
+      { "id": 5, "nome": "Banana", "descricao": "Rodelas de banana-prata", "foto": "/img/adicional-banana.svg", "valor": 2, "eh_novidade": false },
+      { "id": 6, "nome": "Granola", "descricao": "Granola crocante da casa", "foto": "/img/adicional-granola.svg", "valor": 2, "eh_novidade": false },
+      { "id": 7, "nome": "Leite condensado", "descricao": "Fio de leite condensado", "foto": "/img/adicional-condensado.svg", "valor": 2, "eh_novidade": false },
+      { "id": 8, "nome": "Castanhas", "descricao": "Mix de castanhas torradas", "foto": "/img/adicional-castanha.svg", "valor": 4, "eh_novidade": true },
+      { "id": 9, "nome": "Coco ralado", "descricao": "Coco fresco ralado", "foto": "/img/adicional-coco.svg", "valor": 2, "eh_novidade": false }
+    ],
+    "bebidas": [
+      { "id": 1, "nome": "Água de coco 300 ml", "descricao": "Gelada, direto do coco", "foto": "/img/bebida-coco.svg", "valor": 8, "eh_novidade": false },
+      { "id": 2, "nome": "Suco de laranja 300 ml", "descricao": "Natural, sem açúcar", "foto": "/img/bebida-laranja.svg", "valor": 8, "eh_novidade": false },
+      { "id": 3, "nome": "Água mineral 500 ml", "descricao": "Sem gás", "foto": "/img/bebida-agua.svg", "valor": 4, "eh_novidade": false },
+      { "id": 4, "nome": "Guaraná natural 300 ml", "descricao": "Xarope de guaraná da Amazônia com gelo", "foto": "/img/bebida-guarana.svg", "valor": 7, "eh_novidade": true }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 101,
+        "nome": "Natal Vermelho",
+        "foto": "/img/acai-natal-vermelho.svg",
+        "descricao": "Açaí cremoso com framboesas, coco ralado, chocolate branco, confetes vermelhos e verdes e folhinhas de hortelã. Só até o fim do ano!",
+        "valor": 28,
+        "eh_novidade": true,
+        "disponivel_ate": "31/12"
+      },
+      {
+        "id": 102,
+        "nome": "Cupuaçu Trufado",
+        "foto": "/img/acai-cupuacu-trufado.svg",
+        "descricao": "Açaí com creme de cupuaçu, brigadeiros gourmet, leite Ninho e creme de avelã. Edição por tempo limitado.",
+        "valor": 29,
+        "eh_novidade": true,
+        "disponivel_ate": "15/01"
+      }
+    ],
+    "acais": [
+      {
+        "id": 1,
+        "nome": "Tradicional",
+        "foto": "/img/acai-tradicional.svg",
+        "descricao": "Açaí puro batido com guaraná, banana em rodelas, granola crocante e um fio de mel.",
+        "valor": 16,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Ninho com Morango",
+        "foto": "/img/acai-ninho-morango.svg",
+        "descricao": "Açaí cremoso coberto de leite Ninho, morangos frescos e leite condensado.",
+        "valor": 20,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Paçoca Power",
+        "foto": "/img/acai-pacoca-power.svg",
+        "descricao": "Açaí com paçoca triturada, banana e leite condensado. Doce na medida certa.",
+        "valor": 19,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Tropical",
+        "foto": "/img/acai-tropical.svg",
+        "descricao": "Açaí com manga, kiwi, coco ralado e granola. Fresquinho e leve.",
+        "valor": 21,
+        "eh_novidade": true
+      },
+      {
+        "id": 5,
+        "nome": "Creme de Avelã",
+        "foto": "/img/acai-nutella-dream.svg",
+        "descricao": "Açaí com creme de avelã, morangos, banana e granola. O queridinho da casa.",
+        "valor": 24,
+        "eh_novidade": false
+      },
+      {
+        "id": 6,
+        "nome": "Fit Vegano",
+        "foto": "/img/acai-fit-vegano.svg",
+        "descricao": "Açaí sem açúcar com banana, castanhas, sementes de chia, granola sem mel e fio de agave.",
+        "valor": 22,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "pedidos": [
+    {
+      "id": 1,
+      "nome": "Fernanda",
+      "tamanho": { "id": 2, "descricao": "Médio", "volume": "500 ml", "acrescimo": 6 },
+      "adicionais": [
+        { "id": 1, "nome": "Leite Ninho", "descricao": "Leite em pó cremoso por cima", "foto": "/img/adicional-ninho.svg", "valor": 3, "eh_novidade": false }
+      ],
+      "bebidas": [
+        { "id": 1, "nome": "Água de coco 300 ml", "descricao": "Gelada, direto do coco", "foto": "/img/bebida-coco.svg", "valor": 8, "eh_novidade": false }
+      ],
+      "observacao": "Sem granola, por favor.",
+      "acai": {
+        "id": 2,
+        "nome": "Ninho com Morango",
+        "foto": "/img/acai-ninho-morango.svg",
+        "descricao": "Açaí cremoso coberto de leite Ninho, morangos frescos e leite condensado.",
+        "valor": 20,
+        "eh_novidade": false
+      },
+      "total": 37,
+      "statusId": 4,
+      "criadoEm": "2026-12-10T14:32:00.000Z"
+    },
+    {
+      "id": 2,
+      "nome": "Rafael",
+      "tamanho": { "id": 3, "descricao": "Grande", "volume": "700 ml", "acrescimo": 11 },
+      "adicionais": [],
+      "bebidas": [],
+      "observacao": "",
+      "acai": {
+        "id": 101,
+        "nome": "Natal Vermelho",
+        "foto": "/img/acai-natal-vermelho.svg",
+        "descricao": "Açaí cremoso com framboesas, coco ralado, chocolate branco, confetes vermelhos e verdes e folhinhas de hortelã. Só até o fim do ano!",
+        "valor": 28,
+        "eh_novidade": true,
+        "disponivel_ate": "31/12"
+      },
+      "total": 39,
+      "statusId": 2,
+      "criadoEm": "2026-12-12T13:05:00.000Z"
+    }
+  ]
+}
