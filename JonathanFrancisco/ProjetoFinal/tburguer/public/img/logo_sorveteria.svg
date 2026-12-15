@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0f6"/>
+      <stop offset="100%" stop-color="#ffe0eb"/>
+    </linearGradient>
+    <linearGradient id="coneGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6bd60"/>
+      <stop offset="100%" stop-color="#e09f3e"/>
+    </linearGradient>
+  </defs>
+  <circle cx="60" cy="60" r="56" fill="url(#bgGrad)" stroke="#f7c59f" stroke-width="4"/>
+  <polygon points="40,62 80,62 60,108" fill="url(#coneGrad)" stroke="#b57622" stroke-width="2.5" stroke-linejoin="round"/>
+  <line x1="48" y1="72" x2="72" y2="72" stroke="#c9852c" stroke-width="2" stroke-linecap="round"/>
+  <line x1="53" y1="84" x2="67" y2="84" stroke="#c9852c" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="46" cy="54" r="15" fill="#95d5b2" stroke="#52b788" stroke-width="2"/>
+  <circle cx="74" cy="54" r="15" fill="#f7d6e0" stroke="#e56b92" stroke-width="2"/>
+  <circle cx="60" cy="39" r="16" fill="#ff7597" stroke="#d6336c" stroke-width="2"/>
+  <path d="M60 23 Q64 13 71 14" fill="none" stroke="#52b788" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="60" cy="23" r="5.5" fill="#d90429"/>
+  <circle cx="58.5" cy="21.5" r="1.5" fill="#ffccd5"/>
+</svg>

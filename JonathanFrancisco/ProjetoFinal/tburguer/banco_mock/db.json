@@ -1,0 +1,261 @@
+{
+  "recipientes": [
+    {
+      "id": 1,
+      "descricao": "Casquinha Crocante"
+    },
+    {
+      "id": 2,
+      "descricao": "Cascão Trufado"
+    },
+    {
+      "id": 3,
+      "descricao": "Copinho 200ml"
+    },
+    {
+      "id": 4,
+      "descricao": "Copão 400ml"
+    },
+    {
+      "id": 5,
+      "descricao": "Pote Térmico 500ml"
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido na fila"
+    },
+    {
+      "id": 2,
+      "descricao": "Preparando sorvete"
+    },
+    {
+      "id": 3,
+      "descricao": "Saiu para entrega"
+    },
+    {
+      "id": 4,
+      "descricao": "Entregue"
+    },
+    {
+      "id": 5,
+      "descricao": "Pedido pendente"
+    },
+    {
+      "id": 6,
+      "descricao": "Pedido realizado"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "nome": "Mariana",
+      "recipiente": {
+        "id": 2,
+        "descricao": "Cascão Trufado"
+      },
+      "coberturas": [
+        {
+          "id": 2,
+          "nome": "Creme de Avelã (Nutella)",
+          "descricao": "Generosa camada de creme de avelã cremoso",
+          "valor": 7,
+          "eh_novidade": true
+        },
+        {
+          "id": 4,
+          "nome": "Morangos Frescos Picados",
+          "descricao": "Morangos selecionados frescos e colhidos no dia",
+          "valor": 6,
+          "eh_novidade": false
+        }
+      ],
+      "bebidas": [
+        {
+          "id": 1,
+          "nome": "Milkshake de Morango 400ml",
+          "descricao": "Batido na hora com gelato de morango e leite integral",
+          "valor": 16,
+          "eh_novidade": true
+        }
+      ],
+      "sorvete": {
+        "id": 3,
+        "nome": "Ninho com Nutella",
+        "foto": "/img/sorvete_ninho_nutella.jpg",
+        "descricao": "Gelato cremoso de leite Ninho artesanal com generosos veios de creme de avelã e polvilhado de leite em pó.",
+        "valor": 25,
+        "eh_novidade": true
+      },
+      "statusId": 2
+    },
+    {
+      "id": 2,
+      "nome": "Lucas",
+      "recipiente": {
+        "id": 4,
+        "descricao": "Copão 400ml"
+      },
+      "coberturas": [
+        {
+          "id": 1,
+          "nome": "Calda de Chocolate Belga",
+          "descricao": "Calda quente de chocolate meio amargo artesanal",
+          "valor": 5,
+          "eh_novidade": false
+        }
+      ],
+      "bebidas": [
+        {
+          "id": 4,
+          "nome": "Água Mineral com Gás 500ml",
+          "descricao": "Refrescante com rodela de limão siciliano",
+          "valor": 5,
+          "eh_novidade": false
+        }
+      ],
+      "sorvete": {
+        "id": 4,
+        "nome": "Pistache Siciliano",
+        "foto": "/img/sorvete_pistache.jpg",
+        "descricao": "Gelato intenso preparado com pasta pura de pistache torrado da Sicília e crocante de castanhas.",
+        "valor": 26,
+        "eh_novidade": false
+      },
+      "statusId": 5
+    }
+  ],
+  "opcionais": {
+    "coberturas": [
+      {
+        "id": 1,
+        "nome": "Calda de Chocolate Belga",
+        "descricao": "Calda quente de chocolate meio amargo artesanal",
+        "valor": 5,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Creme de Avelã (Nutella)",
+        "descricao": "Generosa camada de creme de avelã cremoso",
+        "valor": 7,
+        "eh_novidade": true
+      },
+      {
+        "id": 3,
+        "nome": "Leite Ninho + Leite Condensado",
+        "descricao": "Cobertura cremosa de leite condensado com leite em pó",
+        "valor": 6,
+        "eh_novidade": true
+      },
+      {
+        "id": 4,
+        "nome": "Morangos Frescos Picados",
+        "descricao": "Morangos selecionados frescos e colhidos no dia",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Farofa de Paçoca & Castanha",
+        "descricao": "Mix crocante de paçoca artesanal e castanha de caju",
+        "valor": 5,
+        "eh_novidade": false
+      }
+    ],
+    "bebidas": [
+      {
+        "id": 1,
+        "nome": "Milkshake de Morango 400ml",
+        "descricao": "Batido na hora com gelato de morango e leite integral",
+        "valor": 16,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "Café Gelado Caramelizado 300ml",
+        "descricao": "Espresso duplo gelado com leite vaporizado e caramelo salgado",
+        "valor": 12,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Soda Italiana de Maçã Verde 350ml",
+        "descricao": "Água gaseificada com xarope artesanal de maçã verde e hortelã",
+        "valor": 11,
+        "eh_novidade": true
+      },
+      {
+        "id": 4,
+        "nome": "Água Mineral com Gás 500ml",
+        "descricao": "Refrescante com rodela de limão siciliano",
+        "valor": 5,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 101,
+        "nome": "Banoffee Gelado",
+        "foto": "/img/sorvete_limitado_banoffee.jpg",
+        "descricao": "Edição limitada! Gelato cremoso de doce de leite argentino com banana caramelizada, farofa de biscoito amanteigado e chantilly fresco.",
+        "valor": 28,
+        "eh_novidade": true,
+        "eh_limitado": true
+      }
+    ],
+    "sorvetes": [
+      {
+        "id": 1,
+        "nome": "Chocolate Belga 70%",
+        "foto": "/img/sorvete_chocolate.jpg",
+        "descricao": "Gelato intenso preparado com cacau belga 70%, lascas de chocolate meio amargo e textura incrivelmente cremosa.",
+        "valor": 22,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Morango Silvestre",
+        "foto": "/img/sorvete_morango.jpg",
+        "descricao": "Feito com morangos frescos selecionados, toque suave de limão siciliano e calda natural de frutas vermelhas.",
+        "valor": 20,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Ninho com Nutella",
+        "foto": "/img/sorvete_ninho_nutella.jpg",
+        "descricao": "Gelato cremoso de leite Ninho artesanal com generosos veios de creme de avelã e polvilhado de leite em pó.",
+        "valor": 25,
+        "eh_novidade": true
+      },
+      {
+        "id": 4,
+        "nome": "Pistache Siciliano",
+        "foto": "/img/sorvete_pistache.jpg",
+        "descricao": "Gelato intenso preparado com pasta pura de pistache torrado da Sicília e crocante de castanhas.",
+        "valor": 26,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Maracujá Cremoso",
+        "foto": "/img/sorvete_maracuja.jpg",
+        "descricao": "Equilíbrio perfeito entre o azedinho da polpa fresca de maracujá com sementes e base cremosa de nata fresca.",
+        "valor": 19,
+        "eh_novidade": false
+      },
+      {
+        "id": 6,
+        "nome": "Cookies & Cream",
+        "foto": "/img/sorvete_cookies.jpg",
+        "descricao": "Base suave de fior di latte repleta de pedaços crocantes de biscoito de cacau com recheio de baunilha.",
+        "valor": 22,
+        "eh_novidade": true
+      }
+    ]
+  }
+}
