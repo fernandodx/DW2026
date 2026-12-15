@@ -1,0 +1,286 @@
+{
+  "tamanhos": [
+    {
+      "id": 1,
+      "descricao": "Copo 300 ml",
+      "acrescimo": 0
+    },
+    {
+      "id": 2,
+      "descricao": "Copo 500 ml",
+      "acrescimo": 6
+    },
+    {
+      "id": 3,
+      "descricao": "Copo 700 ml",
+      "acrescimo": 10
+    },
+    {
+      "id": 4,
+      "descricao": "Barca 1 litro",
+      "acrescimo": 18
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido em espera"
+    },
+    {
+      "id": 2,
+      "descricao": "Em preparo"
+    },
+    {
+      "id": 3,
+      "descricao": "Saiu para entrega"
+    },
+    {
+      "id": 4,
+      "descricao": "Entregue"
+    },
+    {
+      "id": 5,
+      "descricao": "Cancelado"
+    }
+  ],
+  "opcionais": {
+    "complementos": [
+      {
+        "id": 1,
+        "nome": "Granola",
+        "foto": "/img/itens/granola.svg",
+        "valor": 2
+      },
+      {
+        "id": 2,
+        "nome": "Leite em pó",
+        "foto": "/img/itens/leite-po.svg",
+        "valor": 2
+      },
+      {
+        "id": 3,
+        "nome": "Paçoca",
+        "foto": "/img/itens/pacoca.svg",
+        "valor": 2.5
+      },
+      {
+        "id": 4,
+        "nome": "Banana",
+        "foto": "/img/itens/banana.svg",
+        "valor": 2
+      },
+      {
+        "id": 5,
+        "nome": "Morango",
+        "foto": "/img/itens/morango.svg",
+        "valor": 4
+      },
+      {
+        "id": 6,
+        "nome": "Kiwi",
+        "foto": "/img/itens/kiwi.svg",
+        "valor": 4
+      },
+      {
+        "id": 7,
+        "nome": "Confete de chocolate",
+        "foto": "/img/itens/confete.svg",
+        "valor": 3
+      }
+    ],
+    "coberturas": [
+      {
+        "id": 1,
+        "nome": "Leite condensado",
+        "foto": "/img/itens/leite-condensado.svg",
+        "valor": 3
+      },
+      {
+        "id": 2,
+        "nome": "Mel",
+        "foto": "/img/itens/mel.svg",
+        "valor": 3
+      },
+      {
+        "id": 3,
+        "nome": "Calda de chocolate",
+        "foto": "/img/itens/calda-chocolate.svg",
+        "valor": 3
+      },
+      {
+        "id": 4,
+        "nome": "Creme de avelã",
+        "foto": "/img/itens/avela.svg",
+        "valor": 6
+      },
+      {
+        "id": 5,
+        "nome": "Calda de morango",
+        "foto": "/img/itens/calda-morango.svg",
+        "valor": 3
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 101,
+        "nome": "Açaí no Copo Supremo",
+        "foto": "/img/acai/supremo.jpg",
+        "descricao": "Edição limitada! Copo de açaí em camadas com morango, amora, mirtilo, lascas de amêndoa, coco ralado e fios de creme de amendoim.",
+        "valor": 32,
+        "eh_novidade": true,
+        "limitado": true
+      },
+      {
+        "id": 102,
+        "nome": "Açaí Natalino",
+        "foto": "/img/acai/natalino.jpg",
+        "descricao": "Só em dezembro: açaí cremoso com frutas vermelhas, amora, laranja cristalizada, chantilly e granola crocante.",
+        "valor": 29,
+        "eh_novidade": true,
+        "limitado": true
+      }
+    ],
+    "acais": [
+      {
+        "id": 1,
+        "nome": "Açaí Tradicional",
+        "foto": "/img/acai/tradicional.jpg",
+        "descricao": "Bolas de açaí puro e cremoso com granola crocante e banana fatiada.",
+        "valor": 16,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Açaí Tropical",
+        "foto": "/img/acai/tropical.jpg",
+        "descricao": "Açaí com manga, mirtilo, coco em lascas, chia e castanhas.",
+        "valor": 21,
+        "eh_novidade": true
+      },
+      {
+        "id": 3,
+        "nome": "Açaí Trufado",
+        "foto": "/img/acai/trufado.jpg",
+        "descricao": "Açaí batido com cacau e creme de avelã, servido com banana fatiada.",
+        "valor": 24,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Açaí Paçoquita",
+        "foto": "/img/acai/pacoca.jpg",
+        "descricao": "Açaí com fios de pasta de amendoim, granola, frutas vermelhas, banana e coco ralado.",
+        "valor": 20,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Açaí Fit",
+        "foto": "/img/acai/fit.jpg",
+        "descricao": "Açaí zero açúcar com banana, mirtilo, framboesa, morango, chia e granola sem açúcar.",
+        "valor": 19,
+        "eh_novidade": true
+      },
+      {
+        "id": 6,
+        "nome": "Açaí Morango Mania",
+        "foto": "/img/acai/morango.jpg",
+        "descricao": "Açaí coberto de morango, framboesa, amora, mirtilo e lascas de coco tostado.",
+        "valor": 22,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "pedidos": [
+    {
+      "nome": "Maria",
+      "acai": {
+        "id": 2,
+        "nome": "Açaí Tropical",
+        "foto": "/img/acai/tropical.jpg",
+        "valor": 21
+      },
+      "tamanho": {
+        "id": 2,
+        "descricao": "Copo 500 ml",
+        "acrescimo": 6
+      },
+      "complementos": [
+        {
+          "id": 1,
+          "nome": "Granola",
+          "valor": 2
+        }
+      ],
+      "coberturas": [
+        {
+          "id": 1,
+          "nome": "Leite condensado",
+          "valor": 3
+        }
+      ],
+      "valorTotal": 32,
+      "statusId": 5,
+      "id": 1
+    },
+    {
+      "nome": "Heloiza",
+      "acai": {
+        "id": 101,
+        "nome": "Açaí no Copo Supremo",
+        "foto": "/img/acai/supremo.jpg",
+        "valor": 32,
+        "limitado": true
+      },
+      "tamanho": {
+        "id": 2,
+        "descricao": "Copo 500 ml",
+        "acrescimo": 6
+      },
+      "complementos": [
+        {
+          "id": 1,
+          "nome": "Granola",
+          "valor": 2
+        },
+        {
+          "id": 2,
+          "nome": "Leite em pó",
+          "valor": 2
+        },
+        {
+          "id": 3,
+          "nome": "Paçoca",
+          "valor": 2.5
+        },
+        {
+          "id": 4,
+          "nome": "Banana",
+          "valor": 2
+        }
+      ],
+      "coberturas": [
+        {
+          "id": 1,
+          "nome": "Leite condensado",
+          "valor": 3
+        },
+        {
+          "id": 2,
+          "nome": "Mel",
+          "valor": 3
+        },
+        {
+          "id": 3,
+          "nome": "Calda de chocolate",
+          "valor": 3
+        }
+      ],
+      "valorTotal": 55.5,
+      "statusId": 1,
+      "id": 2
+    }
+  ]
+}
