@@ -1,0 +1,221 @@
+{
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido em espera"
+    },
+    {
+      "id": 2,
+      "descricao": "Em produção"
+    },
+    {
+      "id": 3,
+      "descricao": "A caminho"
+    },
+    {
+      "id": 4,
+      "descricao": "Entregue"
+    },
+    {
+      "id": 5,
+      "descricao": "Pedido pendente"
+    },
+    {
+      "id": 6,
+      "descricao": "Pedido realizado"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "nome": "Fernando",
+      "borda": {
+        "id": 2,
+        "descricao": "Recheada com catupiry"
+      },
+      "bebidas": [
+        {
+          "id": 1,
+          "nome": "Coca Cola Lata 310 ml",
+          "descricao": "",
+          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431408651d7d30645b9_75_75.jpeg",
+          "valor": 6,
+          "eh_novidade": false
+        }
+      ],
+      "complemento": [
+        {
+          "id": 2,
+          "nome": "Muçarela extra",
+          "descricao": "Porção adicional de muçarela",
+          "foto": "",
+          "valor": 7,
+          "eh_novidade": false
+        }
+      ],
+      "pizza": {
+        "id": 2,
+        "nome": "Calabresa",
+        "foto": "/img/pizzas/calabresa.svg",
+        "descricao": "Molho de tomate, muçarela, calabresa fatiada, cebola roxa e orégano.",
+        "valor": 38,
+        "eh_novidade": true
+      },
+      "statusId": 2
+    }
+  ],
+  "opcionais": {
+    "complemento": [
+      {
+        "id": 1,
+        "nome": "Borda extra de parmesão",
+        "descricao": "Parmesão gratinado sobre a borda",
+        "foto": "",
+        "valor": 8,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Muçarela extra",
+        "descricao": "Porção adicional de muçarela",
+        "foto": "",
+        "valor": 7,
+        "eh_novidade": false
+      }
+    ],
+    "bebidas": [
+      {
+        "id": 1,
+        "nome": "Coca Cola Lata 310 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431408651d7d30645b9_75_75.jpeg",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Shweppes Citrus 310 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/16966989566521924cc9418_75_75.jpeg",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Coca Cola Zero Lata 310 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431455651d7d5fd3661_75_75.jpeg",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Del Valle Uva Lata 290 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431434651d7d4a1e285_75_75.jpeg",
+        "valor": 7,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Cerveja 330ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431434651d7d4a1e285_75_75.jpeg",
+        "valor": 16,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 8,
+        "nome": "Nordestina",
+        "foto": "/img/pizzas/nordestina.svg",
+        "descricao": "Muçarela, carne de sol, queijo coalho, cebola roxa e geleia de pimenta.",
+        "valor": 48,
+        "eh_novidade": true
+      }
+    ],
+    "pizzas": [
+      {
+        "id": 1,
+        "nome": "Margherita",
+        "foto": "/img/pizzas/margherita.svg",
+        "descricao": "Molho de tomate artesanal, muçarela, rodelas de tomate, manjericão fresco e azeite.",
+        "valor": 40,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "Calabresa",
+        "foto": "/img/pizzas/calabresa.svg",
+        "descricao": "Molho de tomate, muçarela, calabresa fatiada, cebola roxa e orégano.",
+        "valor": 38,
+        "eh_novidade": true
+      },
+      {
+        "id": 3,
+        "nome": "Vegetariana",
+        "foto": "/img/pizzas/vegetariana.svg",
+        "descricao": "Molho de tomate, muçarela, pimentões, champignon, azeitonas e cebola.",
+        "valor": 42,
+        "eh_novidade": true
+      },
+      {
+        "id": 4,
+        "nome": "Quatro Queijos",
+        "foto": "/img/pizzas/quatro-queijos.svg",
+        "descricao": "Muçarela, provolone, parmesão e gorgonzola sobre molho de tomate.",
+        "valor": 45,
+        "eh_novidade": true
+      },
+      {
+        "id": 5,
+        "nome": "Portuguesa",
+        "foto": "/img/pizzas/portuguesa.svg",
+        "descricao": "Muçarela, presunto, ovo, cebola, ervilha e azeitonas.",
+        "valor": 43,
+        "eh_novidade": true
+      },
+      {
+        "id": 6,
+        "nome": "Frango com Catupiry",
+        "foto": "/img/pizzas/frango-com-catupiry.svg",
+        "descricao": "Frango desfiado temperado, catupiry cremoso, milho e orégano.",
+        "valor": 41,
+        "eh_novidade": true
+      },
+      {
+        "id": 7,
+        "nome": "Pepperoni",
+        "foto": "/img/pizzas/pepperoni.svg",
+        "descricao": "Molho de tomate, muçarela e generosas fatias de pepperoni.",
+        "valor": 44,
+        "eh_novidade": true
+      }
+    ]
+  },
+  "tipos_bordas": [
+    {
+      "id": 1,
+      "descricao": "Tradicional"
+    },
+    {
+      "id": 2,
+      "descricao": "Recheada com catupiry"
+    },
+    {
+      "id": 3,
+      "descricao": "Recheada com cheddar"
+    },
+    {
+      "id": 4,
+      "descricao": "Fina e crocante"
+    },
+    {
+      "id": 5,
+      "descricao": "Sem borda recheada"
+    }
+  ]
+}

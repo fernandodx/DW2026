@@ -1,0 +1,300 @@
+{
+  "acabamentos": [
+    {
+      "id": 1,
+      "descricao": "Brilho intenso"
+    },
+    {
+      "id": 2,
+      "descricao": "Acetinado"
+    },
+    {
+      "id": 3,
+      "descricao": "Com glitter"
+    },
+    {
+      "id": 4,
+      "descricao": "Holográfico"
+    },
+    {
+      "id": 5,
+      "descricao": "Efeito volume"
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido em espera"
+    },
+    {
+      "id": 2,
+      "descricao": "Em produção"
+    },
+    {
+      "id": 3,
+      "descricao": "A caminho"
+    },
+    {
+      "id": 4,
+      "descricao": "Entregue"
+    },
+    {
+      "id": 5,
+      "descricao": "Pedido pendente"
+    },
+    {
+      "id": 6,
+      "descricao": "Pedido realizado"
+    }
+  ],
+  "pedidos": [
+    {
+      "nome": "Fernanda",
+      "acabamento": {
+        "id": 1,
+        "descricao": "Brilho intenso"
+      },
+      "aromas": [
+        {
+          "id": 1,
+          "nome": "Morango",
+          "descricao": "Aroma doce de morango fresco",
+          "foto": "/img/aroma-morango.svg",
+          "valor": 2,
+          "eh_novidade": false
+        }
+      ],
+      "extras": [
+        {
+          "id": 1,
+          "nome": "Glitter extra",
+          "descricao": "Camada de glitter fino que acompanha o gloss",
+          "foto": "/img/extra-glitter.svg",
+          "valor": 5,
+          "eh_novidade": true
+        }
+      ],
+      "gloss": {
+        "id": 1,
+        "nome": "Rosé Cristal",
+        "descricao": "Rosa translúcido com brilho de espelho. Hidrata e não repuxa, ideal para o dia a dia.",
+        "foto": "/img/gloss-rose.svg",
+        "valor": 24,
+        "eh_novidade": true
+      },
+      "total": 31,
+      "statusId": 5,
+      "id": 1
+    },
+    {
+      "nome": "Mariana",
+      "acabamento": {
+        "id": 3,
+        "descricao": "Com glitter"
+      },
+      "aromas": [
+        {
+          "id": 3,
+          "nome": "Menta gelada",
+          "descricao": "Sensação refrescante nos lábios",
+          "foto": "/img/aroma-menta.svg",
+          "valor": 3,
+          "eh_novidade": true
+        },
+        {
+          "id": 5,
+          "nome": "Maracujá",
+          "descricao": "Toque cítrico e tropical",
+          "foto": "/img/aroma-maracuja.svg",
+          "valor": 3,
+          "eh_novidade": true
+        }
+      ],
+      "extras": [
+        {
+          "id": 2,
+          "nome": "Nome gravado no tubo",
+          "descricao": "Gravação personalizada com o nome que você escolher",
+          "foto": "/img/extra-gravacao.svg",
+          "valor": 8,
+          "eh_novidade": true
+        },
+        {
+          "id": 3,
+          "nome": "Estojo de presente",
+          "descricao": "Caixinha rosa para presentear",
+          "foto": "/img/extra-estojo.svg",
+          "valor": 7,
+          "eh_novidade": false
+        }
+      ],
+      "gloss": {
+        "id": 2,
+        "nome": "Cereja de Gala",
+        "descricao": "Vermelho de festa com partículas douradas. Produção limitada de fim de ano.",
+        "foto": "/img/gloss-gala.svg",
+        "valor": 36,
+        "eh_novidade": true
+      },
+      "total": 57,
+      "statusId": 2,
+      "id": 2
+    }
+  ],
+  "opcionais": {
+    "extras": [
+      {
+        "id": 1,
+        "nome": "Glitter extra",
+        "descricao": "Camada de glitter fino que acompanha o gloss",
+        "foto": "/img/extra-glitter.svg",
+        "valor": 5,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "Nome gravado no tubo",
+        "descricao": "Gravação personalizada com o nome que você escolher",
+        "foto": "/img/extra-gravacao.svg",
+        "valor": 8,
+        "eh_novidade": true
+      },
+      {
+        "id": 3,
+        "nome": "Estojo de presente",
+        "descricao": "Caixinha rosa para presentear",
+        "foto": "/img/extra-estojo.svg",
+        "valor": 7,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Mini kit com 3 sabores",
+        "descricao": "Três minis com aromas diferentes",
+        "foto": "/img/extra-kit.svg",
+        "valor": 15,
+        "eh_novidade": false
+      }
+    ],
+    "aromas": [
+      {
+        "id": 1,
+        "nome": "Morango",
+        "descricao": "Aroma doce de morango fresco",
+        "foto": "/img/aroma-morango.svg",
+        "valor": 2,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Baunilha",
+        "descricao": "Aroma suave e aconchegante",
+        "foto": "/img/aroma-baunilha.svg",
+        "valor": 2,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Menta gelada",
+        "descricao": "Sensação refrescante nos lábios",
+        "foto": "/img/aroma-menta.svg",
+        "valor": 3,
+        "eh_novidade": true
+      },
+      {
+        "id": 4,
+        "nome": "Cereja",
+        "descricao": "Aroma intenso de cereja",
+        "foto": "/img/aroma-cereja.svg",
+        "valor": 2,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Maracujá",
+        "descricao": "Toque cítrico e tropical",
+        "foto": "/img/aroma-maracuja.svg",
+        "valor": 3,
+        "eh_novidade": true
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 1,
+        "nome": "Aurora Holográfica",
+        "descricao": "Reflexo holográfico que muda de cor com a luz: azul, lilás e rosa. Lote numerado.",
+        "foto": "/img/gloss-aurora.svg",
+        "valor": 39,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "Cereja de Gala",
+        "descricao": "Vermelho de festa com partículas douradas. Produção limitada de fim de ano.",
+        "foto": "/img/gloss-gala.svg",
+        "valor": 36,
+        "eh_novidade": true
+      }
+    ],
+    "glosses": [
+      {
+        "id": 1,
+        "nome": "Rosé Cristal",
+        "descricao": "Rosa translúcido com brilho de espelho. Hidrata e não repuxa, ideal para o dia a dia.",
+        "foto": "/img/gloss-rose.svg",
+        "valor": 24,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "Nude Seda",
+        "descricao": "Nude quente com acabamento acetinado e cobertura leve, combina com qualquer pele.",
+        "foto": "/img/gloss-nude.svg",
+        "valor": 24,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Cereja Noturna",
+        "descricao": "Vermelho profundo com brilho molhado, para noites e fotos com flash.",
+        "foto": "/img/gloss-cereja.svg",
+        "valor": 27,
+        "eh_novidade": true
+      },
+      {
+        "id": 4,
+        "nome": "Coral Solar",
+        "descricao": "Coral vibrante com micro reflexos dourados, cor de verão o ano todo.",
+        "foto": "/img/gloss-coral.svg",
+        "valor": 26,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Uva Real",
+        "descricao": "Roxo translúcido com fundo rosado, cor de efeito para quem gosta de ousar.",
+        "foto": "/img/gloss-uva.svg",
+        "valor": 28,
+        "eh_novidade": true
+      },
+      {
+        "id": 6,
+        "nome": "Glass Transparente",
+        "descricao": "Sem cor, só brilho de vidro. Perfeito sobre batom ou sozinho.",
+        "foto": "/img/gloss-glass.svg",
+        "valor": 20,
+        "eh_novidade": false
+      },
+      {
+        "id": 7,
+        "nome": "Pêssego Doce",
+        "descricao": "Pêssego cremoso que ilumina o rosto e deixa os lábios macios.",
+        "foto": "/img/gloss-pessego.svg",
+        "valor": 22,
+        "eh_novidade": false
+      }
+    ]
+  }
+}
