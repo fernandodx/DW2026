@@ -1,0 +1,16 @@
+{
+  "name": "sakura-sushi-api-mock",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mock da API do Sakura Sushi com json-server, pronto para o Vercel",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node api/server.js"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
