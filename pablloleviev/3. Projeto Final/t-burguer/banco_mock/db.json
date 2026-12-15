@@ -1,0 +1,184 @@
+{
+  "tipos_moagem": [
+    {
+      "id": 1,
+      "descricao": "Grãos inteiros"
+    },
+    {
+      "id": 2,
+      "descricao": "Espresso (fina)"
+    },
+    {
+      "id": 3,
+      "descricao": "Moka (média-fina)"
+    },
+    {
+      "id": 4,
+      "descricao": "Filtro / V60 (média)"
+    },
+    {
+      "id": 5,
+      "descricao": "Prensa francesa (grossa)"
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido em espera"
+    },
+    {
+      "id": 2,
+      "descricao": "Em preparo"
+    },
+    {
+      "id": 3,
+      "descricao": "Pronto para retirada"
+    },
+    {
+      "id": 4,
+      "descricao": "Entregue"
+    },
+    {
+      "id": 5,
+      "descricao": "Pedido pendente"
+    }
+  ],
+  "pedidos": [],
+  "opcionais": {
+    "adicionais": [
+      {
+        "id": 1,
+        "nome": "Shot extra de espresso",
+        "valor": 5
+      },
+      {
+        "id": 2,
+        "nome": "Leite vegetal",
+        "valor": 3
+      },
+      {
+        "id": 3,
+        "nome": "Calda de caramelo",
+        "valor": 2
+      },
+      {
+        "id": 4,
+        "nome": "Mini brownie",
+        "valor": 8
+      }
+    ],
+    "tamanhos": [
+      {
+        "id": 1,
+        "nome": "Pequeno 120ml",
+        "extra": 0
+      },
+      {
+        "id": 2,
+        "nome": "Médio 200ml",
+        "extra": 3
+      },
+      {
+        "id": 3,
+        "nome": "Grande 300ml",
+        "extra": 6
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 1,
+        "nome": "Geisha Panamá — Microlote 07",
+        "foto": "/img/itens/limitado-7.svg",
+        "descricao": "Apenas 12 bolsas. Variedade Geisha, fermentação anaeróbica. Jasmim, bergamota e pêssego.",
+        "valor": 42,
+        "origem": "Boquete, Panamá",
+        "torra": "Clara",
+        "notas": "Jasmim, bergamota",
+        "eh_novidade": false,
+        "estoque": 12
+      },
+      {
+        "id": 2,
+        "nome": "Etíope Natural — Safra Única",
+        "foto": "/img/itens/limitado-8.svg",
+        "descricao": "Sidamo natural, secagem em camas africanas. Mirtilo e vinho tinto.",
+        "valor": 34,
+        "origem": "Sidamo, Etiópia",
+        "torra": "Clara",
+        "notas": "Mirtilo, vinho",
+        "eh_novidade": true,
+        "estoque": 20
+      }
+    ],
+    "cafes": [
+      {
+        "id": 1,
+        "nome": "Espresso da Casa",
+        "foto": "/img/itens/cafes-1.svg",
+        "descricao": "Blend de Bourbon e Catuaí, torra média. Corpo denso, chocolate ao leite e caramelo.",
+        "valor": 9,
+        "origem": "Minas Gerais",
+        "torra": "Média",
+        "notas": "Chocolate, caramelo",
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Café Coado V60",
+        "foto": "/img/itens/cafes-2.svg",
+        "descricao": "Cerrado Mineiro lavado, preparado na hora. Notas de laranja e mel.",
+        "valor": 14,
+        "origem": "Cerrado Mineiro",
+        "torra": "Clara",
+        "notas": "Laranja, mel",
+        "eh_novidade": true
+      },
+      {
+        "id": 3,
+        "nome": "Cappuccino Cremoso",
+        "foto": "/img/itens/cafes-3.svg",
+        "descricao": "Espresso duplo, leite vaporizado e cacau 70%.",
+        "valor": 16,
+        "origem": "Blend da Casa",
+        "torra": "Média",
+        "notas": "Cacau, leite",
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Cold Brew Cítrico",
+        "foto": "/img/itens/cafes-4.svg",
+        "descricao": "Infusão a frio por 18h com casca de tangerina.",
+        "valor": 18,
+        "origem": "Sul de Minas",
+        "torra": "Clara",
+        "notas": "Tangerina, floral",
+        "eh_novidade": true
+      },
+      {
+        "id": 5,
+        "nome": "Mocha Belga",
+        "foto": "/img/itens/cafes-5.svg",
+        "descricao": "Espresso, chocolate belga e chantilly de baunilha.",
+        "valor": 19,
+        "origem": "Blend da Casa",
+        "torra": "Escura",
+        "notas": "Chocolate amargo",
+        "eh_novidade": false
+      },
+      {
+        "id": 6,
+        "nome": "Pão de Queijo Trufado",
+        "foto": "/img/itens/cafes-6.svg",
+        "descricao": "Pão de queijo mineiro recheado com requeijão cremoso.",
+        "valor": 12,
+        "origem": "—",
+        "torra": "—",
+        "notas": "Queijo, manteiga",
+        "eh_novidade": true
+      }
+    ]
+  }
+}
