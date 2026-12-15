@@ -1,0 +1,219 @@
+{
+  "tamanhos": [
+    {
+      "id": 1,
+      "descricao": "Broto",
+      "detalhe": "4 fatias",
+      "multiplicador": 0.6
+    },
+    {
+      "id": 2,
+      "descricao": "Média",
+      "detalhe": "8 fatias",
+      "multiplicador": 1
+    },
+    {
+      "id": 3,
+      "descricao": "Grande",
+      "detalhe": "10 fatias",
+      "multiplicador": 1.25
+    },
+    {
+      "id": 4,
+      "descricao": "Família",
+      "detalhe": "12 fatias",
+      "multiplicador": 1.5
+    }
+  ],
+  "tipos_bordas": [
+    {
+      "id": 1,
+      "descricao": "Tradicional (sem recheio)",
+      "valor": 0
+    },
+    {
+      "id": 2,
+      "descricao": "Catupiry",
+      "valor": 8
+    },
+    {
+      "id": 3,
+      "descricao": "Cheddar",
+      "valor": 8
+    },
+    {
+      "id": 4,
+      "descricao": "Chocolate",
+      "valor": 10
+    },
+    {
+      "id": 5,
+      "descricao": "Sem borda",
+      "valor": 0
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido recebido"
+    },
+    {
+      "id": 2,
+      "descricao": "Em preparo"
+    },
+    {
+      "id": 3,
+      "descricao": "Saiu para entrega"
+    },
+    {
+      "id": 4,
+      "descricao": "Entregue"
+    }
+  ],
+  "opcionais": {
+    "adicionais": [
+      {
+        "id": 1,
+        "nome": "Queijo extra",
+        "descricao": "",
+        "foto": "",
+        "valor": 8
+      },
+      {
+        "id": 2,
+        "nome": "Bacon crocante",
+        "descricao": "",
+        "foto": "",
+        "valor": 9
+      },
+      {
+        "id": 3,
+        "nome": "Azeitonas pretas",
+        "descricao": "",
+        "foto": "",
+        "valor": 5
+      },
+      {
+        "id": 4,
+        "nome": "Cebola caramelizada",
+        "descricao": "",
+        "foto": "",
+        "valor": 6
+      },
+      {
+        "id": 5,
+        "nome": "Molho de alho da casa",
+        "descricao": "",
+        "foto": "",
+        "valor": 4
+      }
+    ],
+    "bebidas": [
+      {
+        "id": 1,
+        "nome": "Refrigerante Cola Lata 350 ml",
+        "descricao": "",
+        "foto": "",
+        "valor": 6
+      },
+      {
+        "id": 2,
+        "nome": "Guaraná Lata 350 ml",
+        "descricao": "",
+        "foto": "",
+        "valor": 6
+      },
+      {
+        "id": 3,
+        "nome": "Suco de Laranja 300 ml",
+        "descricao": "",
+        "foto": "",
+        "valor": 8
+      },
+      {
+        "id": 4,
+        "nome": "Água Mineral 500 ml",
+        "descricao": "",
+        "foto": "",
+        "valor": 4
+      },
+      {
+        "id": 5,
+        "nome": "Refrigerante 2 L",
+        "descricao": "",
+        "foto": "",
+        "valor": 14
+      }
+    ]
+  },
+  "menu": {
+    "tradicionais": [
+      {
+        "id": 1,
+        "nome": "Calabresa",
+        "foto": "/img/pizzas/calabresa.jpg",
+        "descricao": "Mussarela, calabresa fatiada, cebola roxa e orégano.",
+        "valor": 46,
+        "categoria": "tradicionais"
+      },
+      {
+        "id": 2,
+        "nome": "Frango com Catupiry",
+        "foto": "/img/pizzas/frango-catupiry.jpg",
+        "descricao": "Frango desfiado, Catupiry e orégano.",
+        "valor": 50,
+        "categoria": "tradicionais"
+      },
+      {
+        "id": 3,
+        "nome": "Portuguesa",
+        "foto": "/img/pizzas/portuguesa.jpg",
+        "descricao": "Mussarela, ovo, cebola, pimentão e tomate.",
+        "valor": 50,
+        "categoria": "tradicionais"
+      },
+      {
+        "id": 4,
+        "nome": "Margherita",
+        "foto": "/img/pizzas/margherita.jpg",
+        "descricao": "Molho de tomate, mussarela, tomate fatiado e manjericão.",
+        "valor": 44,
+        "categoria": "tradicionais"
+      },
+      {
+        "id": 5,
+        "nome": "Quatro Queijos",
+        "foto": "/img/pizzas/quatro-queijos.jpg",
+        "descricao": "Mussarela, provolone, gorgonzola e parmesão.",
+        "valor": 52,
+        "categoria": "tradicionais"
+      }
+    ],
+    "doces": [
+      {
+        "id": 201,
+        "nome": "Chocolate com Confete",
+        "foto": "/img/pizzas/chocolate-confete.jpg",
+        "descricao": "Chocolate ao leite coberto com confeitos coloridos.",
+        "valor": 48,
+        "categoria": "doces"
+      },
+      {
+        "id": 202,
+        "nome": "Banana com Doce de Leite",
+        "foto": "/img/pizzas/banana-doce-de-leite.jpg",
+        "descricao": "Banana, doce de leite e cobertura cremosa.",
+        "valor": 46,
+        "categoria": "doces"
+      },
+      {
+        "id": 203,
+        "nome": "Chocolate com Morango",
+        "foto": "/img/pizzas/chocolate-morango.jpg",
+        "descricao": "Chocolate meio amargo e morangos frescos.",
+        "valor": 54,
+        "categoria": "doces"
+      }
+    ]
+  }
+}
