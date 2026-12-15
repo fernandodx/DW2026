@@ -1,0 +1,140 @@
+{
+  "pizzas": [
+    {
+      "id": 1,
+      "name": "Margherita da Casa",
+      "photo": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=900&q=85",
+      "description": "Molho de tomate da casa, mozzarella artesanal, tomate fresco e manjericão.",
+      "basePrice": 34,
+      "limited": false
+    },
+    {
+      "id": 2,
+      "name": "Calabresa da Nonna",
+      "photo": "https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=900&q=85",
+      "description": "Calabresa artesanal, cebola roxa, mozzarella e um toque de orégano.",
+      "basePrice": 38,
+      "limited": false
+    },
+    {
+      "id": 3,
+      "name": "Quatro Queijos",
+      "photo": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=900&q=85",
+      "description": "Mozzarella, gorgonzola, parmesão e requeijão cremoso sobre molho artesanal.",
+      "basePrice": 42,
+      "limited": false
+    },
+    {
+      "id": 4,
+      "name": "Jardim Mediterrâneo",
+      "photo": "https://images.unsplash.com/photo-1571066811602-716837d681de?auto=format&fit=crop&w=900&q=85",
+      "description": "Abobrinha grelhada, tomate-cereja, azeitonas pretas, mozzarella e pesto.",
+      "basePrice": 40,
+      "limited": false
+    },
+    {
+      "id": 5,
+      "name": "Figo & Prosciutto",
+      "photo": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=900&q=85",
+      "description": "Figo fresco, prosciutto, mozzarella, rúcula e mel trufado. Uma combinação especial da estação.",
+      "basePrice": 49,
+      "limited": true
+    }
+  ],
+  "sizes": [
+    {
+      "id": "individual",
+      "name": "Individual (4 fatias)",
+      "priceAdjustment": 0
+    },
+    {
+      "id": "media",
+      "name": "Média (6 fatias)",
+      "priceAdjustment": 12
+    },
+    {
+      "id": "familia",
+      "name": "Família (8 fatias)",
+      "priceAdjustment": 24
+    }
+  ],
+  "crusts": [
+    {
+      "id": "traditional",
+      "name": "Borda tradicional",
+      "extraPrice": 0
+    },
+    {
+      "id": "cream-cheese",
+      "name": "Borda recheada com requeijão",
+      "extraPrice": 9
+    }
+  ],
+  "toppings": [
+    {
+      "id": "extra-mozzarella",
+      "name": "Mozzarella extra",
+      "price": 6
+    },
+    {
+      "id": "bacon",
+      "name": "Bacon crocante",
+      "price": 7
+    },
+    {
+      "id": "mushrooms",
+      "name": "Cogumelos frescos",
+      "price": 6
+    },
+    {
+      "id": "arugula",
+      "name": "Rúcula",
+      "price": 4
+    }
+  ],
+  "beverages": [
+    {
+      "id": "sparkling-water",
+      "name": "Água com gás 500 ml",
+      "price": 5
+    },
+    {
+      "id": "guarana",
+      "name": "Guaraná 350 ml",
+      "price": 7
+    },
+    {
+      "id": "cola",
+      "name": "Refrigerante cola 350 ml",
+      "price": 7
+    },
+    {
+      "id": "grape-juice",
+      "name": "Suco de uva integral 300 ml",
+      "price": 9
+    }
+  ],
+  "statuses": [
+    {
+      "id": "received",
+      "name": "Recebido"
+    },
+    {
+      "id": "preparing",
+      "name": "Em preparo"
+    },
+    {
+      "id": "out-for-delivery",
+      "name": "Saiu para entrega"
+    },
+    {
+      "id": "delivered",
+      "name": "Entregue"
+    },
+    {
+      "id": "cancelled",
+      "name": "Cancelado"
+    }
+  ],
+  "orders": []
+}
