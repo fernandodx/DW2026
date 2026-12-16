@@ -1,0 +1,235 @@
+{
+  "intensidades": [
+    {
+      "id": 1,
+      "descricao": "Suave"
+    },
+    {
+      "id": 2,
+      "descricao": "Equilibrado"
+    },
+    {
+      "id": 3,
+      "descricao": "Forte"
+    },
+    {
+      "id": 4,
+      "descricao": "Sem álcool (mocktail)"
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido recebido"
+    },
+    {
+      "id": 2,
+      "descricao": "Em preparo"
+    },
+    {
+      "id": 3,
+      "descricao": "Pronto para servir"
+    },
+    {
+      "id": 4,
+      "descricao": "Entregue na mesa"
+    },
+    {
+      "id": 5,
+      "descricao": "Cancelado"
+    }
+  ],
+  "opcionais": {
+    "adicionais": [
+      {
+        "id": 1,
+        "nome": "Dose extra",
+        "valor": 8
+      },
+      {
+        "id": 2,
+        "nome": "Borda de açúcar",
+        "valor": 2
+      },
+      {
+        "id": 3,
+        "nome": "Borda de sal com limão",
+        "valor": 2
+      },
+      {
+        "id": 4,
+        "nome": "Xarope de frutas vermelhas",
+        "valor": 4
+      }
+    ],
+    "petiscos": [
+      {
+        "id": 1,
+        "nome": "Batata frita com cheddar",
+        "valor": 24
+      },
+      {
+        "id": 2,
+        "nome": "Isca de frango",
+        "valor": 29
+      },
+      {
+        "id": 3,
+        "nome": "Bolinho de mandioca com carne seca",
+        "valor": 27
+      },
+      {
+        "id": 4,
+        "nome": "Tábua de frios",
+        "valor": 45
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 101,
+        "nome": "Maracujá Defumado",
+        "foto": "/img/drinks/maracuja-defumado.svg",
+        "descricao": "Cachaça envelhecida, maracujá, mel de laranjeira e fumaça de canela servida na hora.",
+        "copo": "Copo baixo",
+        "valor": 42,
+        "eh_novidade": true
+      },
+      {
+        "id": 102,
+        "nome": "Spritz de Frutas Vermelhas",
+        "foto": "/img/drinks/spritz-frutas-vermelhas.svg",
+        "descricao": "Espumante, licor de frutas vermelhas, água com gás e hortelã. Só neste verão.",
+        "copo": "Taça de vinho",
+        "valor": 39,
+        "eh_novidade": true
+      }
+    ],
+    "drinks": [
+      {
+        "id": 1,
+        "nome": "Caipirinha de Limão",
+        "foto": "/img/drinks/caipirinha.svg",
+        "descricao": "Cachaça artesanal, limão taiti macerado, açúcar e muito gelo. O clássico brasileiro.",
+        "copo": "Copo baixo",
+        "valor": 22,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Mojito",
+        "foto": "/img/drinks/mojito.svg",
+        "descricao": "Rum branco, hortelã fresca, limão, açúcar e água com gás.",
+        "copo": "Long drink",
+        "valor": 28,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Gin Tônica",
+        "foto": "/img/drinks/gin-tonica.svg",
+        "descricao": "Gin, água tônica, rodela de limão siciliano e zimbro.",
+        "copo": "Taça balão",
+        "valor": 32,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Moscow Mule",
+        "foto": "/img/drinks/moscow-mule.svg",
+        "descricao": "Vodka, suco de limão, xarope de gengibre e espuma de gengibre na caneca de cobre.",
+        "copo": "Caneca de cobre",
+        "valor": 34,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Aperol Spritz",
+        "foto": "/img/drinks/aperol-spritz.svg",
+        "descricao": "Aperol, espumante, água com gás e rodela de laranja.",
+        "copo": "Taça de vinho",
+        "valor": 36,
+        "eh_novidade": false
+      },
+      {
+        "id": 6,
+        "nome": "Negroni",
+        "foto": "/img/drinks/negroni.svg",
+        "descricao": "Gin, Campari e vermute rosso em partes iguais, com casca de laranja.",
+        "copo": "Copo baixo",
+        "valor": 38,
+        "eh_novidade": false
+      },
+      {
+        "id": 7,
+        "nome": "Piña Colada",
+        "foto": "/img/drinks/pina-colada.svg",
+        "descricao": "Rum, creme de coco e abacaxi batidos com gelo.",
+        "copo": "Copo hurricane",
+        "valor": 30,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "pedidos": [
+    {
+      "id": 1,
+      "nome": "Fernando",
+      "mesa": 4,
+      "drink": {
+        "id": 2,
+        "nome": "Mojito",
+        "foto": "/img/drinks/mojito.svg",
+        "descricao": "Rum branco, hortelã fresca, limão, açúcar e água com gás.",
+        "copo": "Long drink",
+        "valor": 28,
+        "eh_novidade": false
+      },
+      "intensidade": {
+        "id": 2,
+        "descricao": "Equilibrado"
+      },
+      "adicionais": [
+        {
+          "id": 1,
+          "nome": "Dose extra",
+          "valor": 8
+        }
+      ],
+      "petiscos": [
+        {
+          "id": 1,
+          "nome": "Batata frita com cheddar",
+          "valor": 24
+        }
+      ],
+      "observacao": "Pouco gelo, por favor",
+      "valorTotal": 60,
+      "statusId": 2
+    },
+    {
+      "id": 2,
+      "nome": "Miguel",
+      "mesa": 7,
+      "drink": {
+        "id": 101,
+        "nome": "Maracujá Defumado",
+        "foto": "/img/drinks/maracuja-defumado.svg",
+        "descricao": "Cachaça envelhecida, maracujá, mel de laranjeira e fumaça de canela servida na hora.",
+        "copo": "Copo baixo",
+        "valor": 42,
+        "eh_novidade": true
+      },
+      "intensidade": {
+        "id": 3,
+        "descricao": "Forte"
+      },
+      "adicionais": [],
+      "petiscos": [],
+      "observacao": "",
+      "valorTotal": 42,
+      "statusId": 1
+    }
+  ]
+}

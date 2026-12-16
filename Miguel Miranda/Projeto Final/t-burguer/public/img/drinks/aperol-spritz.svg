@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b4431b"/>
+      <stop offset="1" stop-color="#2a0f06"/>
+    </linearGradient>
+    <radialGradient id="luz" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="200" cy="150" r="150" fill="url(#luz)"/>
+  <circle cx="60" cy="60" r="10" fill="#fff" opacity="0.08"/>
+  <circle cx="340" cy="70" r="16" fill="#fff" opacity="0.06"/>
+  <circle cx="320" cy="230" r="8" fill="#fff" opacity="0.08"/>
+  <rect x="0" y="262" width="400" height="38" fill="#000" opacity="0.25"/>
+  <ellipse cx="200" cy="264" rx="70" ry="6" fill="#000" opacity="0.35"/>
+  <path d="M152 70 L248 70 Q256 170 200 182 Q144 170 152 70 Z" fill="#fff" opacity="0.12"/>
+  <path d="M155 112 L245 112 Q250 168 200 178 Q150 168 155 112 Z" fill="#ff7b26" opacity="0.9"/>
+  <rect x="168" y="120" width="26" height="24" rx="5" fill="#fff" opacity="0.35" stroke="#fff" stroke-opacity="0.6" transform="rotate(-11 181 132)"/><rect x="204" y="126" width="26" height="24" rx="5" fill="#fff" opacity="0.35" stroke="#fff" stroke-opacity="0.6" transform="rotate(-9 217 138)"/>
+  <circle cx="186" cy="150" r="3" fill="#fff" opacity="0.6"/><circle cx="214" cy="140" r="2.5" fill="#fff" opacity="0.6"/>
+  <path d="M152 70 L248 70 Q256 170 200 182 Q144 170 152 70 Z" fill="none" stroke="#fff" stroke-opacity="0.75" stroke-width="4"/>
+  <rect x="196" y="180" width="8" height="78" fill="#fff" opacity="0.6"/>
+  <ellipse cx="200" cy="260" rx="38" ry="6" fill="#fff" opacity="0.6"/>
+  <circle cx="246" cy="72" r="22" fill="#ffa63d" stroke="#e0721b" stroke-width="4"/><circle cx="246" cy="72" r="17" fill="#ffd08a"/><line x1="246" y1="72" x2="263.6" y2="72.0" stroke="#f4ffd9" stroke-width="2"/><line x1="246" y1="72" x2="254.8" y2="87.312" stroke="#f4ffd9" stroke-width="2"/><line x1="246" y1="72" x2="237.2" y2="87.312" stroke="#f4ffd9" stroke-width="2"/><line x1="246" y1="72" x2="228.4" y2="72.0" stroke="#f4ffd9" stroke-width="2"/><line x1="246" y1="72" x2="237.2" y2="56.688" stroke="#f4ffd9" stroke-width="2"/><line x1="246" y1="72" x2="254.8" y2="56.688" stroke="#f4ffd9" stroke-width="2"/>
+</svg>

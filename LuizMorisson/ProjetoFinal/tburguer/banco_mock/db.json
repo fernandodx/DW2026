@@ -1,0 +1,252 @@
+{
+  "tipos_massas": [
+    {
+      "id": 1,
+      "descricao": "Tradicional"
+    },
+    {
+      "id": 2,
+      "descricao": "Fina e Crocante"
+    },
+    {
+      "id": 3,
+      "descricao": "Napolitana (Fermentação Natural)"
+    },
+    {
+      "id": 4,
+      "descricao": "Pan (Alta e Macia)"
+    },
+    {
+      "id": 5,
+      "descricao": "Integral"
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido recebido"
+    },
+    {
+      "id": 2,
+      "descricao": "Preparando a massa"
+    },
+    {
+      "id": 3,
+      "descricao": "No forno a lenha"
+    },
+    {
+      "id": 4,
+      "descricao": "Saiu para entrega"
+    },
+    {
+      "id": 5,
+      "descricao": "Entregue"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "nome": "Mariana",
+      "massa": {
+        "id": 3,
+        "descricao": "Napolitana (Fermentação Natural)"
+      },
+      "bebidas": [
+        {
+          "id": 1,
+          "nome": "Coca-Cola 2L",
+          "descricao": "Refrigerante bem gelado para compartilhar",
+          "foto": "",
+          "valor": 14,
+          "eh_novidade": false
+        }
+      ],
+      "acompanhamentos": [
+        {
+          "id": 1,
+          "nome": "Borda Recheada de Catupiry",
+          "descricao": "Borda dourada no forno a lenha com autêntico Catupiry cremoso",
+          "foto": "",
+          "valor": 12,
+          "eh_novidade": true
+        }
+      ],
+      "pizza": {
+        "id": 1,
+        "nome": "Margherita Clássica",
+        "foto": "/img/pizza-margherita.jpg",
+        "descricao": "Molho de tomate San Marzano, mozzarella di bufala fresca, manjericão italiano e fio de azeite extra virgem.",
+        "valor": 48,
+        "eh_novidade": false
+      },
+      "statusId": 1
+    },
+    {
+      "id": 2,
+      "nome": "Lucas",
+      "massa": {
+        "id": 1,
+        "descricao": "Tradicional"
+      },
+      "bebidas": [
+        {
+          "id": 2,
+          "nome": "Guaraná Antarctica 2L",
+          "descricao": "Garrafa 2 litros gelada",
+          "foto": "",
+          "valor": 12,
+          "eh_novidade": false
+        }
+      ],
+      "acompanhamentos": [
+        {
+          "id": 4,
+          "nome": "Molho de Alho & Pesto Artesanal",
+          "descricao": "Dupla de potinhos artesanais para acompanhar as bordas",
+          "foto": "",
+          "valor": 7,
+          "eh_novidade": false
+        }
+      ],
+      "pizza": {
+        "id": 4,
+        "nome": "Portuguesa da Casa",
+        "foto": "/img/pizza-portuguesa.jpg",
+        "descricao": "Molho artesanal, mussarela, presunto cozido, ovos, ervilhas frescas, cebola fatiada, azeitonas pretas e orégano.",
+        "valor": 55,
+        "eh_novidade": false
+      },
+      "statusId": 1
+    }
+  ],
+  "opcionais": {
+    "acompanhamentos": [
+      {
+        "id": 1,
+        "nome": "Borda Recheada de Catupiry",
+        "descricao": "Borda dourada no forno a lenha com autêntico Catupiry cremoso",
+        "valor": 12,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "Borda Recheada de Cheddar",
+        "descricao": "Borda recheada com cheddar cremoso derretido",
+        "valor": 12,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Borda de Cream Cheese com Ervas",
+        "descricao": "Borda cremosa finalizada com orégano e ervas finas",
+        "valor": 14,
+        "eh_novidade": true
+      },
+      {
+        "id": 4,
+        "nome": "Molho de Alho & Pesto Artesanal",
+        "descricao": "Dupla de potinhos artesanais para acompanhar as bordas",
+        "valor": 7,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Pão de Calabresa Assado",
+        "descricao": "Porção de entrada assada na hora no forno a lenha",
+        "valor": 16,
+        "eh_novidade": true
+      }
+    ],
+    "bebidas": [
+      {
+        "id": 1,
+        "nome": "Coca-Cola 2L",
+        "descricao": "Refrigerante bem gelado para compartilhar",
+        "valor": 14,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Guaraná Antarctica 2L",
+        "descricao": "Garrafa 2 litros gelada",
+        "valor": 12,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Coca-Cola Zero Lata 350ml",
+        "descricao": "Lata 350ml bem gelada",
+        "valor": 7,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Suco de Uva Integral 1L",
+        "descricao": "Suco 100% integral sem adição de açúcar",
+        "valor": 16,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Água Mineral com Gás 500ml",
+        "descricao": "Garrafa 500ml com limão siciliano à parte",
+        "valor": 5,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 101,
+        "nome": "Tartufata D'Oro",
+        "foto": "/img/pizza-tartufata.jpg",
+        "descricao": "Molho de tomate San Marzano, mozzarella di bufala, mix de cogumelos salteados no azeite trufado, lascas de parmesão e rúcula fresca.",
+        "valor": 68,
+        "eh_novidade": true
+      },
+      {
+        "id": 102,
+        "nome": "Camarão ao Catupiry",
+        "foto": "/img/pizza-camarao.jpg",
+        "descricao": "Molho artesanal, queijo mussarela, camarões selecionados salteados no alho e ervas, finalizado com autêntico Catupiry cremoso.",
+        "valor": 74,
+        "eh_novidade": true
+      }
+    ],
+    "pizzas": [
+      {
+        "id": 1,
+        "nome": "Margherita Clássica",
+        "foto": "/img/pizza-margherita.jpg",
+        "descricao": "Molho de tomate San Marzano, mozzarella di bufala fresca, manjericão italiano e fio de azeite extra virgem.",
+        "valor": 48,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Quatro Queijos",
+        "foto": "/img/pizza-quatro-queijos.jpg",
+        "descricao": "Combinação cremosa de mussarela, provolone defumado, gorgonzola italiano e parmesão gratinado no forno a lenha.",
+        "valor": 54,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Portuguesa da Casa",
+        "foto": "/img/pizza-portuguesa.jpg",
+        "descricao": "Molho artesanal, mussarela, presunto cozido, ovos, ervilhas frescas, cebola fatiada, azeitonas pretas e orégano.",
+        "valor": 55,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Frango com Catupiry",
+        "foto": "/img/pizza-frango.jpg",
+        "descricao": "Frango desfiado temperado com ervas, mussarela derretida e espirais generosas de Catupiry original.",
+        "valor": 52,
+        "eh_novidade": false
+      }
+    ]
+  }
+}

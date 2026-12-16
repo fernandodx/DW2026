@@ -1,0 +1,124 @@
+/* ============ Identidade visual Sakura Sushi ============ */
+:root {
+  --sakura-vermelho: #c8102e;
+  --sakura-vermelho-escuro: #9e0c24;
+  --sakura-rosa: #f6b6c6;
+  --sumi: #1b1414;
+  --sumi-suave: #5a4a48;
+  --washi: #f7f1e3;
+  --washi-escuro: #ebe1cc;
+  --ouro: #c9a227;
+  --ouro-claro: #e8c45a;
+  --fonte-titulo: "Shippori Mincho B1", "Noto Serif JP", Georgia, serif;
+  --fonte-texto: "Zen Kaku Gothic New", "Noto Sans", system-ui, sans-serif;
+
+  /* Ajustes do Bootstrap para o tema */
+  --bs-body-font-family: var(--fonte-texto);
+  --bs-body-color: var(--sumi);
+  --bs-link-color: var(--sakura-vermelho);
+  --bs-link-hover-color: var(--sakura-vermelho-escuro);
+}
+
+html,
+body {
+  min-height: 100%;
+}
+body {
+  background: var(--washi);
+}
+#app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+.titulo {
+  font-family: var(--fonte-titulo);
+  font-weight: 700;
+}
+
+.titulo-secao {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1.25rem;
+}
+.titulo-secao::after {
+  content: "";
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(90deg, var(--sakura-vermelho), transparent);
+}
+
+/* Botões no tema */
+.btn-sakura {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--sakura-vermelho);
+  --bs-btn-border-color: var(--sakura-vermelho);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--sakura-vermelho-escuro);
+  --bs-btn-hover-border-color: var(--sakura-vermelho-escuro);
+  --bs-btn-active-bg: var(--sakura-vermelho-escuro);
+  --bs-btn-disabled-bg: var(--sakura-vermelho);
+  --bs-btn-disabled-border-color: var(--sakura-vermelho);
+  font-weight: 700;
+}
+.btn-outline-sakura {
+  --bs-btn-color: var(--sakura-vermelho);
+  --bs-btn-border-color: var(--sakura-vermelho);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--sakura-vermelho);
+  --bs-btn-hover-border-color: var(--sakura-vermelho);
+  --bs-btn-active-bg: var(--sakura-vermelho-escuro);
+  --bs-btn-active-color: #fff;
+  font-weight: 700;
+}
+.btn-ouro {
+  --bs-btn-color: var(--sumi);
+  --bs-btn-bg: var(--ouro-claro);
+  --bs-btn-border-color: var(--ouro-claro);
+  --bs-btn-hover-color: var(--sumi);
+  --bs-btn-hover-bg: var(--ouro);
+  --bs-btn-hover-border-color: var(--ouro);
+  --bs-btn-active-bg: var(--ouro);
+  font-weight: 700;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: var(--sakura-rosa);
+  box-shadow: 0 0 0 0.25rem rgba(200, 16, 46, 0.18);
+}
+.form-check-input:checked {
+  background-color: var(--sakura-vermelho);
+  border-color: var(--sakura-vermelho);
+}
+
+.cartao {
+  background: #fff;
+  border: 1px solid var(--washi-escuro);
+  border-radius: 14px;
+  box-shadow: 0 4px 18px rgba(27, 20, 20, 0.06);
+}
+
+.obrigatorio {
+  color: var(--sakura-vermelho);
+  margin-left: 0.15rem;
+}
+
+.selo-novo {
+  background: var(--sakura-rosa);
+  color: var(--sumi);
+  font-weight: 700;
+}
+.selo-limitado {
+  background: linear-gradient(135deg, var(--ouro-claro), var(--ouro));
+  color: var(--sumi);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}

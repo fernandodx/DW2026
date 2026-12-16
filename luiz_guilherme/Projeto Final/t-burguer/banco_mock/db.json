@@ -1,0 +1,263 @@
+{
+  "tipos_massas": [
+    {
+      "id": 1,
+      "descricao": "Massa Tradicional (8 fatias)"
+    },
+    {
+      "id": 2,
+      "descricao": "Massa Fina e Crocante (8 fatias)"
+    },
+    {
+      "id": 3,
+      "descricao": "Massa Pan / Alta (8 fatias)"
+    },
+    {
+      "id": 4,
+      "descricao": "Massa Integral (8 fatias)"
+    },
+    {
+      "id": 5,
+      "descricao": "Broto Individual (4 fatias)"
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido realizado"
+    },
+    {
+      "id": 2,
+      "descricao": "Preparando massa"
+    },
+    {
+      "id": 3,
+      "descricao": "No forno à lenha"
+    },
+    {
+      "id": 4,
+      "descricao": "Saiu para entrega"
+    },
+    {
+      "id": 5,
+      "descricao": "Entregue"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "nome": "Luiz Guilherme",
+      "massa": {
+        "id": 1,
+        "descricao": "Massa Tradicional (8 fatias)"
+      },
+      "bebidas": [
+        {
+          "id": 1,
+          "nome": "Coca Cola Lata 310 ml",
+          "descricao": "",
+          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431408651d7d30645b9_75_75.jpeg",
+          "valor": 6,
+          "eh_novidade": false
+        }
+      ],
+      "complemento": [
+        {
+          "id": 1,
+          "nome": "Borda Recheada de Catupiry Original",
+          "descricao": "Borda assada no forno à lenha recheada com autêntico Catupiry.",
+          "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%232b2d42'/><circle cx='200' cy='110' r='82' fill='%23f4a261'/><circle cx='200' cy='110' r='64' fill='%23fff3b0'/></svg>",
+          "valor": 10,
+          "eh_novidade": true
+        }
+      ],
+      "pizza": {
+        "id": 1,
+        "nome": "Calabresa Artesanal",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%236b1d1d'/><circle cx='200' cy='110' r='85' fill='%23d9822b'/><circle cx='200' cy='110' r='73' fill='%23f2c14e'/><circle cx='175' cy='88' r='11' fill='%23a4161a'/><circle cx='222' cy='92' r='11' fill='%23a4161a'/><circle cx='198' cy='128' r='11' fill='%23a4161a'/><circle cx='228' cy='125' r='10' fill='%23a4161a'/><circle cx='168' cy='120' r='10' fill='%23a4161a'/></svg>",
+        "descricao": "Molho de tomate pelati italiano, mussarela derretida, calabresa defumada fatiada, cebola roxa caramelizada, azeitonas pretas e orégano fresco.",
+        "valor": 46,
+        "eh_novidade": false
+      },
+      "valorTotal": 62,
+      "statusId": 3
+    },
+    {
+      "nome": "Luiz Guilherme",
+      "massa": {
+        "id": 3,
+        "descricao": "Massa Pan / Alta (8 fatias)"
+      },
+      "bebidas": [
+        {
+          "id": 5,
+          "nome": "Cerveja Long Neck 330 ml",
+          "descricao": "",
+          "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431434651d7d4a1e285_75_75.jpeg",
+          "valor": 14,
+          "eh_novidade": false
+        }
+      ],
+      "complemento": [],
+      "pizza": {
+        "id": 102,
+        "nome": "Parma com Rúcula & Búfala",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%233b1c1c'/><circle cx='200' cy='110' r='85' fill='%23d9822b'/><circle cx='200' cy='110' r='73' fill='%23e63946'/><circle cx='185' cy='92' r='13' fill='%23ffffff'/><circle cx='220' cy='105' r='13' fill='%23ffffff'/><circle cx='192' cy='128' r='13' fill='%23ffffff'/><circle cx='215' cy='85' r='9' fill='%232d6a4f'/><circle cx='175' cy='118' r='9' fill='%232d6a4f'/></svg>",
+        "descricao": "Molho de tomate italiano, mussarela de búfala fresca, fatias finas de presunto de Parma, folhas de rúcula selecionadas, tomate cereja e lascas de parmesão.",
+        "valor": 64,
+        "eh_novidade": true
+      },
+      "valorTotal": 78,
+      "statusId": 1,
+      "id": 2
+    }
+  ],
+  "opcionais": {
+    "complemento": [
+      {
+        "id": 1,
+        "nome": "Borda Recheada de Catupiry Original",
+        "descricao": "Borda assada no forno à lenha recheada com autêntico Catupiry.",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%232b2d42'/><circle cx='200' cy='110' r='82' fill='%23f4a261'/><circle cx='200' cy='110' r='64' fill='%23fff3b0'/></svg>",
+        "valor": 10,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "Borda Recheada de Cheddar Cremoso",
+        "descricao": "Borda crocante recheada com queijo cheddar derretido.",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%232b2d42'/><circle cx='200' cy='110' r='82' fill='%23e76f51'/><circle cx='200' cy='110' r='64' fill='%23ffb703'/></svg>",
+        "valor": 10,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Borda Doce de Chocolate ao Leite",
+        "descricao": "Perfeita para finalizar a refeição com chocolate cremoso.",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%232b2d42'/><circle cx='200' cy='110' r='82' fill='%23d4a373'/><circle cx='200' cy='110' r='64' fill='%234a2c2a'/></svg>",
+        "valor": 12,
+        "eh_novidade": true
+      },
+      {
+        "id": 4,
+        "nome": "Porção de Pão de Alho Gratinado",
+        "descricao": "4 fatias de pão artesanal com creme de alho, ervas finas e mussarela gratinada.",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%232b2d42'/><rect x='110' y='70' width='180' height='80' rx='18' fill='%23e9c46a'/></svg>",
+        "valor": 14,
+        "eh_novidade": false
+      }
+    ],
+    "bebidas": [
+      {
+        "id": 1,
+        "nome": "Coca Cola Lata 310 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431408651d7d30645b9_75_75.jpeg",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Schweppes Citrus 310 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/16966989566521924cc9418_75_75.jpeg",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Coca Cola Zero Lata 310 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431455651d7d5fd3661_75_75.jpeg",
+        "valor": 6,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Del Valle Uva Lata 290 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431434651d7d4a1e285_75_75.jpeg",
+        "valor": 7,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Cerveja Long Neck 330 ml",
+        "descricao": "",
+        "foto": "https://instadelivery-public.nyc3.cdn.digitaloceanspaces.com/itens/1696431434651d7d4a1e285_75_75.jpeg",
+        "valor": 14,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 101,
+        "nome": "Camarão ao Catupiry",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%235c1616'/><circle cx='200' cy='110' r='85' fill='%23e09f3e'/><circle cx='200' cy='110' r='73' fill='%23f7d488'/><circle cx='182' cy='90' r='11' fill='%23f28482'/><circle cx='222' cy='95' r='11' fill='%23f28482'/><circle cx='200' cy='130' r='11' fill='%23f28482'/><circle cx='172' cy='118' r='8' fill='%232a9d8f'/></svg>",
+        "descricao": "Massa de fermentação lenta, molho de tomate rústico, mussarela especial, camarões salteados no azeite e alho, cobertos com Catupiry gratinado e salsinha.",
+        "valor": 68,
+        "eh_novidade": true
+      },
+      {
+        "id": 102,
+        "nome": "Parma com Rúcula & Búfala",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%233b1c1c'/><circle cx='200' cy='110' r='85' fill='%23d9822b'/><circle cx='200' cy='110' r='73' fill='%23e63946'/><circle cx='185' cy='92' r='13' fill='%23ffffff'/><circle cx='220' cy='105' r='13' fill='%23ffffff'/><circle cx='192' cy='128' r='13' fill='%23ffffff'/><circle cx='215' cy='85' r='9' fill='%232d6a4f'/><circle cx='175' cy='118' r='9' fill='%232d6a4f'/></svg>",
+        "descricao": "Molho de tomate italiano, mussarela de búfala fresca, fatias finas de presunto de Parma, folhas de rúcula selecionadas, tomate cereja e lascas de parmesão.",
+        "valor": 64,
+        "eh_novidade": true
+      }
+    ],
+    "pizzas": [
+      {
+        "id": 1,
+        "nome": "Calabresa Artesanal",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%236b1d1d'/><circle cx='200' cy='110' r='85' fill='%23d9822b'/><circle cx='200' cy='110' r='73' fill='%23f2c14e'/><circle cx='175' cy='88' r='11' fill='%23a4161a'/><circle cx='222' cy='92' r='11' fill='%23a4161a'/><circle cx='198' cy='128' r='11' fill='%23a4161a'/><circle cx='228' cy='125' r='10' fill='%23a4161a'/><circle cx='168' cy='120' r='10' fill='%23a4161a'/></svg>",
+        "descricao": "Molho de tomate pelati italiano, mussarela derretida, calabresa defumada fatiada, cebola roxa caramelizada, azeitonas pretas e orégano fresco.",
+        "valor": 46,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Margherita Napolitana",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%23591818'/><circle cx='200' cy='110' r='85' fill='%23d9822b'/><circle cx='200' cy='110' r='73' fill='%23e63946'/><circle cx='185' cy='92' r='14' fill='%23f8f9fa'/><circle cx='220' cy='115' r='14' fill='%23f8f9fa'/><circle cx='185' cy='125' r='14' fill='%23f8f9fa'/><circle cx='205' cy='98' r='8' fill='%232b9348'/><circle cx='198' cy='122' r='8' fill='%232b9348'/></svg>",
+        "descricao": "Clássica receita italiana com molho de tomate San Marzano, mussarela fresca, rodelas de tomate, folhas de manjericão fresco e fio de azeite extravirgem.",
+        "valor": 44,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Quatro Queijos",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%236b1d1d'/><circle cx='200' cy='110' r='85' fill='%23d9822b'/><circle cx='200' cy='110' r='73' fill='%23ffd166'/><circle cx='182' cy='95' r='10' fill='%23577590'/><circle cx='218' cy='118' r='10' fill='%23577590'/><circle cx='195' cy='126' r='9' fill='%23f4a261'/></svg>",
+        "descricao": "Combinação cremosa de mussarela, provolone defumado, gorgonzola suave e parmesão ralado na hora sobre base de molho de tomate artesanal.",
+        "valor": 50,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Portuguesa Clássica",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%23591818'/><circle cx='200' cy='110' r='85' fill='%23d9822b'/><circle cx='200' cy='110' r='73' fill='%23f2c14e'/><circle cx='180' cy='90' r='11' fill='%23ffffff'/><circle cx='180' cy='90' r='5' fill='%23ffb703'/><circle cx='220' cy='115' r='11' fill='%23ffffff'/><circle cx='220' cy='115' r='5' fill='%23ffb703'/><circle cx='195' cy='125' r='7' fill='%232b9348'/><circle cx='215' cy='88' r='6' fill='%231d1e2c'/></svg>",
+        "descricao": "Mussarela, presunto cozido de primeira, ovos cozidos, cebola fatiada, ervilhas frescas, azeitonas pretas e um toque de azeite e orégano.",
+        "valor": 48,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Frango com Catupiry",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%236b1d1d'/><circle cx='200' cy='110' r='85' fill='%23d9822b'/><circle cx='200' cy='110' r='73' fill='%23f4d58d'/><path d='M160 110 Q200 75 240 110 Q200 145 160 110' fill='none' stroke='%23ffffff' stroke-width='8'/></svg>",
+        "descricao": "Peito de frango desfiado e temperado com ervas, coberto com generosas camadas de Catupiry original gratinado e milho verde.",
+        "valor": 49,
+        "eh_novidade": false
+      },
+      {
+        "id": 6,
+        "nome": "Pepperoni Crocante",
+        "foto": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 220'><rect width='400' height='220' fill='%23591818'/><circle cx='200' cy='110' r='85' fill='%23d9822b'/><circle cx='200' cy='110' r='73' fill='%23f2c14e'/><circle cx='178' cy='88' r='10' fill='%239b2226'/><circle cx='212' cy='85' r='10' fill='%239b2226'/><circle cx='226' cy='112' r='10' fill='%239b2226'/><circle cx='202' cy='132' r='10' fill='%239b2226'/><circle cx='172' cy='116' r='10' fill='%239b2226'/><circle cx='198' cy='108' r='10' fill='%239b2226'/></svg>",
+        "descricao": "Molho de tomate artesanal, dupla camada de mussarela e fatias crocantes de pepperoni levemente picante assadas no forno à lenha.",
+        "valor": 52,
+        "eh_novidade": true
+      }
+    ]
+  }
+}

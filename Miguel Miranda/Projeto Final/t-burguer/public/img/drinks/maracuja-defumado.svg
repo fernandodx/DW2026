@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4a2a6b"/>
+      <stop offset="1" stop-color="#120a1c"/>
+    </linearGradient>
+    <radialGradient id="luz" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="200" cy="150" r="150" fill="url(#luz)"/>
+  <circle cx="60" cy="60" r="10" fill="#fff" opacity="0.08"/>
+  <circle cx="340" cy="70" r="16" fill="#fff" opacity="0.06"/>
+  <circle cx="320" cy="230" r="8" fill="#fff" opacity="0.08"/>
+  <rect x="0" y="262" width="400" height="38" fill="#000" opacity="0.25"/>
+  <ellipse cx="200" cy="264" rx="70" ry="6" fill="#000" opacity="0.35"/>
+  <path d="M146 140 L254 140 L244 262 L156 262 Z" fill="#fff" opacity="0.12"/>
+  <path d="M150 172 L250 172 L244 258 L156 258 Z" fill="#f5b301" opacity="0.9"/>
+  <rect x="160" y="176" width="26" height="24" rx="5" fill="#fff" opacity="0.35" stroke="#fff" stroke-opacity="0.6" transform="rotate(8 173 188)"/><rect x="192" y="170" width="26" height="24" rx="5" fill="#fff" opacity="0.35" stroke="#fff" stroke-opacity="0.6" transform="rotate(7 205 182)"/><rect x="214" y="196" width="26" height="24" rx="5" fill="#fff" opacity="0.35" stroke="#fff" stroke-opacity="0.6" transform="rotate(11 227 208)"/><rect x="176" y="208" width="26" height="24" rx="5" fill="#fff" opacity="0.35" stroke="#fff" stroke-opacity="0.6" transform="rotate(-5 189 220)"/>
+  <path d="M146 140 L254 140 L244 262 L156 262 Z" fill="none" stroke="#fff" stroke-opacity="0.75" stroke-width="4"/>
+  <rect x="156" y="250" width="88" height="12" fill="#fff" opacity="0.25"/>
+  <path d="M190 120 q -14 -20 0 -40 q 14 -20 0 -40" stroke="#fff" stroke-opacity="0.35" stroke-width="5" fill="none"/><path d="M214 118 q 12 -18 0 -34 q -12 -16 0 -32" stroke="#fff" stroke-opacity="0.25" stroke-width="4" fill="none"/><circle cx="250" cy="138" r="16" fill="#7a3fa0"/><circle cx="250" cy="138" r="10" fill="#ffd23f"/>
+</svg>

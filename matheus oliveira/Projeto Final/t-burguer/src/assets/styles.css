@@ -1,0 +1,76 @@
+:root {
+  --tema-50: #fff0f5;
+  --tema-100: #ffdce9;
+  --tema-200: #ffbcd5;
+  --tema-300: #ff93ba;
+  --tema-600: #d6336c;
+  --tema-700: #b82258;
+  --tema-800: #8f1a46;
+  --tema-900: #3b1d12;
+  --destaque: #f0508c;
+  --apoio: #1f9d8b;
+  --raio: 0.8rem;
+  --raio-grande: 1.2rem;
+  --fonte-titulo: "Fredoka", "Nunito", system-ui, sans-serif;
+
+  --bs-body-font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --bs-body-bg: #fff8f1;
+  --bs-body-color: #3b2318;
+  --bs-link-color: var(--tema-700);
+}
+
+body {
+  background: var(--bs-body-bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+.titulo-pagina {
+  font-family: var(--fonte-titulo);
+  font-weight: 500;
+  color: var(--tema-900);
+}
+
+/* botões da marca */
+.btn-donut {
+  --bs-btn-color: #fff;
+  --bs-btn-bg: var(--tema-700);
+  --bs-btn-border-color: var(--tema-700);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--tema-800);
+  --bs-btn-hover-border-color: var(--tema-800);
+  --bs-btn-active-bg: var(--tema-900);
+  --bs-btn-active-border-color: var(--tema-900);
+  --bs-btn-disabled-bg: var(--tema-600);
+  --bs-btn-disabled-border-color: var(--tema-600);
+  --bs-btn-focus-shadow-rgb: 214, 51, 108;
+  font-weight: 800;
+  border-radius: 999px;
+}
+.btn-donut.btn-ouro {
+  --bs-btn-bg: #1f9d8b;
+  --bs-btn-border-color: #1f9d8b;
+  --bs-btn-hover-bg: #17806f;
+  --bs-btn-hover-border-color: #17806f;
+}
+.btn-donut-contorno {
+  --bs-btn-color: var(--tema-700);
+  --bs-btn-border-color: var(--tema-300);
+  --bs-btn-hover-color: #fff;
+  --bs-btn-hover-bg: var(--tema-700);
+  --bs-btn-hover-border-color: var(--tema-700);
+  --bs-btn-active-bg: var(--tema-800);
+  --bs-btn-active-border-color: var(--tema-800);
+  font-weight: 800;
+  border-radius: 999px;
+  border-width: 2px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--tema-600);
+  box-shadow: 0 0 0 0.25rem rgba(214, 51, 108, 0.2);
+}
+
+:focus-visible {
+  outline-color: #f7c948;
+}

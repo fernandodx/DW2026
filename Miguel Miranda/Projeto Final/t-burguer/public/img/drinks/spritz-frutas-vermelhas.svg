@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6a1240"/>
+      <stop offset="1" stop-color="#1a0410"/>
+    </linearGradient>
+    <radialGradient id="luz" cx="0.5" cy="0.45" r="0.5">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <circle cx="200" cy="150" r="150" fill="url(#luz)"/>
+  <circle cx="60" cy="60" r="10" fill="#fff" opacity="0.08"/>
+  <circle cx="340" cy="70" r="16" fill="#fff" opacity="0.06"/>
+  <circle cx="320" cy="230" r="8" fill="#fff" opacity="0.08"/>
+  <rect x="0" y="262" width="400" height="38" fill="#000" opacity="0.25"/>
+  <ellipse cx="200" cy="264" rx="70" ry="6" fill="#000" opacity="0.35"/>
+  <path d="M152 70 L248 70 Q256 170 200 182 Q144 170 152 70 Z" fill="#fff" opacity="0.12"/>
+  <path d="M155 112 L245 112 Q250 168 200 178 Q150 168 155 112 Z" fill="#c2185b" opacity="0.9"/>
+  <rect x="168" y="120" width="26" height="24" rx="5" fill="#fff" opacity="0.35" stroke="#fff" stroke-opacity="0.6" transform="rotate(-11 181 132)"/><rect x="204" y="126" width="26" height="24" rx="5" fill="#fff" opacity="0.35" stroke="#fff" stroke-opacity="0.6" transform="rotate(-9 217 138)"/>
+  <circle cx="186" cy="150" r="3" fill="#fff" opacity="0.6"/><circle cx="214" cy="140" r="2.5" fill="#fff" opacity="0.6"/>
+  <path d="M152 70 L248 70 Q256 170 200 182 Q144 170 152 70 Z" fill="none" stroke="#fff" stroke-opacity="0.75" stroke-width="4"/>
+  <rect x="196" y="180" width="8" height="78" fill="#fff" opacity="0.6"/>
+  <ellipse cx="200" cy="260" rx="38" ry="6" fill="#fff" opacity="0.6"/>
+  <circle cx="236" cy="64" r="9" fill="#7b1e3b"/><circle cx="250" cy="68" r="9" fill="#b0193f"/><circle cx="242" cy="54" r="8" fill="#5a1530"/><ellipse cx="164" cy="66" rx="16" ry="8" fill="#3fbf6a" transform="rotate(-35 164 66)"/><ellipse cx="186" cy="62" rx="16" ry="8" fill="#2fa357" transform="rotate(30 186 62)"/><ellipse cx="176" cy="54" rx="14" ry="7" fill="#4fd17b" transform="rotate(-80 176 54)"/>
+</svg>

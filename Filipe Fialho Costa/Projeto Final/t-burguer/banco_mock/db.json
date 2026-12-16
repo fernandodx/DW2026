@@ -1,0 +1,300 @@
+{
+  "tipos_garantia": [
+    {
+      "id": "1",
+      "descricao": "Garantia Padrão (12 meses)"
+    },
+    {
+      "id": "2",
+      "descricao": "Garantia Estendida (+12 meses)"
+    },
+    {
+      "id": "3",
+      "descricao": "Garantia VIP + Seguro Quebra (24 meses)"
+    },
+    {
+      "id": "4",
+      "descricao": "Sem Garantia Adicional (OEM)"
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": "1",
+      "descricao": "Pedido em espera"
+    },
+    {
+      "id": "2",
+      "descricao": "Em separação"
+    },
+    {
+      "id": "3",
+      "descricao": "A caminho"
+    },
+    {
+      "id": "4",
+      "descricao": "Entregue"
+    },
+    {
+      "id": "5",
+      "descricao": "Pedido pendente"
+    },
+    {
+      "id": "6",
+      "descricao": "Pedido realizado"
+    }
+  ],
+  "pedidos": [
+    {
+      "nome": "Fernando",
+      "garantia": {
+        "id": 1,
+        "descricao": "Garantia Padrão (12 meses)"
+      },
+      "perifericos": [
+        {
+          "id": 1,
+          "nome": "Cabo USB-C Turbo 2m 100W",
+          "descricao": "Cabo trançado em nylon de alta resistência para carregamento rápido",
+          "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Cabo+USB-C",
+          "valor": 69,
+          "eh_novidade": false
+        },
+        {
+          "id": 3,
+          "nome": "Carregador GaN 65W Dual Port",
+          "descricao": "Carregador compacto bivolt com saídas USB-C e USB-A",
+          "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Carregador+65W",
+          "valor": 149,
+          "eh_novidade": false
+        }
+      ],
+      "acessorios": [
+        {
+          "id": 1,
+          "nome": "Kit Película 3D + Capa MagSafe",
+          "descricao": "Proteção completa contra impactos e riscos",
+          "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Kit+Protecao",
+          "valor": 119,
+          "eh_novidade": true
+        }
+      ],
+      "produto": {
+        "id": 1,
+        "nome": "Smartphone Galaxy Ultra X 256GB",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Galaxy+Ultra+X",
+        "descricao": "Tela AMOLED 6.8\" 120Hz, câmera quádrupla de 200MP, processador Octa-Core 5G e bateria de 5000mAh.",
+        "valor": 4599,
+        "eh_novidade": true
+      },
+      "statusId": 4,
+      "id": "1"
+    },
+    {
+      "nome": "Mariana",
+      "garantia": {
+        "id": 2,
+        "descricao": "Garantia Estendida (+12 meses)"
+      },
+      "perifericos": [
+        {
+          "id": 2,
+          "nome": "Mouse Sem Fio Ergonômico Pro",
+          "descricao": "Sensor óptico 4000 DPI, conexão Bluetooth e receptor USB",
+          "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Mouse+Pro",
+          "valor": 189,
+          "eh_novidade": false
+        }
+      ],
+      "acessorios": [
+        {
+          "id": 2,
+          "nome": "Hub USB-C 7 em 1 HDMI 4K",
+          "descricao": "Expansão com HDMI 4K, 3x USB 3.0, leitor SD e Power Delivery",
+          "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Hub+USB-C",
+          "valor": 210,
+          "eh_novidade": false
+        }
+      ],
+      "produto": {
+        "id": 2,
+        "nome": "Notebook ProBook 15\" Core i7 16GB",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Notebook+ProBook",
+        "descricao": "SSD NVMe 512GB, tela Full HD antirreflexo, teclado retroiluminado e chassi em alumínio.",
+        "valor": 5290,
+        "eh_novidade": true
+      },
+      "statusId": 3,
+      "id": "2"
+    },
+    {
+      "nome": "filipe",
+      "garantia": {
+        "id": "3",
+        "descricao": "Garantia VIP + Seguro Quebra (24 meses)"
+      },
+      "perifericos": [
+        {
+          "id": 4,
+          "nome": "Fone Bluetooth ANC Pulse",
+          "descricao": "Cancelamento ativo de ruído e até 30h de autonomia com estojo",
+          "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Fone+ANC",
+          "valor": 299,
+          "eh_novidade": true
+        }
+      ],
+      "acessorios": [
+        {
+          "id": 3,
+          "nome": "Suporte Articulado em Alumínio",
+          "descricao": "Ajuste ergonômico de altura e inclinação para notebooks e tablets",
+          "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Suporte+Aluminio",
+          "valor": 135,
+          "eh_novidade": false
+        }
+      ],
+      "produto": {
+        "id": 6,
+        "nome": "Tablet TabPad 11\" Wi-Fi 128GB",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Tablet+TabPad",
+        "descricao": "Tela 2K com suporte a caneta ativa, 4 alto-falantes Dolby Atmos e corpo ultrafino.",
+        "valor": 2190,
+        "eh_novidade": false
+      },
+      "statusId": 5,
+      "id": "nNTY8awFeg8"
+    }
+  ],
+  "opcionais": {
+    "acessorios": [
+      {
+        "id": 1,
+        "nome": "Kit Película 3D + Capa MagSafe",
+        "descricao": "Proteção completa contra impactos e riscos",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Kit+Protecao",
+        "valor": 119,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "Hub USB-C 7 em 1 HDMI 4K",
+        "descricao": "Expansão com HDMI 4K, 3x USB 3.0, leitor SD e Power Delivery",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Hub+USB-C",
+        "valor": 210,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Suporte Articulado em Alumínio",
+        "descricao": "Ajuste ergonômico de altura e inclinação para notebooks e tablets",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Suporte+Aluminio",
+        "valor": 135,
+        "eh_novidade": false
+      }
+    ],
+    "perifericos": [
+      {
+        "id": 1,
+        "nome": "Cabo USB-C Turbo 2m 100W",
+        "descricao": "Cabo trançado em nylon de alta resistência para carregamento rápido",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Cabo+USB-C",
+        "valor": 69,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Mouse Sem Fio Ergonômico Pro",
+        "descricao": "Sensor óptico 4000 DPI, conexão Bluetooth e receptor USB",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Mouse+Pro",
+        "valor": 189,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Carregador GaN 65W Dual Port",
+        "descricao": "Carregador compacto bivolt com saídas USB-C e USB-A",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Carregador+65W",
+        "valor": 149,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Fone Bluetooth ANC Pulse",
+        "descricao": "Cancelamento ativo de ruído e até 30h de autonomia com estojo",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Fone+ANC",
+        "valor": 299,
+        "eh_novidade": true
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 1,
+        "nome": "Console PlayStation 5 Pro Edição Limitada",
+        "foto": "https://placehold.co/300x300/1e1b4b/f59e0b?text=PS5+Pro+Limited",
+        "descricao": "Edição comemorativa numerada com SSD 2TB, Ray Tracing avançado e controle DualSense exclusivo.",
+        "valor": 6499,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "Óculos VR Meta Quest 3S Founder's Pack",
+        "foto": "https://placehold.co/300x300/1e1b4b/f59e0b?text=VR+Quest+Limited",
+        "descricao": "Lote limitado com realidade mista colorida em alta definição, 256GB e 2 jogos inclusos.",
+        "valor": 3799,
+        "eh_novidade": true
+      }
+    ],
+    "produtos": [
+      {
+        "id": 1,
+        "nome": "Smartphone Galaxy Ultra X 256GB",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Galaxy+Ultra+X",
+        "descricao": "Tela AMOLED 6.8\" 120Hz, câmera quádrupla de 200MP, processador Octa-Core 5G e bateria de 5000mAh.",
+        "valor": 4599,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "Notebook ProBook 15\" Core i7 16GB",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Notebook+ProBook",
+        "descricao": "SSD NVMe 512GB, tela Full HD antirreflexo, teclado retroiluminado e chassi em alumínio.",
+        "valor": 5290,
+        "eh_novidade": true
+      },
+      {
+        "id": 3,
+        "nome": "Monitor Gamer Curvo 27\" QHD 180Hz",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Monitor+27+QHD",
+        "descricao": "Painel IPS 1ms, HDR400, FreeSync Premium e ajuste de altura.",
+        "valor": 1899,
+        "eh_novidade": true
+      },
+      {
+        "id": 4,
+        "nome": "Smartwatch Titan GPS AMOLED",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Smartwatch+Titan",
+        "descricao": "Caixa em titânio, GPS de dupla frequência, oxímetro e resistência à água 5 ATM.",
+        "valor": 1249,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Teclado Mecânico KeyChron RGB",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Teclado+Mecanico",
+        "descricao": "Layout ABNT2, switches táteis hot-swappable, conexão tri-mode (USB-C, 2.4GHz e Bluetooth).",
+        "valor": 549,
+        "eh_novidade": false
+      },
+      {
+        "id": 6,
+        "nome": "Tablet TabPad 11\" Wi-Fi 128GB",
+        "foto": "https://placehold.co/300x300/0f172a/38bdf8?text=Tablet+TabPad",
+        "descricao": "Tela 2K com suporte a caneta ativa, 4 alto-falantes Dolby Atmos e corpo ultrafino.",
+        "valor": 2190,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "$schema": "./node_modules/json-server/schema.json"
+}

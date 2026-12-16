@@ -1,0 +1,315 @@
+{
+  "tipos_preparo": [
+    {
+      "id": 1,
+      "descricao": "Tradicional (cru)"
+    },
+    {
+      "id": 2,
+      "descricao": "Maçaricado"
+    },
+    {
+      "id": 3,
+      "descricao": "Hot (empanado e frito)"
+    },
+    {
+      "id": 4,
+      "descricao": "Sem cream cheese"
+    },
+    {
+      "id": 5,
+      "descricao": "O peixe nadou em vão (bem passado)"
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Na fila do sushiman"
+    },
+    {
+      "id": 2,
+      "descricao": "Em preparo"
+    },
+    {
+      "id": 3,
+      "descricao": "Saiu para entrega"
+    },
+    {
+      "id": 4,
+      "descricao": "Entregue"
+    },
+    {
+      "id": 5,
+      "descricao": "Pedido pendente"
+    },
+    {
+      "id": 6,
+      "descricao": "Pedido confirmado"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "nome": "Fernando",
+      "preparo": {
+        "id": 2,
+        "descricao": "Maçaricado"
+      },
+      "prato": {
+        "id": 5,
+        "nome": "Temaki Salmão Completo",
+        "categoria": "Temakis",
+        "foto": "/img/pratos/temaki.svg",
+        "descricao": "Cone de alga crocante com arroz, salmão fresco em cubos, cream cheese e cebolinha.",
+        "valor": 32,
+        "eh_novidade": false
+      },
+      "acompanhamentos": [
+        {
+          "id": 1,
+          "nome": "Missoshiro",
+          "descricao": "Sopa de missô com tofu, alga wakame e cebolinha.",
+          "foto": "/img/pratos/missoshiro.svg",
+          "valor": 12,
+          "eh_novidade": false
+        }
+      ],
+      "bebidas": [
+        {
+          "id": 1,
+          "nome": "Chá verde gelado 400 ml",
+          "descricao": "",
+          "foto": "/img/pratos/cha.svg",
+          "valor": 9,
+          "eh_novidade": false
+        }
+      ],
+      "observacao": "Sem gergelim, por favor.",
+      "total": 53,
+      "statusId": 2
+    },
+    {
+      "id": 2,
+      "nome": "Akemi",
+      "preparo": {
+        "id": 1,
+        "descricao": "Tradicional (cru)"
+      },
+      "prato": {
+        "id": 101,
+        "nome": "Omakase do Chef",
+        "categoria": "Edição limitada",
+        "foto": "/img/pratos/omakase.svg",
+        "descricao": "Sequência de 16 nigiris escolhidos pelo sushiman do dia, com atum bluefin, salmão maçaricado, peixe branco e finalização com folha de ouro.",
+        "valor": 149,
+        "eh_novidade": true,
+        "limitado": true
+      },
+      "acompanhamentos": [],
+      "bebidas": [
+        {
+          "id": 3,
+          "nome": "Saquê quente (tokkuri 180 ml)",
+          "descricao": "",
+          "foto": "/img/pratos/sake.svg",
+          "valor": 28,
+          "eh_novidade": false
+        }
+      ],
+      "observacao": "",
+      "total": 177,
+      "statusId": 4
+    }
+  ],
+  "opcionais": {
+    "acompanhamentos": [
+      {
+        "id": 1,
+        "nome": "Missoshiro",
+        "descricao": "Sopa de missô com tofu, alga wakame e cebolinha.",
+        "foto": "/img/pratos/missoshiro.svg",
+        "valor": 12,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Gyoza (6 unidades)",
+        "descricao": "Pastéis japoneses de porco e legumes, selados na chapa.",
+        "foto": "/img/pratos/gyoza.svg",
+        "valor": 24,
+        "eh_novidade": true
+      },
+      {
+        "id": 3,
+        "nome": "Sunomono",
+        "descricao": "Salada agridoce de pepino japonês com gergelim.",
+        "foto": "/img/pratos/sunomono.svg",
+        "valor": 14,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Edamame",
+        "descricao": "Vagens de soja cozidas com flor de sal.",
+        "foto": "/img/pratos/edamame.svg",
+        "valor": 18,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Harumaki (4 unidades)",
+        "descricao": "Rolinhos primavera crocantes de legumes.",
+        "foto": "/img/pratos/harumaki.svg",
+        "valor": 16,
+        "eh_novidade": false
+      }
+    ],
+    "bebidas": [
+      {
+        "id": 1,
+        "nome": "Chá verde gelado 400 ml",
+        "descricao": "",
+        "foto": "/img/pratos/cha.svg",
+        "valor": 9,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Ramune 200 ml",
+        "descricao": "Refrigerante japonês com bolinha de vidro.",
+        "foto": "/img/pratos/ramune.svg",
+        "valor": 19,
+        "eh_novidade": true
+      },
+      {
+        "id": 3,
+        "nome": "Saquê quente (tokkuri 180 ml)",
+        "descricao": "",
+        "foto": "/img/pratos/sake.svg",
+        "valor": 28,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Refrigerante lata 350 ml",
+        "descricao": "",
+        "foto": "/img/pratos/lata.svg",
+        "valor": 7,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Água mineral com gás 500 ml",
+        "descricao": "",
+        "foto": "/img/pratos/agua.svg",
+        "valor": 5,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 101,
+        "nome": "Omakase do Chef",
+        "categoria": "Edição limitada",
+        "foto": "/img/pratos/omakase.svg",
+        "descricao": "Sequência de 16 nigiris escolhidos pelo sushiman do dia, com atum bluefin, salmão maçaricado, peixe branco e finalização com folha de ouro.",
+        "valor": 149,
+        "eh_novidade": true
+      },
+      {
+        "id": 102,
+        "nome": "Ramen Tonkotsu Negro",
+        "categoria": "Edição limitada",
+        "foto": "/img/pratos/ramen-negro.svg",
+        "descricao": "Caldo de osso de porco cozido por 18 horas com óleo de alho negro (mayu), chashu maçaricado, ovo marinado, naruto e cebolinha.",
+        "valor": 62,
+        "eh_novidade": true
+      }
+    ],
+    "pratos": [
+      {
+        "id": 1,
+        "nome": "Combinado Sakura (30 peças)",
+        "categoria": "Combinados",
+        "foto": "/img/pratos/combinado.svg",
+        "descricao": "Barco com nigiris de salmão e atum, hossomaki, uramaki Philadelphia e sashimis variados. Serve duas pessoas.",
+        "valor": 119,
+        "eh_novidade": false
+      },
+      {
+        "id": 2,
+        "nome": "Uramaki Philadelphia (10 un.)",
+        "categoria": "Sushis",
+        "foto": "/img/pratos/uramaki.svg",
+        "descricao": "Arroz por fora com gergelim, salmão e cream cheese no recheio.",
+        "valor": 42,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Nigiri Misto (8 un.)",
+        "categoria": "Sushis",
+        "foto": "/img/pratos/nigiri.svg",
+        "descricao": "Bolinhos de arroz temperado cobertos com fatias de salmão e atum.",
+        "valor": 38,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Sashimi de Salmão (12 fatias)",
+        "categoria": "Sushis",
+        "foto": "/img/pratos/sashimi.svg",
+        "descricao": "Fatias de salmão fresco servidas com nabo ralado e shissô.",
+        "valor": 46,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Temaki Salmão Completo",
+        "categoria": "Temakis",
+        "foto": "/img/pratos/temaki.svg",
+        "descricao": "Cone de alga crocante com arroz, salmão fresco em cubos, cream cheese e cebolinha.",
+        "valor": 32,
+        "eh_novidade": false
+      },
+      {
+        "id": 6,
+        "nome": "Hot Roll (10 un.)",
+        "categoria": "Sushis",
+        "foto": "/img/pratos/hotroll.svg",
+        "descricao": "Sushi empanado na farinha panko e frito, com salmão, cream cheese e molho tarê.",
+        "valor": 36,
+        "eh_novidade": true
+      },
+      {
+        "id": 7,
+        "nome": "Ramen Shoyu",
+        "categoria": "Cozinha",
+        "foto": "/img/pratos/ramen.svg",
+        "descricao": "Lámen em caldo de shoyu com chashu de porco, ovo marinado, naruto, alga nori e cebolinha.",
+        "valor": 48,
+        "eh_novidade": false
+      },
+      {
+        "id": 8,
+        "nome": "Yakisoba Tradicional",
+        "categoria": "Cozinha",
+        "foto": "/img/pratos/yakisoba.svg",
+        "descricao": "Macarrão salteado no wok com carne, frango, legumes e molho da casa.",
+        "valor": 44,
+        "eh_novidade": false
+      },
+      {
+        "id": 9,
+        "nome": "Poke de Atum",
+        "categoria": "Cozinha",
+        "foto": "/img/pratos/poke.svg",
+        "descricao": "Tigela de arroz com cubos de atum marinado, abacate, manga, cebolinha e gergelim.",
+        "valor": 45,
+        "eh_novidade": true
+      }
+    ]
+  }
+}

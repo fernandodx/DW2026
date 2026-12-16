@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/pedidos",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/config-pedido",
+      "destination": "/index.html"
+    }
+  ]
+}

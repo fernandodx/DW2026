@@ -1,0 +1,107 @@
+{
+  "status_pedido": [
+    { "id": 1, "descricao": "Pedido recebido" },
+    { "id": 2, "descricao": "Em preparo" },
+    { "id": 3, "descricao": "Saiu para entrega" },
+    { "id": 4, "descricao": "Entregue" },
+    { "id": 5, "descricao": "Cancelado" }
+  ],
+  "pedidos": [],
+  "tamanhos": [
+    { "id": 1, "nome": "Individual", "descricao": "4 fatias", "acrescimo": 0 },
+    { "id": 2, "nome": "Média", "descricao": "6 fatias", "acrescimo": 12 },
+    { "id": 3, "nome": "Família", "descricao": "8 fatias", "acrescimo": 22 }
+  ],
+  "bordas": [
+    { "id": 1, "nome": "Sem borda recheada", "valor": 0 },
+    { "id": 2, "nome": "Catupiry", "valor": 8 },
+    { "id": 3, "nome": "Cheddar", "valor": 8 }
+  ],
+  "opcionais": {
+    "complemento": [
+      {
+        "id": 1,
+        "nome": "Pão de alho da casa",
+        "descricao": "Assado no forno a lenha",
+        "foto": "https://images.unsplash.com/photo-1573140247632-f8fd74997d5c?auto=format&fit=crop&w=800&q=85",
+        "valor": 14
+      },
+      {
+        "id": 2,
+        "nome": "Salada caprese",
+        "descricao": "Tomate, muçarela de búfala e manjericão",
+        "foto": "https://images.unsplash.com/photo-1608039829572-78524f79c4c7?auto=format&fit=crop&w=800&q=85",
+        "valor": 18
+      }
+    ],
+    "bebidas": [
+      {
+        "id": 1,
+        "nome": "Refrigerante cola 350 ml",
+        "descricao": "",
+        "foto": "https://images.unsplash.com/photo-1629203851122-3726ecdf080e?auto=format&fit=crop&w=800&q=85",
+        "valor": 7
+      },
+      {
+        "id": 2,
+        "nome": "Limonada da casa 400 ml",
+        "descricao": "Limão espremido na hora",
+        "foto": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=800&q=85",
+        "valor": 9
+      },
+      {
+        "id": 3,
+        "nome": "Água mineral 500 ml",
+        "descricao": "",
+        "foto": "https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=800&q=85",
+        "valor": 5
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 1,
+        "nome": "Pomodoro de Verão",
+        "foto": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1000&q=85",
+        "descricao": "Muçarela de búfala, tomate confitado, pesto fresco e raspas de limão-siciliano. Receita especial por tempo limitado.",
+        "valor": 42,
+        "eh_novidade": true
+      }
+    ],
+    "pizzas": [
+      {
+        "id": 2,
+        "nome": "Margherita da Casa",
+        "foto": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1000&q=85",
+        "descricao": "Molho de tomate artesanal, muçarela, manjericão fresco e azeite extravirgem.",
+        "valor": 36,
+        "eh_novidade": false
+      },
+      {
+        "id": 3,
+        "nome": "Calabresa Artesanal",
+        "foto": "https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=1000&q=85",
+        "descricao": "Calabresa defumada, cebola roxa, muçarela e orégano.",
+        "valor": 38,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Quatro Queijos",
+        "foto": "https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=1000&q=85",
+        "descricao": "Muçarela, gorgonzola, parmesão e catupiry original.",
+        "valor": 44,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Cogumelos da Serra",
+        "foto": "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?auto=format&fit=crop&w=1000&q=85",
+        "descricao": "Shimeji e shitake salteados, muçarela, alho-poró e tomilho.",
+        "valor": 46,
+        "eh_novidade": false
+      }
+    ]
+  }
+}

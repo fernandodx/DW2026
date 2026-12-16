@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#592236"/>
+      <stop offset="45%" stop-color="#9e2a54"/>
+      <stop offset="100%" stop-color="#f28482"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="25%" cy="40%" r="45%">
+      <stop offset="0%" stop-color="#ffd6e4" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ffd6e4" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="80%" cy="60%" r="40%">
+      <stop offset="0%" stop-color="#f7c59f" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#f7c59f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1440" height="420" fill="url(#sky)"/>
+  <rect width="1440" height="420" fill="url(#glow1)"/>
+  <rect width="1440" height="420" fill="url(#glow2)"/>
+  <path d="M0,330 C240,270 480,390 740,320 C980,255 1210,360 1440,300 L1440,420 L0,420 Z" fill="#fff5f8" fill-opacity="0.14"/>
+  <path d="M0,365 C300,315 560,410 860,350 C1120,295 1300,385 1440,340 L1440,420 L0,420 Z" fill="#fff9fb" fill-opacity="0.2"/>
+  <g transform="translate(150, 55) rotate(-8)">
+    <polygon points="75,155 185,155 130,300" fill="#f4a261" stroke="#e76f51" stroke-width="4"/>
+    <line x1="92" y1="188" x2="168" y2="188" stroke="#e76f51" stroke-width="3" opacity="0.5"/>
+    <line x1="106" y1="222" x2="154" y2="222" stroke="#e76f51" stroke-width="3" opacity="0.5"/>
+    <circle cx="98" cy="135" r="42" fill="#95d5b2"/>
+    <circle cx="162" cy="135" r="42" fill="#ffe5ec"/>
+    <circle cx="130" cy="88" r="45" fill="#ff758f"/>
+    <circle cx="130" cy="40" r="12" fill="#d90429"/>
+  </g>
+  <rect x="410" y="90" width="18" height="7" rx="3.5" fill="#ffd166" transform="rotate(25 419 93)" opacity="0.7"/>
+  <rect x="520" y="250" width="18" height="7" rx="3.5" fill="#95d5b2" transform="rotate(-30 529 253)" opacity="0.6"/>
+  <rect x="640" y="130" width="18" height="7" rx="3.5" fill="#bde0fe" transform="rotate(42 649 133)" opacity="0.65"/>
+  <circle cx="470" cy="175" r="6" fill="#fff0f6" opacity="0.45"/>
+  <circle cx="590" cy="70" r="8" fill="#ffd6e4" opacity="0.35"/>
+</svg>

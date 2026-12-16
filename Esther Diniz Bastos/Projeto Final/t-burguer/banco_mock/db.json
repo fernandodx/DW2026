@@ -1,0 +1,183 @@
+{
+  "menu": {
+    "limitado": [
+      {
+        "id": 101,
+        "nome": "Receptor Smart A2 Full HD / 4K",
+        "foto": "/img/produtos/receptor.jpeg",
+        "descricao": "Carro-chefe da DM Distribuidor! Lote promocional com preço de atacado para seguidores. Alta estabilidade e imagem 4K.",
+        "valor": 299.9,
+        "eh_novidade": true
+      },
+      {
+        "id": 102,
+        "nome": "Smartwatch Sport Ultra Chrono",
+        "foto": "/img/produtos/relogio.webp",
+        "descricao": "Acabamento metálico premium, faz e recebe ligações, monitoramento esportivo completo e bateria de longa duração. Poucas unidades!",
+        "valor": 167.5,
+        "eh_novidade": true
+      }
+    ],
+    "produtos": [
+      {
+        "id": 1,
+        "nome": "Fone Bluetooth TWS Pro",
+        "foto": "/img/produtos/fone.webp",
+        "descricao": "Som potente com graves reforçados, estojo carregador compacto e microfone embutido para chamadas.",
+        "valor": 49.9,
+        "eh_novidade": true
+      },
+      {
+        "id": 2,
+        "nome": "Luminária Solar de Parede LED",
+        "foto": "/img/produtos/luminaria.jpg",
+        "descricao": "Sensor de presença automático, placa solar integrada e alta luminosidade para áreas externas sem gastar energia.",
+        "valor": 39.5,
+        "eh_novidade": true
+      },
+      {
+        "id": 3,
+        "nome": "Power Bank 20.000mAh Turbo",
+        "foto": "/img/produtos/powerbank.webp",
+        "descricao": "Carrega até 4 vezes o seu celular, visor digital de porcentagem e múltiplas saídas USB.",
+        "valor": 89.9,
+        "eh_novidade": false
+      },
+      {
+        "id": 4,
+        "nome": "Base Carregadora Dupla Controle PS4/PS5",
+        "foto": "/img/produtos/base.avif",
+        "descricao": "Carrega dois controles simultaneamente com LED indicador de carga e encaixe rápido.",
+        "valor": 32.5,
+        "eh_novidade": false
+      },
+      {
+        "id": 5,
+        "nome": "Garrafa Térmica Inox 800ml",
+        "foto": "/img/produtos/garrafa.webp",
+        "descricao": "Parede dupla a vácuo com alça reforçada, conserva bebida gelada por até 24h e quente por 12h.",
+        "valor": 54.9,
+        "eh_novidade": true
+      },
+      {
+        "id": 6,
+        "nome": "Termômetro Digital Infravermelho Laser",
+        "foto": "/img/produtos/termometro.webp",
+        "descricao": "Medição instantânea sem contato com visor LCD iluminado. Uso doméstico e comercial.",
+        "valor": 52.5,
+        "eh_novidade": false
+      }
+    ]
+  },
+  "tipos_entrega": [
+    {
+      "id": 1,
+      "descricao": "Retirada na Loja (QNN 18 Conj. E Lote 01)"
+    },
+    {
+      "id": 2,
+      "descricao": "Entrega Motoboy Express (DF e Entorno)"
+    },
+    {
+      "id": 3,
+      "descricao": "Envio Transportadora / Correios Atacado"
+    }
+  ],
+  "opcionais": {
+    "acessorios": [
+      {
+        "id": 1,
+        "nome": "Controle Remoto Reserva",
+        "valor": 25.0
+      },
+      {
+        "id": 2,
+        "nome": "Mini Teclado Wireless Iluminado",
+        "valor": 35.0
+      },
+      {
+        "id": 3,
+        "nome": "Película + Capa Protetora",
+        "valor": 19.9
+      },
+      {
+        "id": 4,
+        "nome": "Suporte Articulado Parede",
+        "valor": 29.9
+      }
+    ],
+    "cabos_energia": [
+      {
+        "id": 1,
+        "nome": "Cabo HDMI 2.0 Ultra HD 2m",
+        "valor": 18.0
+      },
+      {
+        "id": 2,
+        "nome": "Fonte Bivolt Reforçada 12V",
+        "valor": 24.9
+      },
+      {
+        "id": 3,
+        "nome": "Cabo USB-C Turbo 30W",
+        "valor": 22.0
+      }
+    ]
+  },
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Solicitado"
+    },
+    {
+      "id": 2,
+      "descricao": "Em Separação"
+    },
+    {
+      "id": 3,
+      "descricao": "Pronto para Retirada"
+    },
+    {
+      "id": 4,
+      "descricao": "Saiu para Entrega"
+    },
+    {
+      "id": 5,
+      "descricao": "Concluído"
+    },
+    {
+      "id": 6,
+      "descricao": "Aguardando Confirmação"
+    }
+  ],
+  "pedidos": [
+    {
+      "id": 1,
+      "nome": "Esther Bastos",
+      "entrega": {
+        "id": 1,
+        "descricao": "Retirada na Loja (QNN 18 Conj. E Lote 01)"
+      },
+      "acessorios": [
+        {
+          "id": 2,
+          "nome": "Mini Teclado Wireless Iluminado",
+          "valor": 35.0
+        }
+      ],
+      "cabos_energia": [
+        {
+          "id": 1,
+          "nome": "Cabo HDMI 2.0 Ultra HD 2m",
+          "valor": 18.0
+        }
+      ],
+      "produto": {
+        "id": 101,
+        "nome": "Receptor Smart A2 Full HD / 4K",
+        "valor": 299.9
+      },
+      "statusId": 3
+    }
+  ]
+}
