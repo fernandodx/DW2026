@@ -1,0 +1,182 @@
+{
+  "tipos_recipientes": [
+    {
+      "id": 1,
+      "descricao": "Casquinha Artesanal",
+      "adicional": 0
+    },
+    {
+      "id": 2,
+      "descricao": "Cascão Crocante",
+      "adicional": 3
+    },
+    {
+      "id": 3,
+      "descricao": "Copinho 180ml",
+      "adicional": 0
+    },
+    {
+      "id": 4,
+      "descricao": "Pote Térmico 350ml",
+      "adicional": 6
+    },
+    {
+      "id": 5,
+      "descricao": "Taça Gelato Especial",
+      "adicional": 5
+    }
+  ],
+  "status_pedido": [
+    {
+      "id": 1,
+      "descricao": "Pedido recebido"
+    },
+    {
+      "id": 2,
+      "descricao": "Em preparo"
+    },
+    {
+      "id": 3,
+      "descricao": "Finalizando coberturas"
+    },
+    {
+      "id": 4,
+      "descricao": "Pronto para entrega"
+    },
+    {
+      "id": 5,
+      "descricao": "Aguardando confirmação"
+    },
+    {
+      "id": 6,
+      "descricao": "Entregue"
+    }
+  ],
+  "pedidos": [],
+  "opcionais": {
+    "coberturas": [
+      {
+        "id": 1,
+        "nome": "Calda de Chocolate Belga",
+        "descricao": "Ganache quente preparada com chocolate meio amargo 54%.",
+        "valor": 5
+      },
+      {
+        "id": 2,
+        "nome": "Creme de Avelã Crocante",
+        "descricao": "Creme italiano de gianduia com pedacinhos de avelã tostada.",
+        "valor": 6
+      },
+      {
+        "id": 3,
+        "nome": "Calda de Frutas Vermelhas",
+        "descricao": "Compota artesanal de amora, framboesa e morango.",
+        "valor": 5
+      },
+      {
+        "id": 4,
+        "nome": "Fudge de Caramelo Salgado",
+        "descricao": "Caramelo dourado artesanal com toque sutil de flor de sal.",
+        "valor": 5
+      },
+      {
+        "id": 5,
+        "nome": "Farofa de Castanhas Caramelizadas",
+        "descricao": "Mix crocante de castanha-de-caju e amêndoas tostadas.",
+        "valor": 4
+      }
+    ],
+    "bebidas": [
+      {
+        "id": 1,
+        "nome": "Água Mineral sem Gás 500ml",
+        "descricao": "Água mineral natural gelada.",
+        "valor": 5
+      },
+      {
+        "id": 2,
+        "nome": "Água com Gás & Limão Siciliano",
+        "descricao": "Água gaseificada com rodela fresca de limão siciliano.",
+        "valor": 7
+      },
+      {
+        "id": 3,
+        "nome": "Espresso Gelado Cremoso",
+        "descricao": "Café espresso extraído na hora servido com gelo e espuma leve.",
+        "valor": 9
+      },
+      {
+        "id": 4,
+        "nome": "Soda Italiana de Frutas Vermelhas",
+        "descricao": "Água gaseificada refrescante com xarope artesanal de frutas vermelhas.",
+        "valor": 11
+      },
+      {
+        "id": 5,
+        "nome": "Affogato Mini Baunilha",
+        "descricao": "Dose de espresso quente sobre uma bola de gelato de baunilha.",
+        "valor": 14
+      }
+    ]
+  },
+  "menu": {
+    "limitado": [
+      {
+        "id": 101,
+        "nome": "Pistache Ouro Siciliano",
+        "categoria": "Edição Limitada",
+        "foto": "/img/produtos/pistache_ouro.jpg",
+        "descricao": "Gelato cremoso de pistache siciliano torrado lentamente, finalizado com pistaches crocantes e delicadas folhas de ouro comestível.",
+        "valor": 28,
+        "limitado": true
+      },
+      {
+        "id": 102,
+        "nome": "Duo Artesanal na Casquinha",
+        "categoria": "Edição Limitada",
+        "foto": "/img/produtos/duo_casquinha.jpg",
+        "descricao": "Combinação sazonal exclusiva de pistache e frutas do bosque servida em duas casquinhas artesanais assadas na hora.",
+        "valor": 26,
+        "limitado": true
+      }
+    ],
+    "gelatos": [
+      {
+        "id": 1,
+        "nome": "Chocolate Belga 70%",
+        "categoria": "Clássicos",
+        "foto": "/img/produtos/chocolate_belga.jpg",
+        "descricao": "Gelato intenso de cacau belga 70% de textura densa e aveludada, finalizado com raspas de chocolate meio amargo.",
+        "valor": 22,
+        "limitado": false
+      },
+      {
+        "id": 2,
+        "nome": "Frutas Vermelhas & Mascarpone",
+        "categoria": "Especiais",
+        "foto": "/img/produtos/frutas_vermelhas.jpg",
+        "descricao": "Base aveludada de mascarpone italiano mesclada com geleia artesanal de framboesa, mirtilo e amora.",
+        "valor": 24,
+        "limitado": false
+      },
+      {
+        "id": 3,
+        "nome": "Ninho Cremoso com Morango",
+        "categoria": "Especiais",
+        "foto": "/img/produtos/ninho_morango.jpg",
+        "descricao": "Gelato ultracremoso de leite caramelizado em camadas com compota fresca de morangos selecionados.",
+        "valor": 23,
+        "limitado": false
+      },
+      {
+        "id": 4,
+        "nome": "Sorbet de Limão Siciliano",
+        "categoria": "Sorbet (Vegano)",
+        "foto": "/img/produtos/limao_siciliano.jpg",
+        "descricao": "Sorbet refrescante à base de água, suco natural de limão siciliano, raspas cítricas e toque de hortelã fresca.",
+        "valor": 19,
+        "limitado": false
+      }
+    ]
+  }
+}
